@@ -1,0 +1,33 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Paper,Inter ExtraBold,70,&H0038222B,&H0038222B,&H00D6EAF4,&H5070342C,0,0,0,0,100,100,0,0,3,16,7,2,140,210,700,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.96,Paper,,0,0,0,,Mano... a Terra gira a quase 1.700 km/h.
+Dialogue: 0,0:00:02.00,0:00:03.96,Paper,,0,0,0,,Por que caralhos eu não tô sendo arremessado?
+Dialogue: 0,0:00:04.00,0:00:05.76,Paper,,0,0,0,,E essa é uma pergunta
+Dialogue: 0,0:00:05.80,0:00:07.96,Paper,,0,0,0,,que eu me fiz quando estava chapado.
+Dialogue: 0,0:00:08.00,0:00:11.46,Paper,,0,0,0,,No equador, a superfície anda uns 1.670 km/h.
+Dialogue: 0,0:00:11.50,0:00:14.46,Paper,,0,0,0,,Mais rápido que um avião comercial.
+Dialogue: 0,0:00:14.50,0:00:17.96,Paper,,0,0,0,,E você aí, de boa no sofá.
+Dialogue: 0,0:00:18.00,0:00:21.96,Paper,,0,0,0,,Sabe quando você tá no avião
+Dialogue: 0,0:00:22.00,0:00:24.96,Paper,,0,0,0,,e consegue servir um refri sem derramar?
+Dialogue: 0,0:00:25.00,0:00:27.46,Paper,,0,0,0,,Seu corpo não sente velocidade.
+Dialogue: 0,0:00:27.50,0:00:29.96,Paper,,0,0,0,,Ele sente {\c&H2A55B0&}MUDANÇA{\c&H0038222B&} de velocidade.
+Dialogue: 0,0:00:30.00,0:00:33.46,Paper,,0,0,0,,E a Terra gira certinho, sem freada nem arrancada.
+Dialogue: 0,0:00:33.50,0:00:36.46,Paper,,0,0,0,,Você, o ar, a casa e o cachorro do vizinho
+Dialogue: 0,0:00:36.50,0:00:38.96,Paper,,0,0,0,,vão todos juntos.
+Dialogue: 0,0:00:39.00,0:00:41.96,Paper,,0,0,0,,Então pro seu corpo tá tudo parado.
+Dialogue: 0,0:00:42.00,0:00:45.46,Paper,,0,0,0,,E a gravidade segura a gente com muito mais força
+Dialogue: 0,0:00:45.50,0:00:47.96,Paper,,0,0,0,,do que o giro tenta jogar pra fora.
+Dialogue: 0,0:00:48.00,0:00:49.96,Paper,,0,0,0,,Por isso você não vira foguete.
+Dialogue: 0,0:00:50.00,0:00:52.46,Paper,,0,0,0,,Ou seja: a gente tá voando a 1.700 por hora...
+Dialogue: 0,0:00:52.50,0:00:54.96,Paper,,0,0,0,,e eu aqui sem fazer nada da vida.
