@@ -5,7 +5,8 @@
 import * as THREE from 'three';
 import * as P2 from './lib/paperkit-2d.js';
 import { paperTextures, paperMaterial, makeCard, crossCard, boxFold, paperLights, enableSoftShadows, PaperPost, PAPER_LIGHT, setPrintScale, fitShadow } from './lib/paperkit-3d.js';
-import { renderOffline, encodeWav16 } from './lib/paper-sound.js';
+import { renderOffline, encodeWav16, hashSeed } from './lib/paper-sound.js';
+import { FlapSpring } from './lib/paper-motion.js';
 
 const T0 = performance.now();
 const W = 1080, HGT = 1920, DUR = 55;
@@ -17,8 +18,54 @@ const sstep = (a, b, x) => { const t = clamp((x - a) / (b - a), 0, 1); return t 
 const lerp = (a, b, k) => a + (b - a) * k;
 const V = (x, y, z) => new THREE.Vector3(x, y, z);
 // paper hinge spring: ~12 % overshoot, a quiver, settled by ~1 s (pure function of time since the cue)
-const spring = (t, t0, z = 0.55, w = 8.4) => { const u = t - t0; if (u <= 0) return 0; const wd = w * Math.sqrt(1 - z * z); return 1 - Math.exp(-z * w * u) * (Math.cos(wd * u) + (z * w / wd) * Math.sin(wd * u)); };
-const fall = (t, t0) => 1 - spring(t, t0, 0.78, 7.5);   // closing: softer, one small slap
+// the kit's FlapSpring (rise: snap, whip, 4.5 Hz quiver, still by ~1 s; fall: unlatch twitch, soft fall, one slap),
+// baked at 240 Hz so any frame is a pure lookup
+const HZ = 240;
+const bakeCurve = (size, from, to, secs = 2.5) => { const f = new FlapSpring({ p: from, size }); f.set(to); const a = new Float32Array(secs * HZ + 1); a[0] = from; for (let i = 1; i < a.length; i++) a[i] = f.step(1 / HZ); return a; };
+const RISE = bakeCurve(0.4, 0, 1), FALL = bakeCurve(0.4, 1, 0);
+const look = (a, u) => { if (u <= 0) return a[0]; const x = u * HZ, i = Math.floor(x); if (i >= a.length - 1) return a[a.length - 1]; return a[i] + (a[i + 1] - a[i]) * (x - i); };
+const spring = (t, t0) => look(RISE, t - t0);
+const fall = (t, t0) => look(FALL, t - t0);
+// ---- pop-up hinges: every piece is a card on a crease; a list of (time, open) events is simulated once with the
+// kit's FlapSpring (size-aware, jittered), and each frame reads p(t). Rises in flat-stack order, one paper flap each.
+const pops = [];
+function makePop(child, { size = 0.4, flat = -Math.PI / 2 + 0.01, rest = 0, sound = true, pan = 0, gain = 1 } = {}) {
+  const pivot = new THREE.Group(); pivot.add(child);
+  const id = pops.length, sg = id % 2 ? 1 : -1;
+  const P = { id, pivot, child, size: clamp(size, 0.12, 0.8), flat, rest, sound, pan, gain, events: [], tab: null, lock: null,
+    twist: sg * 0.6 * (0.55 + ((id * 37) % 45) / 100) * (0.6 + 0.4 * clamp((size - 0.12) / 0.58, 0, 1)), jit: (((id * 7919) % 200) / 100 - 1) };
+  pops.push(P); return P;
+}
+function bakePops() {
+  const N = Math.ceil((DUR + 1) * HZ);
+  for (const P of pops) {
+    P.events.sort((a, b) => a[0] - b[0]);
+    const start = P.events.length && P.events[0][1] === 1 ? 0 : 1;
+    const f = new FlapSpring({ p: start, size: P.size, jitter: P.jit });
+    P.tab = new Float32Array(N); P.lock = new Uint8Array(N);
+    let e = 0;
+    for (let i = 0; i < N; i++) {
+      const t = i / HZ;
+      while (e < P.events.length && P.events[e][0] <= t) { f.set(P.events[e][1]); e++; }
+      P.tab[i] = i ? f.step(1 / HZ) : f.p; P.lock[i] = f.locked ? 1 : 0;
+    }
+    if (P.sound) for (const [t, o, quiet] of P.events) if (!quiet) events.push({ t, size: P.size, up: o === 1, key: P.id, pan: P.pan, distance: 0, seed: hashSeed('pop', P.id, Math.round(t * 100)) });
+  }
+}
+function applyPops(t) {
+  const x = clamp(t * HZ, 0, (DUR + 1) * HZ - 2), i = Math.floor(x), k = x - i;
+  for (const P of pops) {
+    const p = P.tab[i] + (P.tab[i + 1] - P.tab[i]) * k;
+    P.pivot.rotation.x = P.flat + (P.rest - P.flat) * p;
+    P.pivot.rotation.y = P.lock[i] && p !== 1 ? P.twist * (p - 1) : 0;
+    if (P.child.userData.follow) P.child.userData.follow(clamp(p, 0, 1));
+  }
+}
+// put obj on a pop hinge at pos (yaw ry) under parent
+function popAt(obj, parent, pos, ry = 0, opts = {}) {
+  const g = new THREE.Group(); g.position.copy(pos); g.rotation.y = ry; obj.position.set(0, 0, 0);
+  const P = makePop(obj, opts); g.add(P.pivot); parent.add(g); g.userData.pop = P; return g;
+}
 
 // ---------------------------------------------------------------- palette (derived from the brief)
 const C = {
@@ -116,7 +163,8 @@ for (let i = 0; i < 7; i++) {
   const c = card(cloudPts(between(9, 14), between(4, 6)), paintCloud(), { ppu: 18, folds: [] });
   const holder = new THREE.Group();
   holder.position.set(Math.cos(lat) * Math.sin(lon) * (R + 3.5), Math.sin(lat) * (R + 3.5), Math.cos(lat) * Math.cos(lon) * (R + 3.5));
-  holder.lookAt(holder.position.clone().multiplyScalar(2)); holder.add(c); c.position.y = -2;
+  holder.lookAt(holder.position.clone().multiplyScalar(2));
+  { const CP = makePop(c, { size: 0.5, sound: i % 2 === 0 }); CP.pivot.position.y = -2; holder.add(CP.pivot); CP.events.push([8.7 + i * 0.22, 1]); }
   G.add(holder);
   if (i === 0) holder.visible = false;   // not over the town
 }
@@ -158,7 +206,11 @@ const pathC = P2.pathLine([[0.8, 0.8], [-1, 6], [-3, 12], [-2, 19.5]]);
 }
 
 // ---- town pieces
-const place = (obj, x, z, ry = 0, parent = T) => { const g = new THREE.Group(); g.position.set(x, 0, z); g.rotation.y = ry; g.add(obj); parent.add(g); return g; };
+const townPops = [];
+const place = (obj, x, z, ry = 0, parent = T, h = 2) => {
+  const g = new THREE.Group(); g.position.set(x, 0, z); g.rotation.y = ry;
+  const P = makePop(obj, { size: h / (3.3 * 3.6), pan: clamp(x / 20, -0.8, 0.8) }); P.x = x; P.z = z; g.add(P.pivot); parent.add(g); g.userData.pop = P; townPops.push(P); return g;
+};
 const chimneys = [];
 function house(x, z, ry, { w = 5, d = 4, wallH = 3.4, roofH = 2.2, wall = C.wall, roof = C.orange, door = C.indigo, chimney = true, s = 1 } = {}) {
   const win = (P, x0, y0, ww, hh) => {
@@ -187,7 +239,9 @@ function house(x, z, ry, { w = 5, d = 4, wallH = 3.4, roofH = 2.2, wall = C.wall
     chimneys.push(ch);
   }
   h.scale.setScalar(s);
-  return place(h, x, z, ry);
+  const g = place(h, x, z, ry, T, (wallH + roofH) * s);
+  if (chimney) chimneys[chimneys.length - 1].userData.housePop = g.userData.pop;
+  return g;
 }
 function tree(x, z, { h = between(5.5, 7.5), leaf = [C.mossD, C.moss, '#5d7a40'][Math.floor(rnd() * 3)], fruit = rnd() < 0.4 } = {}) {
   const w = h * between(0.55, 0.65);
@@ -202,7 +256,7 @@ function tree(x, z, { h = between(5.5, 7.5), leaf = [C.mossD, C.moss, '#5d7a40']
     P.innerShade('#2a2456', { alpha: 0.4, blurPx: 10 });
   };
   const c = cross(pts, paint);
-  const g = place(c, x, z, between(-0.5, 0.5));
+  const g = place(c, x, z, between(-0.5, 0.5), T, h);
   onT((t) => { c.rotation.z = Math.sin(t * 1.1 + x) * 0.012; });
   return g;
 }
@@ -333,8 +387,8 @@ house(-13.5, 3.5, 0.9, { w: 4.2, roof: C.ochreD, s: 0.95 });
 house(12.5, 4.5, -0.9, { w: 4.4, roof: '#a8432e', wall: '#f2e2c0', s: 0.95 });
 house(-4.5, -13.5, 0.15, { w: 4.0, roof: C.teal, chimney: false, s: 0.9 });
 house(5.5, -15.5, -0.2, { w: 4.4, roof: C.orange, s: 0.9 });
-const benchG = place(bench(), BENCH[0], BENCH[1]);
-const hero = makeHero(); hero.position.set(BENCH[0], 0, BENCH[1] + 0.35); T.add(hero);
+const benchObj = bench(), hero = makeHero(); hero.position.set(0, 0, 0.35); benchObj.add(hero);
+const benchG = place(benchObj, BENCH[0], BENCH[1], 0, T, 3.4);
 for (const [x, z] of [[-5.5, -1.5], [5.2, -3.5], [-11, -12], [12, -12.5], [-16, -4], [15.5, -3], [-8, 8.5], [9.5, 10], [-1, -18], [16, 9], [-15.5, 10]]) tree(x, z);
 for (const [x, z] of [[-3.4, -1.6], [3.6, -2.0], [-7.2, -4.0], [6.5, -5.2], [-12, -1], [11, 0.5], [-3.5, 4], [4.6, 5.5], [-9, 12], [8, 14], [-6.5, -10], [3, -10.5], [14, -7], [-15, -8], [0.5, 12], [12.5, 12]]) bush(x, z);
 for (const [x, z] of [[-2.2, 3.2], [3.4, 2.6], [-6.5, 2.4], [7.5, 2.0], [-10.5, 6], [2.5, 8.5], [-2.8, -9.5], [10, -4]]) flowers(x, z);
@@ -346,9 +400,8 @@ dog(4.6, 1.6, -0.5);
 const popCloud = (() => {
   const pts = P2.shape.radial(rnd, { cx: 0, cy: 3.3, rx: 1.7, ry: 1.0, lobes: 6, depth: 0.2, stalk: { w: 0.18, base: 0 } });
   const c = card(pts, (P) => { P.fill(C.cream); P.layer(P2.shape.radial(rnd, { cx: 0, cy: 3.3, rx: 1.68, ry: 0.98, lobes: 6, depth: 0.2 }), '#f3ead8', { lip: 0.8 }); P.layer(P2.shape.radial(rnd, { cx: 0.2, cy: 3.0, rx: 1.2, ry: 0.5, lobes: 5, depth: 0.2 }), '#cfc6e2', { lip: 0.6 }); P.innerShade('#5a4a8a', { alpha: 0.3, blurPx: 8 }); }, { ppu: 72 });
-  const pv = new THREE.Group(); pv.add(c); place(pv, -1.9, 2.4, 0.25);
-  onT((t) => { const p = t < 30 ? spring(t, 0.7) : 1; pv.rotation.x = -(1 - p) * Math.PI / 2; c.rotation.z = Math.sin(t * 0.9) * 0.03; });
-  flap(0.72, 0.45, true, -0.2);
+  const pv = place(c, -1.9, 2.4, 0.25, T, 4.3); pv.userData.pop.lag = 0.75;
+  onT((t) => { c.rotation.z = Math.sin(t * 0.9) * 0.03; });
   return pv;
 })();
 // drifting clouds over the town (they cast moving shadows)
@@ -378,6 +431,7 @@ T.updateMatrixWorld(true);
 const puffPts = circlePts(0.32, 24, 0.05);
 const puffMat = card(puffPts, (P) => { P.fill('#e8e2d6'); P.draw((g) => { g.strokeStyle = '#bdb4c6'; g.lineWidth = 0.035; g.beginPath(); for (let a = 0; a < 9; a += 0.2) { const rr = 0.03 + a * 0.028; g.lineTo(Math.cos(a) * rr, Math.sin(a) * rr); } g.stroke(); }); }, { ppu: 120, folds: [] });
 for (const ch of chimneys) {
+  const hp = ch.userData.housePop;
   const wp = new THREE.Vector3(); ch.getWorldPosition(wp); T.worldToLocal(wp);
   const top = wp.clone().add(V(0, 1.3, 0));
   for (let k = 0; k < 5; k++) {
@@ -388,6 +442,7 @@ for (const ch of chimneys) {
       m.position.set(top.x + ph * 2.2 + Math.sin(ph * 6 + k) * 0.2, top.y - 0.4 + ph * 4.2, top.z - ph * 0.6);
       m.rotation.set(-0.3, 0, ph * 2 + k);
       m.scale.setScalar(Math.max(0.001, (0.8 + ph * 0.7) * s));
+      if (hp) { const i = Math.floor(clamp(t * HZ, 0, hp.tab.length - 1)); m.visible = hp.tab[i] > 0.97 && hp.tab[Math.max(0, i - HZ)] > 0.97; }
     });
   }
 }
@@ -532,14 +587,16 @@ const cabin = new THREE.Group(); cabin.position.copy(AC); scene.add(cabin);
     g.fillStyle = ink('#e8a090', 'print'); D.ell(g, 0.3, 1.82, 0.08, 0.05);
   }, { w: 2.8, h: 2.8 });
   const peeps = [[C.skin, C.hair, '#8f86b8'], ['#c98a5a', '#2a1a12', C.orange], ['#e8c09a', '#d9a33a', C.moss]];
+  let pourer = null;
   [-7.6, -1.6, 4.4].forEach((x, i) => {
-    const s = card(seatPts, seatPaint, { ppu: 64 }); s.position.set(x, 0, 2.2); cabin.add(s);
-    const pp = person(...peeps[i]); const p = card(pp[0], pp[1], { ppu: 72, folds: [] }); p.position.set(x + 0.15, 1.65, 2.45); cabin.add(p);
-    const s2 = card(seatPts, (P) => { P.fill(P2.shade(C.teal, -0.25)); P.innerShade('#161b3e', { alpha: 0.35, blurPx: 8 }); }, { ppu: 32 }); s2.position.set(x + 0.4, 0, 1.0); cabin.add(s2);
+    const s = card(seatPts, seatPaint, { ppu: 64 }); const sg = popAt(s, cabin, V(x, 0, 2.2), 0, { size: 0.36, pan: x / 12 });
+    const pp = person(...peeps[i]); const p = card(pp[0], pp[1], { ppu: 72, folds: [] }); if (i === 1) pourer = p; const pg = popAt(p, cabin, V(x + 0.15, 1.65, 2.45), 0, { size: 0.25, pan: x / 12 });
+    const s2 = card(seatPts, (P) => { P.fill(P2.shade(C.teal, -0.25)); P.innerShade('#161b3e', { alpha: 0.35, blurPx: 8 }); }, { ppu: 32 }); const s2g = popAt(s2, cabin, V(x + 0.4, 0, 1.0), 0, { size: 0.36, sound: false });
+    s2g.userData.pop.events.push([21.68 + i * 0.16, 1]); sg.userData.pop.events.push([21.75 + i * 0.16, 1]); pg.userData.pop.events.push([21.86 + i * 0.16, 1]);
   });
   // the pourer: middle passenger, tray table, a can in hand, a cup; the liquid rises and its surface never shakes
   const tray = card(P2.fromDrawing((g) => { D.rect(g, -0.9, 1.0, 1.8, 0.14, 0.05); D.rect(g, 0.75, 0, 0.14, 1.1); }, { w: 2.0, h: 1.3 }), plain('#cbbb9a'), { ppu: 72, folds: [] });
-  tray.position.set(1.1, 2.25 - 1.0, 2.6); cabin.add(tray);
+  { const tg = popAt(tray, cabin, V(1.1, 2.25 - 1.0, 2.6), 0, { size: 0.15 }); tg.userData.pop.events.push([22.3, 1]); }
   const cupX = 1.4, cupY = 2.39, cupZ = 2.75;
   const cupPts = [[-0.26, 0], [0.26, 0], [0.34, 0.85], [-0.34, 0.85]];
   const cup = card(cupPts, (P) => { P.gradient('#e6eef0', '#bccfd6', 0.3); P.layer([[-0.3, 0.7], [0.3, 0.7], [0.34, 0.85], [-0.34, 0.85]], '#f6faf8'); }, { ppu: 200, folds: [] });
@@ -551,7 +608,7 @@ const cabin = new THREE.Group(); cabin.position.copy(AC); scene.add(cabin);
   const surf = card([[-0.3, -0.03], [0.3, -0.03], [0.3, 0.03], [-0.3, 0.03]], plain('#f6c08a', 0.02), { ppu: 200, folds: [], th: 0.02, ew: 0 });
   surf.position.set(cupX, cupY, cupZ + 0.09); cabin.add(surf);
   // the arm with the can on a shoulder pivot
-  const shoulder = new THREE.Group(); shoulder.position.set(-1.25, 3.0, 2.7); cabin.add(shoulder);
+  const shoulder = new THREE.Group(); shoulder.position.set(0.2, 1.35, 0.25); pourer.add(shoulder);
   const armC = card(P2.fromDrawing((g) => { D.rect(g, -0.15, 0.06, 2.2, 0.32, 0.15); D.ell(g, 2.1, 0.22, 0.2, 0.2); }, { w: 5, h: 0.6 }), plain(C.orange), { ppu: 90, folds: [] });
   armC.position.y = -0.16; shoulder.add(armC);
   const canPv = new THREE.Group(); canPv.position.set(2.1, 0.0, 0.1); shoulder.add(canPv);
@@ -569,7 +626,7 @@ const cabin = new THREE.Group(); cabin.position.copy(AC); scene.add(cabin);
     clip.constant = AC.y + level;   // world-space plane: y <= level kept
     surf.position.y = level; surf.visible = lv > 0.01;
     // the stream: from the can's lip straight down to the surface while pouring
-    canPv.updateMatrixWorld(true);
+    cabin.updateMatrixWorld(true);
     const lip = V(0.2, 0.56, 0).applyMatrix4(canPv.matrixWorld); cabin.worldToLocal(lip);
     const pour = t > 23.85 && t < 26.35;
     streamPv.visible = pour; streamPv.position.set(cupX, level, cupZ + 0.12);
@@ -609,7 +666,8 @@ const threads = [], tugs = [];
   // pieces standing radially on the rim; each gets a thread to the core
   const rim = (deg, obj, h, color) => {
     const a = deg * Math.PI / 180, pv = new THREE.Group();
-    pv.position.set(Math.cos(a) * RC, Math.sin(a) * RC, 0.9); pv.rotation.z = a - Math.PI / 2; obj.scale.multiplyScalar(1.5); pv.add(obj); spinG.add(pv);
+    pv.position.set(Math.cos(a) * RC, Math.sin(a) * RC, 0.9); pv.rotation.z = a - Math.PI / 2; obj.scale.multiplyScalar(1.5);
+    const RP = makePop(obj, { size: 0.45, flat: Math.PI / 2 - 0.01, pan: Math.cos(a) * 0.6 }); RP.events.push([42.6 + tugs.length * 0.13, 1]); pv.add(RP.pivot); spinG.add(pv);
     tugs.push(pv);
     // thread: a twine strip from the piece's foot to the core, on a hinge at the foot
     const len = RC - 0.5;
@@ -626,7 +684,7 @@ const threads = [], tugs = [];
   rim(68, (() => { const c = cross(P2.shape.radial(rnd, { cx: 0, cy: 3, rx: 1.6, ry: 1.7, lobes: 7, depth: 0.12, stalk: { w: 0.4, base: 0 } }), (P) => { P.fill(C.wood); P.layer(P2.shape.radial(rnd, { cx: 0, cy: 3, rx: 1.58, ry: 1.68, lobes: 7, depth: 0.12 }), C.moss); P.innerShade('#2a2456', { alpha: 0.4, blurPx: 8 }); }); return c; })(), 4.5, C.moss);
   rim(30, miniHouse(C.teal), 4, C.teal);
   rim(150, (() => { const c = cross(P2.shape.radial(rnd, { cx: 0, cy: 3, rx: 1.4, ry: 1.9, lobes: 6, depth: 0.12, stalk: { w: 0.4, base: 0 } }), (P) => { P.fill(C.wood); P.layer(P2.shape.radial(rnd, { cx: 0, cy: 3, rx: 1.38, ry: 1.88, lobes: 6, depth: 0.12 }), C.mossD); }); return c; })(), 4.5, C.mossD);
-  rim(-10, (() => { const d = dog(0, 0, 0); T.remove(d); return d; })(), 2, C.berry);
+  rim(-10, (() => { const d = dog(0, 0, 0); T.remove(d); townPops.splice(townPops.indexOf(d.userData.pop), 1); d.position.set(0, 0, 0); return d; })(), 2, C.berry);
   rim(195, miniHouse('#6b5a9a'), 4, '#6b5a9a');
   rim(-60, (() => { const c = cross(P2.shape.radial(rnd, { cx: 0, cy: 3, rx: 1.6, ry: 1.6, lobes: 8, depth: 0.12, stalk: { w: 0.4, base: 0 } }), (P) => { P.fill(C.wood); P.layer(P2.shape.radial(rnd, { cx: 0, cy: 3, rx: 1.58, ry: 1.58, lobes: 8, depth: 0.12 }), '#7f9450'); }); return c; })(), 4.5, '#7f9450');
   rim(-120, miniHouse(C.ochreD), 4, C.ochreD);
@@ -688,7 +746,28 @@ onT((t) => {
   u.arms.forEach((a, i) => { const sd = i ? 1 : -1; a.rotation.x = -0.55 - sh * 0.5; a.rotation.z = sd * (0.1 + sh * 0.55); });
   u.neck.rotation.z += sh * 0.18;
   u.legs.forEach((l, i) => { l.hip.rotation.y = (i ? -1 : 1) * 0.08; l.hip.rotation.x = 0; l.knee.rotation.x = 0; });
+  // talking: the head bobs; in shot 1 he lifts an arm at the sky ("por que caralhos..."), one foot taps
+  const talk = (t < 4.2 || t > 50.3) ? 1 : 0.3;
+  u.neck.rotation.x += Math.sin(t * 6.3) * 0.035 * talk + Math.max(0, Math.sin(t * 2.1)) * 0.03;
+  const point = Math.min(spring(t, 1.6), t > 3.4 ? fall(t, 3.4) : 1);
+  u.arms[1].rotation.x = -0.55 - point * 1.85; u.arms[1].rotation.z = 0.1 + point * 0.25;
+  u.legs[0].knee.rotation.x = Math.max(0, Math.sin(t * 7.5)) * 0.12 * (t > 4 && t < 50 ? 1 : 0.5);
 });
+flap(1.62, 0.2, true, 0.2);
+
+// ================================================================= town choreography =============================
+// each time the film comes back to the town the page opens: the nearest pieces first (flat stack, the wave runs away
+// from him), the bench, then him, then the cloud on its stalk. Off screen the town folds flat again (silent).
+for (const P of townPops) {
+  const d = Math.hypot(P.x - BENCH[0], P.z - BENCH[1]), j = P.jit * 0.035;
+  const lag = (k) => (P.lag ?? d * k) + j;
+  P.events.push([0.3 + lag(0.15), 1]);
+  P.events.push([18.7 + (20 - d) * 0.02, 0, true]);
+  P.events.push([30.35 + lag(0.05), 1]);
+  P.events.push([42.5 + (20 - d) * 0.02, 0, true]);
+  P.events.push([50.3 + lag(0.05), 1]);
+}
+bakePops();
 
 // ================================================================= camera, light and lens per shot ===============
 // globe spin (rotation about world y): still at first, spinning in space, slow in shot 5
@@ -783,7 +862,7 @@ flap(4.3, 0.3, true, 0.2); flap(14.8, 0.3, true, -0.2); flap(34.5, 0.3, true, 0.
 
 let curLook = null;
 function frame(t) {
-  G.rotation.y = theta(t); G.updateMatrixWorld(true);
+  G.rotation.y = theta(t); applyPops(t); G.updateMatrixWorld(true);
   for (const f of updaters) f(t);
   const s = shot(t);
   camera.position.copy(s.pose.pos); camera.up.copy(s.pose.up); camera.lookAt(s.pose.look);
@@ -812,6 +891,17 @@ const lateUpdaters = [];
   lateUpdaters.push((t) => { for (const f of updaters) f(t); });
 }
 
+// ---- sound fill: his foot taps (town shots) and soft paper rustles wherever the film would go quiet
+for (let k = 0; ; k++) { const t = (k * 2 + 1) * Math.PI / 7.5; if (t > 55) break; const town = (t > 4 && t < 18) || (t > 30.3 && t < 42.2) || t > 50.3; if (town && !(t > 8 && t < 18.4)) events.push({ kind: 'step', t, foot: k % 2, surface: 'grass', pan: 0.05 }); }
+{
+  const ts = events.filter((e) => e.kind !== 'step').map((e) => e.t).sort((a, b) => a - b);
+  ts.unshift(0); ts.push(DUR);
+  let n = 0;
+  for (let i = 0; i < ts.length - 1; i++) {
+    for (let t = ts[i] + 0.8; t < ts[i + 1] - 0.5; t += 0.7 + ((n * 37) % 30) / 100) { events.push({ t, size: 0.14 + ((n * 13) % 12) / 100, up: n % 3 !== 2, pan: ((n * 29) % 100) / 100 - 0.5, distance: 2 }); n++; }
+  }
+}
+
 // ================================================================= hook for the renderer ========================
 const buildMs = Math.round(performance.now() - T0);
 frame(0);
@@ -827,7 +917,7 @@ window.__film = {
     return r.ok;
   },
   async audio() {
-    const buf = await renderOffline(events, DUR, { sampleRate: 48000, spacing: 0.55, spacingJitter: 0.15 });
+    const buf = await renderOffline(events, DUR, { sampleRate: 48000, spacing: 0.3, spacingJitter: 0.08, volume: 3.4 });
     const bytes = encodeWav16(buf); let s = ''; for (let i = 0; i < bytes.length; i += 0x8000) s += String.fromCharCode.apply(null, bytes.subarray(i, i + 0x8000));
     return btoa(s);
   },
