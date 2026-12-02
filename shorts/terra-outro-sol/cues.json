@@ -1,0 +1,257 @@
+{
+ "T": 33.6,
+ "cues": [
+  {
+   "t": 0.85,
+   "type": "rip"
+  },
+  {
+   "t": 0.9,
+   "type": "whoosh"
+  },
+  {
+   "t": 2.5,
+   "type": "whoosh",
+   "soft": 1
+  },
+  {
+   "t": 2.65,
+   "type": "turn"
+  },
+  {
+   "t": 3.06,
+   "type": "flap",
+   "size": 1
+  },
+  {
+   "t": 3.1,
+   "type": "count",
+   "dur": 0.7999999999999998
+  },
+  {
+   "t": 3.4,
+   "type": "flap",
+   "size": 0.6
+  },
+  {
+   "t": 4.7,
+   "type": "swoosh"
+  },
+  {
+   "t": 5.75,
+   "type": "spin"
+  },
+  {
+   "t": 5.95,
+   "type": "flap",
+   "size": 0.6,
+   "n": 10
+  },
+  {
+   "t": 6.2,
+   "type": "flap",
+   "size": 0.5,
+   "n": 11
+  },
+  {
+   "t": 6.55,
+   "type": "flare"
+  },
+  {
+   "t": 7.35,
+   "type": "flare"
+  },
+  {
+   "t": 8.05,
+   "type": "flare"
+  },
+  {
+   "t": 8.5,
+   "type": "whoosh",
+   "soft": 1
+  },
+  {
+   "t": 8.65,
+   "type": "turn"
+  },
+  {
+   "t": 9.06,
+   "type": "flap",
+   "size": 1
+  },
+  {
+   "t": 9.1,
+   "type": "count",
+   "dur": 0.5999999999999996
+  },
+  {
+   "t": 9.35,
+   "type": "flap",
+   "size": 0.7
+  },
+  {
+   "t": 9.95,
+   "type": "flap",
+   "size": 0.45,
+   "n": 10
+  },
+  {
+   "t": 12,
+   "type": "flap",
+   "size": 1
+  },
+  {
+   "t": 13.9,
+   "type": "whoosh",
+   "soft": 1
+  },
+  {
+   "t": 14.05,
+   "type": "turn"
+  },
+  {
+   "t": 14.46,
+   "type": "flap",
+   "size": 1
+  },
+  {
+   "t": 14.5,
+   "type": "count",
+   "dur": 0.9000000000000004
+  },
+  {
+   "t": 14.78,
+   "type": "drop"
+  },
+  {
+   "t": 15,
+   "type": "flap",
+   "size": 0.5,
+   "n": 13
+  },
+  {
+   "t": 15.3,
+   "type": "drop"
+  },
+  {
+   "t": 17.75,
+   "type": "flapdown"
+  },
+  {
+   "t": 18.15,
+   "type": "flap",
+   "size": 0.55,
+   "n": 8
+  },
+  {
+   "t": 19.2,
+   "type": "impact"
+  },
+  {
+   "t": 19.9,
+   "type": "whoosh",
+   "soft": 1
+  },
+  {
+   "t": 20.05,
+   "type": "turn"
+  },
+  {
+   "t": 20.46,
+   "type": "flap",
+   "size": 1
+  },
+  {
+   "t": 20.5,
+   "type": "count",
+   "dur": 0.6999999999999993
+  },
+  {
+   "t": 20.66,
+   "type": "flap",
+   "size": 0.9
+  },
+  {
+   "t": 21.1,
+   "type": "flap",
+   "size": 0.4
+  },
+  {
+   "t": 21.4,
+   "type": "ticks",
+   "dur": 2
+  },
+  {
+   "t": 23,
+   "type": "boom"
+  },
+  {
+   "t": 24.55,
+   "type": "fold"
+  },
+  {
+   "t": 25.27,
+   "type": "thud"
+  },
+  {
+   "t": 25.3,
+   "type": "whoosh",
+   "soft": 1
+  },
+  {
+   "t": 25.45,
+   "type": "turn"
+  },
+  {
+   "t": 25.86,
+   "type": "flap",
+   "size": 1
+  },
+  {
+   "t": 25.9,
+   "type": "count",
+   "dur": 0.9000000000000021
+  },
+  {
+   "t": 26.15,
+   "type": "flap",
+   "size": 0.5,
+   "n": 17
+  },
+  {
+   "t": 26.75,
+   "type": "flap",
+   "size": 0.8,
+   "n": 3
+  },
+  {
+   "t": 26.85,
+   "type": "click"
+  },
+  {
+   "t": 27.05,
+   "type": "flap",
+   "size": 0.5,
+   "n": 8
+  },
+  {
+   "t": 27.55,
+   "type": "flap",
+   "size": 0.35,
+   "n": 9
+  },
+  {
+   "t": 27.8,
+   "type": "silence",
+   "dur": 0.5
+  },
+  {
+   "t": 28.3,
+   "type": "land"
+  },
+  {
+   "t": 32.35,
+   "type": "flapdown"
+  }
+ ]
+}
