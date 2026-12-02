@@ -223,9 +223,21 @@ sfx[0] += sv * 0.4; sfx[1] += sv * 0.4
 
 # ============================================================================================ mix
 mix = mus * 0.9 + sfx * 0.85
+# voice-over (narration.py): music ducks ~9 dB under the voice, the effects ~3 dB
+if len(sys.argv) > 3:
+    with wave.open(sys.argv[3]) as w:
+        vo = np.frombuffer(w.readframes(w.getnframes()), np.int16).astype(np.float64) / 32768
+    vo = np.pad(vo, (0, max(0, N - len(vo))))[:N]
+    spans = json.load(open(sys.argv[3].replace('.wav', '.json')))
+    duck = np.zeros(N)
+    for a, b in spans: duck[int(max(0, a - 0.12) * SR):int(min(T, b + 0.25) * SR)] = 1
+    k = np.ones(int(0.12 * SR)) / int(0.12 * SR)
+    duck = np.convolve(duck, k, 'same')
+    gm, gs = 1 - duck * 0.65, 1 - duck * 0.3
+    mix = mus * 0.9 * gm + sfx * 0.85 * gs + np.stack([vo, vo]) * 0.95
 mix = np.tanh(mix * 1.15) / 1.15
 peak = np.abs(mix).max(); mix *= 0.89 / peak
 print('peak before norm', round(float(peak), 3), 'rms', round(float(np.sqrt((mix ** 2).mean())), 4))
 pcm = (np.clip(mix.T, -1, 1) * 32767).astype(np.int16)
-with wave.open(sys.argv[2], 'wb') as w:
+with wave.open(sys.argv[2], 'wb') as w:  # args: cues.json out.wav [narration.wav]
     w.setnchannels(2); w.setsampwidth(2); w.setframerate(SR); w.writeframes(pcm.tobytes())
