@@ -57,7 +57,7 @@ const Clip: React.FC<{ p: Plano; dur: number }> = ({ p, dur }) => {
         startFrom={Math.round(p.ini * FPS)}
         playbackRate={p.vel}
         muted
-        style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: p.foco ?? "50% 50%", transform: `scale(${z})`, filter: "saturate(1.14) contrast(1.07) brightness(1.03)" }}
+        style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: p.foco ?? "50% 50%", transform: `scale(${z})`, filter: "saturate(1.08) contrast(1.04) brightness(1.04)" }}
       />
     </AbsoluteFill>
   );
@@ -156,7 +156,7 @@ export const Papillon: React.FC = () => {
         );
       })}
       {/* acabamento: vinheta + calor leve */}
-      <AbsoluteFill style={{ background: "radial-gradient(ellipse at 50% 45%, rgba(0,0,0,0) 55%, rgba(0,0,0,0.45) 100%)", pointerEvents: "none" }} />
+      <AbsoluteFill style={{ background: "radial-gradient(ellipse at 50% 45%, rgba(0,0,0,0) 62%, rgba(0,0,0,0.22) 100%)", pointerEvents: "none" }} />
       <AbsoluteFill style={{ background: "rgba(255,150,60,0.05)", mixBlendMode: "soft-light" }} />
       <Sequence from={fr(em("Papillon"))} durationInFrames={55}>
         <SeloNome />
