@@ -37,3 +37,5 @@ A Pixabay, sugerida no briefing, recusou o acesso automatizado daqui (HTTP 403),
 | `musica/epic-blockbuster-2.mp3` ("Epic Blockbuster 2", trecho do auge) | FreePD, https://archive.org/download/freepd/epic/Epic%20Blockbuster%202.mp3 | CC0 / domínio público |
 | `musica/tension.mp3` ("Tension", trecho da queda) | FreePD, https://archive.org/download/freepd/Page2/Tension.mp3 | CC0 / domínio público |
 | `musica/dark-ambient.mp3` ("Dark Ambient", fim) | FreePD, https://archive.org/download/freepd/Page2/Dark%20Ambient.mp3 | CC0 / domínio público |
+
+- city-sunshine.mp3, be-chillin.mp3, urban-soft-groove.mp3 — FreePD (Kevin MacLeod e outros), CC0 / domínio público. https://archive.org/details/freepd
