@@ -84,7 +84,7 @@ const Numero: React.FC<{ c: DocCamada; u: number }> = ({ c, u }) => {
     valor = `${c.prefixo ?? ""}${n}${c.sufixo ?? ""}`;
   }
   return (
-    <AbsoluteFill style={{ display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center", paddingBottom: 180 }}>
+    <AbsoluteFill style={{ display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center", paddingBottom: 180, ...(c.lado === "esq" ? { right: "48%", left: 40 } : c.lado === "dir" ? { left: "48%", right: 40 } : {}), textAlign: "center" }}>
       {c.antes && <div style={{ ...T(52, "#ddd"), letterSpacing: 6, opacity: clamp(u / 0.3) }}>{c.antes}</div>}
       <div style={{ ...T(c.tam ?? 230, c.cor ?? "#fff"), transform: `scale(${k})` }}>{valor}</div>
       {c.rotulo && <div style={{ ...T(64, VERMELHO), letterSpacing: 4, opacity: clamp((u - 0.2) / 0.3) }}>{c.rotulo}</div>}

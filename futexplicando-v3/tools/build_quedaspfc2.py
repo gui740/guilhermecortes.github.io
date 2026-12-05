@@ -51,9 +51,9 @@ V = {
 "tele": [P(None, F("poster92", brilho=0.45), cap("CAPÍTULO 1", "A ORIGEM DO SOBERANO")),
          P("No", F("poster93", kb=(1.0, 1.1), foco="50% 35%")),
          P("técnico", F("tele", rx="66%"), num("TELÊ SANTANA", "Telê", antes="O TÉCNICO", tam=150)),
-         P("capitão", F("rai_tele", foco="50% 30%"), car("RAÍ, O CAPITÃO", "Raí.", x=1300, y=250)),
+         P("capitão", F("rai_tele", foco="50% 30%"), car("RAÍ, O CAPITÃO", "Raí.", x=560, y=700)),
          P("jogava", F("tele_taca", foco="50% 35%"), car("GANHAVA TUDO", "tudo.", x=640, y=300))],
-"lib92": [P(None, F("quadro92", kb=(1.0, 1.08)), num("1992", "1992,", rotulo="1ª LIBERTADORES", tam=220)),
+"lib92": [P(None, F("rai_tele", brilho=0.35, foco="50% 30%"), num("1992", "1992,", rotulo="1ª LIBERTADORES", tam=220)),
           P("Newell's", F("placar92", kb=(1.02, 1.1)), plac("SAO", "NEW", 1, 0, SP, "newells-old-boys.png", "FINAL · LIBERTADORES", "PÊNALTIS", em=0.2)),
           P("Meses", F("poster92", foco="50% 30%"), num("2 × 1", "dois", rotulo="SÃO PAULO × BARCELONA · TÓQUIO", tam=220)),
           P("campeão", F("rai_tele", foco="50% 25%", kb=(1.1, 1.2)), car("CAMPEÃO DO MUNDO", "mundo", y=280))],
@@ -65,7 +65,7 @@ V = {
               P("centro", BG("estadio", 0.45), num("CT BARRA FUNDA", "Barra", tam=150)),
               P("Reffis,", F("reffis"), car("REFFIS", "Reffis,", x=600, y=260)),
               P("Cotia,", F("cotia"), car("BASE DE COTIA", "Cotia,", x=1300, y=260)),
-              P("visto", F("hexa", brilho=0.5), num("O MAIS ORGANIZADO", "organizado", tam=150, rotulo="DO BRASIL"))],
+              P("visto", F("aerea", brilho=0.45, kb=(1.1, 1.0)), num("O MAIS ORGANIZADO", "organizado", tam=150, rotulo="DO BRASIL"))],
 "lib05": [P(None, F("poster05", brilho=0.45), cap("CAPÍTULO 2", "O AUGE")),
           P("Paulo", F("ceni05b", rx="34%", ralt=90), num("ROGÉRIO CENI", "Ceni", antes="NO GOL", tam=150)),
           P("final", F("amoroso05"), plac("CAP", "SAO", 1, 1, "athletico-pr.png", SP, "FINAL · IDA · PORTO ALEGRE", "2005", em=0.3)),
@@ -90,7 +90,7 @@ V = {
 "juvenal": [P(None, F("juvenal05", brilho=0.45), cap("CAPÍTULO 3", "O PODER")),
             P("Juvenal", F("juvenal14", rx="62%"), num("JUVENAL JUVÊNCIO", "Juvêncio.", tam=130, antes="PRESIDENTE")),
             P("Presidente", F("juvenal05", foco="50% 30%"), num("2006", "2006,", antes="PRESIDENTE DESDE", tam=200)),
-            P("dirigente", F("juvenal", rx="40%"), car("O MAIS PODEROSO", "poderoso", x=1350, y=300))],
+            P("dirigente", F("juvenal", rx="40%"), car("O MAIS PODEROSO", "poderoso", x=1420, y=700))],
 "estatuto": [P(None, BG("estadio", 0.3), num("ESTATUTO", "estatuto", rotulo="ALTERADO", tam=200)),
              P("terceiro", F("juvenal", rx="38%"), car("3º MANDATO", "mandato.", x=1350, y=300)),
              P("Justiça,", F("juvenal14", rx="64%", sem_recorte=False), car("NA JUSTIÇA", "Justiça,", x=600, y=300)),
@@ -117,7 +117,7 @@ V = {
           P("Kaká", F("muricy", rx="64%"), num("VICE", "vice-campeão", rotulo="BRASILEIRO 2014", tam=220)),
           P("Parecia", BG("estadio", 0.3), car("NÃO ERA", "Não", y=300, tam=150))],
 "aidar": [P(None, F("aidar"), num("CARLOS MIGUEL AIDAR", "Aidar", antes="2014", tam=120)),
-          P("eleito", F("juvenal", rx="38%"), car("APOIO DE JUVENAL", "Juvenal.", x=1350, y=300)),
+          P("eleito", F("juvenal", rx="38%"), car("APOIO DE JUVENAL", "Juvenal.", x=1420, y=700)),
           P("aliança", F("aidar", kb=(1.12, 1.2), brilho=0.45), car("ROMPIMENTO", "romperam,", y=300)),
           P("clube", BG("estadio", 0.3), car("CAMPO DE BATALHA", "batalha.", y=320))],
 "renuncia": [P(None, F("aidar", brilho=0.5), car("RENÚNCIA", "renunciou,", y=280, tam=140)),
@@ -182,7 +182,7 @@ V = {
 "impeachment": [P(None, F("casares2", rx="38%"), car("IMPEACHMENT", "impeachment", x=1350, y=300, tam=130)),
                 P("cento", BG("estadio", 0.35), num(em="cento", conta=188, rotulo="VOTOS NO CONSELHO", tam=260)),
                 P("primeiro", F("casares1"), car("O PRIMEIRO DA HISTÓRIA", "primeiro", x=1250, y=300)),
-                P("Dias", F("caos", rx="36%", sem_recorte=True), car("RENUNCIOU", "renuncia,", y=280, tam=140))],
+                P("Dias", BG("estadio", 0.35), car("RENUNCIOU", "renuncia,", y=360, tam=170))],
 "massis": [P(None, BG("estadio", 0.35), num("HARRY MASSIS", "Massis.", antes="PRESIDENTE INTERINO", tam=150)),
            P("primeira", BG("morumbi", 0.3), car("SEM DINHEIRO", "dinheiro.", y=300, tam=150)),
            P("crise", F("protesto2", rx="62%"), car("CRISE NO CAMPO", "campo.", x=600, y=300))],
@@ -207,6 +207,21 @@ V = {
 "pergunta": [P(None, F("caos", rx="58%"), num("O SOBERANO VAI VOLTAR?", "voltar?", tam=130))],
 "cta": [P(None, BG("estadio", 0.3), {"tipo": "fim", "em": 0.2})],
 }
+# texto grande nunca sobre o rosto: com recorte, o número vai para o lado oposto e cabe em meia tela
+for planos in V.values():
+    for p in planos:
+        fr = next((l for l in p["camadas"] if l.get("recorte")), None)
+        if not fr: continue
+        dir_ = float(fr["rx"].rstrip("%")) >= 50
+        fr["rx"] = "72%" if dir_ else "28%"
+        for l in p["camadas"]:
+            if l["tipo"] == "numero":
+                l["lado"] = "esq" if dir_ else "dir"
+                txt = l.get("valor") or f"{l.get('prefixo','')}{l.get('conta','')}{l.get('sufixo','')}"
+                l["tam"] = int(min(l.get("tam", 230), 820 / (0.46 * max(1, len(txt)))))
+            if l["tipo"] == "carimbo":
+                l["x"] = 500 if dir_ else 1420
+                l["y"] = max(l.get("y", 300), 640)
 cenas = []
 for cid, txt in T:
     cenas.append({"id": cid, "texto": txt, "planos": V[cid]})

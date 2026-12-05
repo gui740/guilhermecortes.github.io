@@ -151,14 +151,15 @@
        ],
        "credito": "Foto: AP / saopaulofc.net",
        "recorte": "quedaspfc/fotos/ceni05b-recorte.png",
-       "rx": "64%"
+       "rx": "72%"
       },
       {
        "tipo": "numero",
        "em": "Soberano.",
        "valor": "SOBERANO",
        "antes": "O APELIDO",
-       "tam": 200
+       "tam": 200,
+       "lado": "esq"
       }
      ]
     }
@@ -201,13 +202,13 @@
        ],
        "credito": "Foto: Divulgação / SPFC",
        "recorte": "quedaspfc/fotos/casares2-recorte.png",
-       "rx": "38%"
+       "rx": "28%"
       },
       {
        "tipo": "carimbo",
        "texto": "1º IMPEACHMENT",
-       "x": 1380,
-       "y": 330,
+       "x": 1420,
+       "y": 640,
        "rot": -4,
        "em": "impeachment"
       }
@@ -349,14 +350,15 @@
        ],
        "credito": "Foto: Acervo SPFC",
        "recorte": "quedaspfc/f2/tele-recorte.png",
-       "rx": "66%"
+       "rx": "72%"
       },
       {
        "tipo": "numero",
        "em": "Telê",
        "valor": "TELÊ SANTANA",
        "antes": "O TÉCNICO",
-       "tam": 150
+       "tam": 148,
+       "lado": "esq"
       }
      ]
     },
@@ -376,8 +378,8 @@
       {
        "tipo": "carimbo",
        "texto": "RAÍ, O CAPITÃO",
-       "x": 1300,
-       "y": 250,
+       "x": 560,
+       "y": 700,
        "rot": -4,
        "em": "Raí."
       }
@@ -416,12 +418,14 @@
      "camadas": [
       {
        "tipo": "foto",
-       "src": "quedaspfc/f2/quadro92.jpg",
+       "src": "quedaspfc/f2/rai_tele.jpg",
        "kb": [
-        1.0,
-        1.08
+        1.04,
+        1.14
        ],
-       "credito": "Arte: SPFC"
+       "credito": "Foto: Acervo pessoal / SPFC",
+       "foco": "50% 30%",
+       "brilho": 0.35
       },
       {
        "tipo": "numero",
@@ -694,13 +698,13 @@
      "camadas": [
       {
        "tipo": "foto",
-       "src": "quedaspfc/f2/hexa.jpg",
+       "src": "quedaspfc/f2/aerea.jpg",
        "kb": [
-        1.04,
-        1.14
+        1.1,
+        1.0
        ],
-       "credito": "Arte: SPFC",
-       "brilho": 0.5
+       "credito": "Foto: Nori Kanashiro / saopaulofc.net",
+       "brilho": 0.45
       },
       {
        "tipo": "numero",
@@ -748,7 +752,7 @@
        ],
        "credito": "Foto: AP / saopaulofc.net",
        "recorte": "quedaspfc/fotos/ceni05b-recorte.png",
-       "rx": "34%",
+       "rx": "28%",
        "ralt": 90
       },
       {
@@ -756,7 +760,8 @@
        "em": "Ceni",
        "valor": "ROGÉRIO CENI",
        "antes": "NO GOL",
-       "tam": 150
+       "tam": 148,
+       "lado": "dir"
       }
      ]
     },
@@ -896,13 +901,13 @@
        ],
        "credito": "Foto: AP / saopaulofc.net",
        "recorte": "quedaspfc/fotos/ceni05b-recorte.png",
-       "rx": "62%"
+       "rx": "72%"
       },
       {
        "tipo": "carimbo",
        "texto": "GOL DO GOLEIRO",
-       "x": 560,
-       "y": 300,
+       "x": 500,
+       "y": 640,
        "rot": -4,
        "em": "Ceni."
       }
@@ -976,14 +981,14 @@
        ],
        "credito": "Foto: AP / saopaulofc.net",
        "recorte": "quedaspfc/fotos/ceni05b-recorte.png",
-       "rx": "60%",
+       "rx": "72%",
        "ralt": 94
       },
       {
        "tipo": "carimbo",
        "texto": "CENI × LIVERPOOL",
-       "x": 560,
-       "y": 280,
+       "x": 500,
+       "y": 640,
        "rot": -4,
        "em": "Liverpool."
       }
@@ -1071,14 +1076,15 @@
        ],
        "credito": "Foto: saopaulofc.net",
        "recorte": "quedaspfc/f2/muricy-recorte.png",
-       "rx": "64%"
+       "rx": "72%"
       },
       {
        "tipo": "numero",
        "em": "Muricy",
        "valor": "MURICY",
        "antes": "O TÉCNICO",
-       "tam": 170
+       "tam": 170,
+       "lado": "esq"
       }
      ]
     },
@@ -1212,13 +1218,14 @@
        ],
        "credito": "Foto: AP / saopaulofc.net",
        "recorte": "quedaspfc/fotos/ceni05b-recorte.png",
-       "rx": "64%"
+       "rx": "72%"
       },
       {
        "tipo": "numero",
        "em": "Soberano.",
        "valor": "SOBERANO",
-       "tam": 210
+       "tam": 210,
+       "lado": "esq"
       }
      ]
     }
@@ -1259,14 +1266,15 @@
        ],
        "credito": "Foto: saopaulofc.net",
        "recorte": "quedaspfc/f2/juvenal14-recorte.png",
-       "rx": "62%"
+       "rx": "72%"
       },
       {
        "tipo": "numero",
        "em": "Juvêncio.",
        "valor": "JUVENAL JUVÊNCIO",
        "antes": "PRESIDENTE",
-       "tam": 130
+       "tam": 111,
+       "lado": "esq"
       }
      ]
     },
@@ -1304,13 +1312,13 @@
        ],
        "credito": "Foto: Tom Dib / Lancepress!",
        "recorte": "quedaspfc/fotos/juvenal-recorte.png",
-       "rx": "40%"
+       "rx": "28%"
       },
       {
        "tipo": "carimbo",
        "texto": "O MAIS PODEROSO",
-       "x": 1350,
-       "y": 300,
+       "x": 1420,
+       "y": 700,
        "rot": -4,
        "em": "poderoso"
       }
@@ -1354,13 +1362,13 @@
        ],
        "credito": "Foto: Tom Dib / Lancepress!",
        "recorte": "quedaspfc/fotos/juvenal-recorte.png",
-       "rx": "38%"
+       "rx": "28%"
       },
       {
        "tipo": "carimbo",
        "texto": "3º MANDATO",
-       "x": 1350,
-       "y": 300,
+       "x": 1420,
+       "y": 640,
        "rot": -4,
        "em": "mandato."
       }
@@ -1378,13 +1386,13 @@
        ],
        "credito": "Foto: saopaulofc.net",
        "recorte": "quedaspfc/f2/juvenal14-recorte.png",
-       "rx": "64%"
+       "rx": "72%"
       },
       {
        "tipo": "carimbo",
        "texto": "NA JUSTIÇA",
-       "x": 600,
-       "y": 300,
+       "x": 500,
+       "y": 640,
        "rot": -4,
        "em": "Justiça,"
       }
@@ -1430,13 +1438,14 @@
        ],
        "credito": "Foto: saopaulofc.net",
        "recorte": "quedaspfc/f2/muricy-recorte.png",
-       "rx": "36%"
+       "rx": "28%"
       },
       {
        "tipo": "numero",
        "em": "2009,",
        "valor": "2009",
-       "tam": 200
+       "tam": 200,
+       "lado": "dir"
       }
      ]
     },
@@ -1480,13 +1489,13 @@
        ],
        "credito": "Foto: saopaulofc.net",
        "recorte": "quedaspfc/f2/muricy-recorte.png",
-       "rx": "62%"
+       "rx": "72%"
       },
       {
        "tipo": "carimbo",
        "texto": "DEMITIDO",
-       "x": 600,
-       "y": 300,
+       "x": 500,
+       "y": 640,
        "rot": -4,
        "em": "demitido."
       }
@@ -1504,13 +1513,13 @@
        ],
        "credito": "Foto: Maurício Rummens / Fotoarena / Lancepress!",
        "recorte": "quedaspfc/fotos/tecnicos15-recorte.png",
-       "rx": "60%"
+       "rx": "72%"
       },
       {
        "tipo": "carimbo",
        "texto": "TROCA DE TREINADORES",
-       "x": 640,
-       "y": 300,
+       "x": 500,
+       "y": 640,
        "rot": -4,
        "em": "treinadores"
       }
@@ -1815,13 +1824,13 @@
        ],
        "credito": "Foto: saopaulofc.net",
        "recorte": "quedaspfc/f2/muricy-recorte.png",
-       "rx": "64%"
+       "rx": "72%"
       },
       {
        "tipo": "carimbo",
        "texto": "MURICY VOLTA",
-       "x": 600,
-       "y": 300,
+       "x": 500,
+       "y": 640,
        "rot": -4,
        "em": "voltou"
       }
@@ -1889,14 +1898,15 @@
        ],
        "credito": "Foto: saopaulofc.net",
        "recorte": "quedaspfc/f2/muricy-recorte.png",
-       "rx": "64%"
+       "rx": "72%"
       },
       {
        "tipo": "numero",
        "em": "vice-campeão",
        "valor": "VICE",
        "rotulo": "BRASILEIRO 2014",
-       "tam": 220
+       "tam": 220,
+       "lado": "esq"
       }
      ]
     },
@@ -1961,13 +1971,13 @@
        ],
        "credito": "Foto: Tom Dib / Lancepress!",
        "recorte": "quedaspfc/fotos/juvenal-recorte.png",
-       "rx": "38%"
+       "rx": "28%"
       },
       {
        "tipo": "carimbo",
        "texto": "APOIO DE JUVENAL",
-       "x": 1350,
-       "y": 300,
+       "x": 1420,
+       "y": 700,
        "rot": -4,
        "em": "Juvenal."
       }
@@ -2082,14 +2092,15 @@
        ],
        "credito": "Foto: saopaulofc.net",
        "recorte": "quedaspfc/f2/leco-recorte.png",
-       "rx": "62%"
+       "rx": "72%"
       },
       {
        "tipo": "numero",
        "em": "Leco,",
        "valor": "LECO",
        "antes": "ASSUME O VICE",
-       "tam": 200
+       "tam": 200,
+       "lado": "esq"
       }
      ]
     }
@@ -2130,13 +2141,14 @@
        ],
        "credito": "Foto: AP / saopaulofc.net",
        "recorte": "quedaspfc/fotos/ceni05b-recorte.png",
-       "rx": "62%"
+       "rx": "72%"
       },
       {
        "tipo": "numero",
        "em": "ídolo",
        "valor": "MAIOR ÍDOLO",
-       "tam": 160
+       "tam": 160,
+       "lado": "esq"
       }
      ]
     },
@@ -2160,13 +2172,13 @@
         1.04,
         1.1
        ],
-       "rx": "64%"
+       "rx": "72%"
       },
       {
        "tipo": "carimbo",
        "texto": "FIM DE UMA ERA",
-       "x": 520,
-       "y": 300,
+       "x": 500,
+       "y": 640,
        "rot": -4,
        "em": "luvas"
       }
@@ -2254,7 +2266,7 @@
        ],
        "credito": "Foto: saopaulofc.net",
        "recorte": "quedaspfc/f2/leco-recorte.png",
-       "rx": "62%"
+       "rx": "72%"
       },
       {
        "tipo": "capitulo",
@@ -2275,13 +2287,13 @@
        ],
        "credito": "Foto: saopaulofc.net",
        "recorte": "quedaspfc/f2/leco-recorte.png",
-       "rx": "36%"
+       "rx": "28%"
       },
       {
        "tipo": "carimbo",
        "texto": "INSTABILIDADE",
-       "x": 1350,
-       "y": 300,
+       "x": 1420,
+       "y": 640,
        "rot": -4,
        "em": "instabilidade."
       }
@@ -2299,14 +2311,15 @@
        ],
        "credito": "Foto: Rubens Chiri / Perspectiva",
        "recorte": "quedaspfc/f2/bauza-recorte.png",
-       "rx": "64%"
+       "rx": "72%"
       },
       {
        "tipo": "numero",
        "em": "Bauza",
        "valor": "BAUZA",
        "antes": "2016",
-       "tam": 190
+       "tam": 190,
+       "lado": "esq"
       }
      ]
     },
@@ -2354,14 +2367,15 @@
        ],
        "credito": "Foto: AP / saopaulofc.net",
        "recorte": "quedaspfc/fotos/ceni05b-recorte.png",
-       "rx": "62%"
+       "rx": "72%"
       },
       {
        "tipo": "numero",
        "em": "técnico,",
        "valor": "CENI TÉCNICO",
        "antes": "2017",
-       "tam": 160
+       "tam": 148,
+       "lado": "esq"
       }
      ]
     },
@@ -2401,13 +2415,14 @@
        ],
        "credito": "Foto: saopaulofc.net",
        "recorte": "quedaspfc/f2/dorival-recorte.png",
-       "rx": "64%"
+       "rx": "72%"
       },
       {
        "tipo": "numero",
        "em": "Dorival",
        "valor": "DORIVAL",
-       "tam": 190
+       "tam": 190,
+       "lado": "esq"
       }
      ]
     },
@@ -2451,14 +2466,15 @@
        ],
        "credito": "Foto: saopaulofc.net",
        "recorte": "quedaspfc/f2/aguirre-recorte.png",
-       "rx": "64%"
+       "rx": "72%"
       },
       {
        "tipo": "numero",
        "em": "Aguirre,",
        "valor": "AGUIRRE",
        "antes": "2018",
-       "tam": 190
+       "tam": 190,
+       "lado": "esq"
       }
      ]
     },
@@ -2518,13 +2534,13 @@
        ],
        "credito": "Foto: saopaulofc.net",
        "recorte": "quedaspfc/f2/aguirre-recorte.png",
-       "rx": "36%"
+       "rx": "28%"
       },
       {
        "tipo": "carimbo",
        "texto": "DEMITIDO",
-       "x": 1350,
-       "y": 300,
+       "x": 1420,
+       "y": 640,
        "rot": -4,
        "em": "demitido",
        "tam": 150
@@ -2548,14 +2564,15 @@
        ],
        "credito": "Foto: saopaulofc.net",
        "recorte": "quedaspfc/f2/diniz-recorte.png",
-       "rx": "64%"
+       "rx": "72%"
       },
       {
        "tipo": "numero",
        "em": "Diniz",
        "valor": "DINIZ",
        "antes": "2020",
-       "tam": 190
+       "tam": 190,
+       "lado": "esq"
       }
      ]
     },
@@ -2615,13 +2632,13 @@
        ],
        "credito": "Foto: saopaulofc.net",
        "recorte": "quedaspfc/f2/diniz-recorte.png",
-       "rx": "36%"
+       "rx": "28%"
       },
       {
        "tipo": "carimbo",
        "texto": "DEMITIDO",
-       "x": 1350,
-       "y": 300,
+       "x": 1420,
+       "y": 640,
        "rot": -4,
        "em": "demitido,",
        "tam": 150
@@ -2666,13 +2683,13 @@
        ],
        "credito": "Foto: Maurício Rummens / Fotoarena / Lancepress!",
        "recorte": "quedaspfc/fotos/tecnicos15-recorte.png",
-       "rx": "62%"
+       "rx": "72%"
       },
       {
        "tipo": "carimbo",
        "texto": "CARROSSEL DE TÉCNICOS",
-       "x": 600,
-       "y": 300,
+       "x": 500,
+       "y": 640,
        "rot": -4,
        "em": "técnico"
       }
@@ -2895,14 +2912,15 @@
        ],
        "credito": "Foto: Divulgação / SPFC",
        "recorte": "quedaspfc/fotos/casares2-recorte.png",
-       "rx": "62%"
+       "rx": "72%"
       },
       {
        "tipo": "numero",
        "em": "Casares",
        "valor": "JULIO CASARES",
        "antes": "2020",
-       "tam": 150
+       "tam": 137,
+       "lado": "esq"
       }
      ]
     },
@@ -2965,14 +2983,15 @@
        ],
        "credito": "Foto: saopaulofc.net",
        "recorte": "quedaspfc/f2/crespo-recorte.png",
-       "rx": "64%"
+       "rx": "72%"
       },
       {
        "tipo": "numero",
        "em": "Crespo,",
        "valor": "CRESPO",
        "antes": "MAIO DE 2021",
-       "tam": 190
+       "tam": 190,
+       "lado": "esq"
       }
      ]
     },
@@ -3139,14 +3158,15 @@
        ],
        "credito": "Foto: saopaulofc.net",
        "recorte": "quedaspfc/f2/dorival-recorte.png",
-       "rx": "62%"
+       "rx": "72%"
       },
       {
        "tipo": "numero",
        "em": "Dorival",
        "valor": "DORIVAL",
        "antes": "DE VOLTA",
-       "tam": 190
+       "tam": 190,
+       "lado": "esq"
       }
      ]
     },
@@ -3479,13 +3499,13 @@
        ],
        "credito": "Foto: Divulgação / SPFC",
        "recorte": "quedaspfc/fotos/casares2-recorte.png",
-       "rx": "38%"
+       "rx": "28%"
       },
       {
        "tipo": "carimbo",
        "texto": "IMPEACHMENT",
-       "x": 1350,
-       "y": 300,
+       "x": 1420,
+       "y": 640,
        "rot": -4,
        "em": "impeachment",
        "tam": 130
@@ -3540,21 +3560,21 @@
      "camadas": [
       {
        "tipo": "foto",
-       "src": "quedaspfc/fotos/caos.jpg",
+       "src": "quedaspfc/fotos/estadio.jpg",
        "kb": [
-        1.04,
-        1.14
+        1.12,
+        1.04
        ],
-       "credito": "Foto: Rubens Chiri / saopaulofc.net"
+       "brilho": 0.35
       },
       {
        "tipo": "carimbo",
        "texto": "RENUNCIOU",
        "x": 960,
-       "y": 280,
+       "y": 360,
        "rot": -4,
        "em": "renuncia,",
-       "tam": 140
+       "tam": 170
       }
      ]
     }
@@ -3619,13 +3639,13 @@
        ],
        "credito": "Foto: Peter Leone / Ofotográfico / Folhapress",
        "recorte": "quedaspfc/fotos/protesto2-recorte.png",
-       "rx": "62%"
+       "rx": "72%"
       },
       {
        "tipo": "carimbo",
        "texto": "CRISE NO CAMPO",
-       "x": 600,
-       "y": 300,
+       "x": 500,
+       "y": 640,
        "rot": -4,
        "em": "campo."
       }
@@ -3767,14 +3787,15 @@
        ],
        "credito": "Foto: Peter Leone / Ofotográfico / Folhapress",
        "recorte": "quedaspfc/fotos/protesto2-recorte.png",
-       "rx": "62%"
+       "rx": "72%"
       },
       {
        "tipo": "numero",
        "em": "décimo",
        "valor": "11º",
        "rotulo": "BRASILEIRÃO 2026",
-       "tam": 260
+       "tam": 260,
+       "lado": "esq"
       }
      ]
     },
@@ -3811,14 +3832,15 @@
        ],
        "credito": "Foto: Peter Leone / Ofotográfico / Folhapress",
        "recorte": "quedaspfc/fotos/protesto2-recorte.png",
-       "rx": "38%"
+       "rx": "28%"
       },
       {
        "tipo": "numero",
        "em": "dezoito",
        "valor": "18",
        "rotulo": "ANOS SEM BRASILEIRÃO",
-       "tam": 280
+       "tam": 280,
+       "lado": "dir"
       }
      ]
     },
@@ -4091,13 +4113,14 @@
        ],
        "credito": "Foto: Rubens Chiri / saopaulofc.net",
        "recorte": "quedaspfc/fotos/caos-recorte.png",
-       "rx": "58%"
+       "rx": "72%"
       },
       {
        "tipo": "numero",
        "em": "voltar?",
        "valor": "O SOBERANO VAI VOLTAR?",
-       "tam": 130
+       "tam": 81,
+       "lado": "esq"
       }
      ]
     }
