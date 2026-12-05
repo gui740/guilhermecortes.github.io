@@ -1,0 +1,4093 @@
+{
+ "id": "quedaspfc2",
+ "titulo": "A QUEDA DO SOBERANO",
+ "formato": "16:9",
+ "chaves": [
+  "Soberano",
+  "bilhão",
+  "impeachment",
+  "cair",
+  "Mundial",
+  "mundo",
+  "Liverpool",
+  "Barcelona",
+  "Milan",
+  "Libertadores",
+  "tricampeão",
+  "tri",
+  "Ceni",
+  "Rogério",
+  "Telê",
+  "Raí",
+  "Sul-Americana",
+  "rebaixamento",
+  "corrupção",
+  "renunciou",
+  "renuncia",
+  "jejum",
+  "dívida",
+  "Copa",
+  "Supercopa",
+  "conta",
+  "dinheiro",
+  "salários",
+  "Brasileirão",
+  "Justiça",
+  "Muricy",
+  "Juvenal",
+  "hexacampeão",
+  "demitido",
+  "Diniz",
+  "Aguirre",
+  "Bauza",
+  "Dorival",
+  "Crespo",
+  "Casares",
+  "Flamengo",
+  "Palmeiras",
+  "voltar",
+  "queda"
+ ],
+ "musica": {
+  "auge": "biblioteca/musica/epic-blockbuster-2.mp3",
+  "queda": "biblioteca/musica/tension.mp3",
+  "fim": "biblioteca/musica/dark-ambient.mp3"
+ },
+ "atos": [
+  [
+   0,
+   "queda",
+   0.0
+  ],
+  [
+   2,
+   "auge",
+   20.0
+  ],
+  [
+   11,
+   "queda",
+   0.0
+  ],
+  [
+   29,
+   "auge",
+   60.0
+  ],
+  [
+   34,
+   "queda",
+   90.0
+  ],
+  [
+   40,
+   "fim",
+   20.0
+  ]
+ ],
+ "cenas": [
+  {
+   "id": "gancho",
+   "texto": "Em dezembro de 2005, o São Paulo era campeão do mundo. Três anos depois, já tinha três Brasileiros seguidos. Era o clube mais vitorioso do país, e a torcida tinha até um apelido para ele: Soberano.",
+   "planos": [
+    {
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/fotos/sp05b.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: AP / saopaulofc.net",
+       "foco": "50% 30%"
+      },
+      {
+       "tipo": "placar",
+       "a": "LIV",
+       "b": "SAO",
+       "ga": 0,
+       "gb": 1,
+       "escA": "liverpool.svg",
+       "escB": "sao-paulo.png",
+       "rotulo": "FINAL · MUNDIAL",
+       "tempo": "2005",
+       "em": 0.3
+      }
+     ]
+    },
+    {
+     "de": "Três",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/fotos/br2008a.jpg",
+       "kb": [
+        1.0,
+        1.12
+       ],
+       "credito": "Foto: saopaulofc.net",
+       "foco": "50% 25%"
+      },
+      {
+       "tipo": "carimbo",
+       "texto": "TRI BRASILEIRO",
+       "x": 960,
+       "y": 300,
+       "rot": -4,
+       "em": "seguidos."
+      }
+     ]
+    },
+    {
+     "de": "Era",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/fotos/ceni05b.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: AP / saopaulofc.net",
+       "recorte": "quedaspfc/fotos/ceni05b-recorte.png",
+       "rx": "64%"
+      },
+      {
+       "tipo": "numero",
+       "em": "Soberano.",
+       "valor": "SOBERANO",
+       "antes": "O APELIDO",
+       "tam": 200
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hoje",
+   "texto": "Dezoito anos depois, o mesmo clube deve mais de um bilhão de reais, viveu o primeiro impeachment da sua história, atrasou salários e passou o Brasileirão de 2026 olhando para a zona de rebaixamento. Neste vídeo, a gente vai contar, ano a ano, como o Soberano chegou até aqui. É uma história de glória, de vaidade, de política e de contas que não fecharam.",
+   "planos": [
+    {
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/fotos/morumbi.jpg",
+       "kb": [
+        1.1,
+        1.2
+       ],
+       "brilho": 0.4
+      },
+      {
+       "tipo": "numero",
+       "em": "bilhão",
+       "rotulo": "EM DÍVIDAS",
+       "conta": 1,
+       "prefixo": "R$ ",
+       "sufixo": " BILHÃO"
+      }
+     ]
+    },
+    {
+     "de": "viveu",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/fotos/casares2.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: Divulgação / SPFC",
+       "recorte": "quedaspfc/fotos/casares2-recorte.png",
+       "rx": "38%"
+      },
+      {
+       "tipo": "carimbo",
+       "texto": "1º IMPEACHMENT",
+       "x": 1380,
+       "y": 330,
+       "rot": -4,
+       "em": "impeachment"
+      }
+     ]
+    },
+    {
+     "de": "atrasou",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/fotos/protesto1.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: Rafaela Cardoso / Lance!"
+      },
+      {
+       "tipo": "carimbo",
+       "texto": "SALÁRIOS ATRASADOS",
+       "x": 960,
+       "y": 300,
+       "rot": 4,
+       "em": "salários"
+      }
+     ]
+    },
+    {
+     "de": "olhando",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/f2/torcida26.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: saopaulofc.net",
+       "brilho": 0.55
+      },
+      {
+       "tipo": "carimbo",
+       "texto": "ZONA DE REBAIXAMENTO",
+       "x": 960,
+       "y": 320,
+       "rot": -4,
+       "em": "rebaixamento"
+      }
+     ]
+    },
+    {
+     "de": "Neste",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/f2/aerea.jpg",
+       "kb": [
+        1.0,
+        1.15
+       ],
+       "credito": "Foto: Nori Kanashiro / saopaulofc.net"
+      },
+      {
+       "tipo": "numero",
+       "em": "ano",
+       "valor": "ANO A ANO",
+       "tam": 170
+      }
+     ]
+    },
+    {
+     "de": "glória,",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/fotos/estadio.jpg",
+       "kb": [
+        1.12,
+        1.04
+       ],
+       "brilho": 0.3
+      },
+      {
+       "tipo": "capitulo",
+       "numero": "FUTEXPLICANDO APRESENTA",
+       "titulo": "A QUEDA DO SOBERANO"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tele",
+   "texto": "Para entender a queda, é preciso entender o tamanho do São Paulo. No começo dos anos noventa, o clube montou um dos maiores times da história do futebol brasileiro. O técnico era Telê Santana. O capitão era Raí. E o São Paulo do Telê jogava bonito e ganhava tudo.",
+   "planos": [
+    {
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/f2/poster92.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Pôster: Placar / Acervo SPFC",
+       "brilho": 0.45
+      },
+      {
+       "tipo": "capitulo",
+       "numero": "CAPÍTULO 1",
+       "titulo": "A ORIGEM DO SOBERANO"
+      }
+     ]
+    },
+    {
+     "de": "No",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/f2/poster93.jpg",
+       "kb": [
+        1.0,
+        1.1
+       ],
+       "credito": "Pôster: O Mundo do Futebol / Acervo SPFC",
+       "foco": "50% 35%"
+      }
+     ]
+    },
+    {
+     "de": "técnico",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/f2/tele.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: Acervo SPFC",
+       "recorte": "quedaspfc/f2/tele-recorte.png",
+       "rx": "66%"
+      },
+      {
+       "tipo": "numero",
+       "em": "Telê",
+       "valor": "TELÊ SANTANA",
+       "antes": "O TÉCNICO",
+       "tam": 150
+      }
+     ]
+    },
+    {
+     "de": "capitão",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/f2/rai_tele.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: Acervo pessoal / SPFC",
+       "foco": "50% 30%"
+      },
+      {
+       "tipo": "carimbo",
+       "texto": "RAÍ, O CAPITÃO",
+       "x": 1300,
+       "y": 250,
+       "rot": -4,
+       "em": "Raí."
+      }
+     ]
+    },
+    {
+     "de": "jogava",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/f2/tele_taca.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: Teófilo Pereira / Acervo SPFC",
+       "foco": "50% 35%"
+      },
+      {
+       "tipo": "carimbo",
+       "texto": "GANHAVA TUDO",
+       "x": 640,
+       "y": 300,
+       "rot": -4,
+       "em": "tudo."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lib92",
+   "texto": "Em 1992, o São Paulo conquista a sua primeira Libertadores, nos pênaltis, contra o Newell's Old Boys, num Morumbi lotado. Meses depois, em Tóquio, vence o Barcelona de Johan Cruyff por dois a um, com dois gols de Raí, e é campeão do mundo pela primeira vez.",
+   "planos": [
+    {
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/f2/quadro92.jpg",
+       "kb": [
+        1.0,
+        1.08
+       ],
+       "credito": "Arte: SPFC"
+      },
+      {
+       "tipo": "numero",
+       "em": "1992,",
+       "valor": "1992",
+       "rotulo": "1ª LIBERTADORES",
+       "tam": 220
+      }
+     ]
+    },
+    {
+     "de": "Newell's",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/f2/placar92.jpg",
+       "kb": [
+        1.02,
+        1.1
+       ],
+       "credito": "Reprodução: Placar / SPFC"
+      },
+      {
+       "tipo": "placar",
+       "a": "SAO",
+       "b": "NEW",
+       "ga": 1,
+       "gb": 0,
+       "escA": "sao-paulo.png",
+       "escB": "newells-old-boys.png",
+       "rotulo": "FINAL · LIBERTADORES",
+       "tempo": "PÊNALTIS",
+       "em": 0.2
+      }
+     ]
+    },
+    {
+     "de": "Meses",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/f2/poster92.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Pôster: Placar / Acervo SPFC",
+       "foco": "50% 30%"
+      },
+      {
+       "tipo": "numero",
+       "em": "dois",
+       "valor": "2 × 1",
+       "rotulo": "SÃO PAULO × BARCELONA · TÓQUIO",
+       "tam": 220
+      }
+     ]
+    },
+    {
+     "de": "campeão",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/f2/rai_tele.jpg",
+       "kb": [
+        1.1,
+        1.2
+       ],
+       "credito": "Foto: Acervo pessoal / SPFC",
+       "foco": "50% 25%"
+      },
+      {
+       "tipo": "carimbo",
+       "texto": "CAMPEÃO DO MUNDO",
+       "x": 960,
+       "y": 280,
+       "rot": -4,
+       "em": "mundo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mun93",
+   "texto": "Em 1993, a dose se repete. Bicampeão da Libertadores e, de novo, campeão mundial, agora contra o Milan, por três a dois, com um gol de calcanhar de Müller nos minutos finais. O São Paulo virava referência no mundo inteiro.",
+   "planos": [
+    {
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/f2/poster93.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Pôster: O Mundo do Futebol / Acervo SPFC",
+       "foco": "50% 30%"
+      },
+      {
+       "tipo": "numero",
+       "em": "1993,",
+       "valor": "1993",
+       "rotulo": "A DOSE SE REPETE",
+       "tam": 220
+      }
+     ]
+    },
+    {
+     "de": "Bicampeão",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/f2/tele_taca.jpg",
+       "kb": [
+        1.1,
+        1.2
+       ],
+       "credito": "Foto: Teófilo Pereira / Acervo SPFC",
+       "foco": "50% 30%"
+      },
+      {
+       "tipo": "carimbo",
+       "texto": "BI DA LIBERTADORES",
+       "x": 1300,
+       "y": 280,
+       "rot": -4,
+       "em": "Libertadores"
+      }
+     ]
+    },
+    {
+     "de": "Milan,",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/f2/poster93.jpg",
+       "kb": [
+        1.12,
+        1.22
+       ],
+       "credito": "Pôster: O Mundo do Futebol / Acervo SPFC",
+       "foco": "50% 60%",
+       "brilho": 0.55
+      },
+      {
+       "tipo": "numero",
+       "em": "três",
+       "valor": "3 × 2",
+       "rotulo": "SÃO PAULO × MILAN",
+       "tam": 230
+      }
+     ]
+    },
+    {
+     "de": "virava",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/f2/aerea.jpg",
+       "kb": [
+        1.05,
+        1.15
+       ],
+       "credito": "Foto: Nori Kanashiro / saopaulofc.net"
+      },
+      {
+       "tipo": "carimbo",
+       "texto": "REFERÊNCIA MUNDIAL",
+       "x": 960,
+       "y": 300,
+       "rot": -4,
+       "em": "mundo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "estrutura",
+   "texto": "E o sucesso não ficava só dentro de campo. O clube tinha estádio próprio, o Morumbi, um centro de treinamento na Barra Funda e, mais tarde, o Reffis, um centro de reabilitação que virou modelo no país. Em Cotia, a base revelava jogadores e gerava dinheiro com vendas. O São Paulo era visto como o clube mais organizado do Brasil.",
+   "planos": [
+    {
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/f2/aerea.jpg",
+       "kb": [
+        1.15,
+        1.02
+       ],
+       "credito": "Foto: Nori Kanashiro / saopaulofc.net"
+      },
+      {
+       "tipo": "carimbo",
+       "texto": "ESTÁDIO PRÓPRIO",
+       "x": 960,
+       "y": 280,
+       "rot": -4,
+       "em": "Morumbi,"
+      }
+     ]
+    },
+    {
+     "de": "centro",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/fotos/estadio.jpg",
+       "kb": [
+        1.12,
+        1.04
+       ],
+       "brilho": 0.45
+      },
+      {
+       "tipo": "numero",
+       "em": "Barra",
+       "valor": "CT BARRA FUNDA",
+       "tam": 150
+      }
+     ]
+    },
+    {
+     "de": "Reffis,",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/f2/reffis.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: saopaulofc.net"
+      },
+      {
+       "tipo": "carimbo",
+       "texto": "REFFIS",
+       "x": 600,
+       "y": 260,
+       "rot": -4,
+       "em": "Reffis,"
+      }
+     ]
+    },
+    {
+     "de": "Cotia,",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/f2/cotia.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: Miguel Schincariol / São Paulo FC"
+      },
+      {
+       "tipo": "carimbo",
+       "texto": "BASE DE COTIA",
+       "x": 1300,
+       "y": 260,
+       "rot": -4,
+       "em": "Cotia,"
+      }
+     ]
+    },
+    {
+     "de": "visto",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/f2/hexa.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Arte: SPFC",
+       "brilho": 0.5
+      },
+      {
+       "tipo": "numero",
+       "em": "organizado",
+       "valor": "O MAIS ORGANIZADO",
+       "rotulo": "DO BRASIL",
+       "tam": 150
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lib05",
+   "texto": "Em 2005, com Paulo Autuori no comando e Rogério Ceni no gol, o São Paulo volta ao topo da América. Na final da Libertadores, empata com o Atlético Paranaense em Porto Alegre e goleia por quatro a zero no Morumbi. É o tricampeonato da Libertadores.",
+   "planos": [
+    {
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/f2/poster05.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Pôster: Lance! / Acervo SPFC",
+       "brilho": 0.45
+      },
+      {
+       "tipo": "capitulo",
+       "numero": "CAPÍTULO 2",
+       "titulo": "O AUGE"
+      }
+     ]
+    },
+    {
+     "de": "Paulo",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/fotos/ceni05b.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: AP / saopaulofc.net",
+       "recorte": "quedaspfc/fotos/ceni05b-recorte.png",
+       "rx": "34%",
+       "ralt": 90
+      },
+      {
+       "tipo": "numero",
+       "em": "Ceni",
+       "valor": "ROGÉRIO CENI",
+       "antes": "NO GOL",
+       "tam": 150
+      }
+     ]
+    },
+    {
+     "de": "final",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/f2/amoroso05.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: Rubens Chiri / Perspectiva"
+      },
+      {
+       "tipo": "placar",
+       "a": "CAP",
+       "b": "SAO",
+       "ga": 1,
+       "gb": 1,
+       "escA": "athletico-pr.png",
+       "escB": "sao-paulo.png",
+       "rotulo": "FINAL · IDA · PORTO ALEGRE",
+       "tempo": "2005",
+       "em": 0.3
+      }
+     ]
+    },
+    {
+     "de": "goleia",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/f2/festa05.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: Rubens Chiri / Perspectiva",
+       "foco": "50% 30%"
+      },
+      {
+       "tipo": "placar",
+       "a": "SAO",
+       "b": "CAP",
+       "ga": 4,
+       "gb": 0,
+       "escA": "sao-paulo.png",
+       "escB": "athletico-pr.png",
+       "rotulo": "FINAL · VOLTA · MORUMBI",
+       "tempo": "14/07/2005",
+       "em": "quatro"
+      }
+     ]
+    },
+    {
+     "de": "tricampeonato",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/f2/poster05.jpg",
+       "kb": [
+        1.0,
+        1.1
+       ],
+       "credito": "Pôster: Lance! / Acervo SPFC"
+      },
+      {
+       "tipo": "carimbo",
+       "texto": "TRI DA LIBERTADORES",
+       "x": 960,
+       "y": 280,
+       "rot": -4,
+       "em": "tricampeonato"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mun05",
+   "texto": "Em dezembro, no Japão, vem o Mundial de Clubes da FIFA. Na semifinal, três a dois no Al-Ittihad, com gol de pênalti do próprio Rogério Ceni. Na final, o adversário é o Liverpool, campeão europeu.",
+   "planos": [
+    {
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/f2/mundial05p.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Pôster: Lance! / Acervo SPFC",
+       "brilho": 0.45
+      },
+      {
+       "tipo": "numero",
+       "em": "Japão,",
+       "valor": "JAPÃO",
+       "rotulo": "MUNDIAL DE CLUBES DA FIFA",
+       "tam": 220
+      }
+     ]
+    },
+    {
+     "de": "semifinal,",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/fotos/sp05c.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: AP / saopaulofc.net",
+       "foco": "50% 30%"
+      },
+      {
+       "tipo": "numero",
+       "em": "três",
+       "valor": "3 × 2",
+       "rotulo": "SÃO PAULO × AL-ITTIHAD",
+       "tam": 200
+      }
+     ]
+    },
+    {
+     "de": "pênalti",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/fotos/ceni05b.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: AP / saopaulofc.net",
+       "recorte": "quedaspfc/fotos/ceni05b-recorte.png",
+       "rx": "62%"
+      },
+      {
+       "tipo": "carimbo",
+       "texto": "GOL DO GOLEIRO",
+       "x": 560,
+       "y": 300,
+       "rot": -4,
+       "em": "Ceni."
+      }
+     ]
+    },
+    {
+     "de": "final,",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/fotos/sp05a.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: AP / saopaulofc.net",
+       "foco": "50% 30%",
+       "brilho": 0.5
+      },
+      {
+       "tipo": "numero",
+       "em": "Liverpool,",
+       "valor": "LIVERPOOL",
+       "rotulo": "CAMPEÃO EUROPEU",
+       "antes": "NA FINAL",
+       "tam": 190
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "final05",
+   "texto": "Mineiro faz o gol aos vinte e sete do primeiro tempo. Depois, é Rogério Ceni contra o Liverpool. Defesa atrás de defesa. O São Paulo vence por um a zero e é tricampeão mundial. Ceni é eleito o melhor jogador do torneio.",
+   "planos": [
+    {
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/fotos/sp05b.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: AP / saopaulofc.net",
+       "foco": "50% 30%"
+      },
+      {
+       "tipo": "placar",
+       "a": "SAO",
+       "b": "LIV",
+       "ga": 1,
+       "gb": 0,
+       "escA": "sao-paulo.png",
+       "escB": "liverpool.svg",
+       "rotulo": "FINAL · YOKOHAMA",
+       "tempo": "27' 1ºT",
+       "em": "gol"
+      }
+     ]
+    },
+    {
+     "de": "Depois,",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/fotos/ceni05b.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: AP / saopaulofc.net",
+       "recorte": "quedaspfc/fotos/ceni05b-recorte.png",
+       "rx": "60%",
+       "ralt": 94
+      },
+      {
+       "tipo": "carimbo",
+       "texto": "CENI × LIVERPOOL",
+       "x": 560,
+       "y": 280,
+       "rot": -4,
+       "em": "Liverpool."
+      }
+     ]
+    },
+    {
+     "de": "vence",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/f2/mundial05p.jpg",
+       "kb": [
+        1.0,
+        1.1
+       ],
+       "credito": "Pôster: Lance! / Acervo SPFC"
+      },
+      {
+       "tipo": "carimbo",
+       "texto": "TRI MUNDIAL",
+       "x": 960,
+       "y": 280,
+       "rot": -4,
+       "em": "mundial."
+      }
+     ]
+    },
+    {
+     "de": "Ceni",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/fotos/sp05a.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: AP / saopaulofc.net",
+       "foco": "50% 30%"
+      },
+      {
+       "tipo": "numero",
+       "em": "melhor",
+       "valor": "MELHOR JOGADOR",
+       "rotulo": "DO MUNDIAL",
+       "tam": 150
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tri",
+   "texto": "E o auge continua. Em 2006, com Muricy Ramalho, o São Paulo é campeão brasileiro. Em 2007, é campeão de novo, com a melhor defesa do campeonato. Em 2008, vem o terceiro título seguido, decidido na última rodada.",
+   "planos": [
+    {
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/f2/br2006.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: saopaulofc.net"
+      },
+      {
+       "tipo": "numero",
+       "em": "2006,",
+       "valor": "2006",
+       "rotulo": "CAMPEÃO BRASILEIRO",
+       "tam": 220
+      }
+     ]
+    },
+    {
+     "de": "Muricy",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/f2/muricy.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: saopaulofc.net",
+       "recorte": "quedaspfc/f2/muricy-recorte.png",
+       "rx": "64%"
+      },
+      {
+       "tipo": "numero",
+       "em": "Muricy",
+       "valor": "MURICY",
+       "antes": "O TÉCNICO",
+       "tam": 170
+      }
+     ]
+    },
+    {
+     "de": "2007,",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/f2/festa07.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: saopaulofc.net"
+      },
+      {
+       "tipo": "numero",
+       "em": "2007,",
+       "valor": "2007",
+       "rotulo": "MELHOR DEFESA",
+       "tam": 220
+      }
+     ]
+    },
+    {
+     "de": "2008,",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/f2/festa08.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: saopaulofc.net"
+      },
+      {
+       "tipo": "numero",
+       "em": "2008,",
+       "valor": "2008",
+       "rotulo": "DECIDIDO NA ÚLTIMA RODADA",
+       "tam": 220
+      }
+     ]
+    },
+    {
+     "de": "decidido",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/fotos/br2008a.jpg",
+       "kb": [
+        1.0,
+        1.1
+       ],
+       "credito": "Foto: saopaulofc.net",
+       "foco": "50% 20%",
+       "brilho": 0.4
+      },
+      {
+       "tipo": "anos",
+       "anos": [
+        "2006",
+        "2007",
+        "2008"
+       ],
+       "y": 330,
+       "em": "seguido,",
+       "ritmo": 0.5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hexa",
+   "texto": "Com isso, o São Paulo se torna o primeiro hexacampeão brasileiro e o único tricampeão seguido da era dos pontos corridos. Foi nessa época que o apelido pegou de vez. O São Paulo era o Soberano.",
+   "planos": [
+    {
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/f2/hexa.jpg",
+       "kb": [
+        1.0,
+        1.1
+       ],
+       "credito": "Arte: SPFC"
+      },
+      {
+       "tipo": "numero",
+       "em": "hexacampeão",
+       "valor": "HEXA",
+       "antes": "O PRIMEIRO",
+       "tam": 230
+      }
+     ]
+    },
+    {
+     "de": "único",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/fotos/br2008a.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: saopaulofc.net",
+       "foco": "50% 20%",
+       "brilho": 0.45
+      },
+      {
+       "tipo": "numero",
+       "em": "único",
+       "valor": "ÚNICO TRI",
+       "rotulo": "SEGUIDO NOS PONTOS CORRIDOS",
+       "tam": 190
+      }
+     ]
+    },
+    {
+     "de": "apelido",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/fotos/ceni05b.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: AP / saopaulofc.net",
+       "recorte": "quedaspfc/fotos/ceni05b-recorte.png",
+       "rx": "64%"
+      },
+      {
+       "tipo": "numero",
+       "em": "Soberano.",
+       "valor": "SOBERANO",
+       "tam": 210
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "juvenal",
+   "texto": "Por trás do campo, quem mandava era Juvenal Juvêncio. Presidente desde 2006, ele comandou o clube no tri brasileiro e se tornou o dirigente mais poderoso do Morumbi.",
+   "planos": [
+    {
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/f2/juvenal05.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: Rubens Chiri / Perspectiva",
+       "brilho": 0.45
+      },
+      {
+       "tipo": "capitulo",
+       "numero": "CAPÍTULO 3",
+       "titulo": "O PODER"
+      }
+     ]
+    },
+    {
+     "de": "Juvenal",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/f2/juvenal14.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: saopaulofc.net",
+       "recorte": "quedaspfc/f2/juvenal14-recorte.png",
+       "rx": "62%"
+      },
+      {
+       "tipo": "numero",
+       "em": "Juvêncio.",
+       "valor": "JUVENAL JUVÊNCIO",
+       "antes": "PRESIDENTE",
+       "tam": 130
+      }
+     ]
+    },
+    {
+     "de": "Presidente",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/f2/juvenal05.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: Rubens Chiri / Perspectiva",
+       "foco": "50% 30%"
+      },
+      {
+       "tipo": "numero",
+       "em": "2006,",
+       "valor": "2006",
+       "antes": "PRESIDENTE DESDE",
+       "tam": 200
+      }
+     ]
+    },
+    {
+     "de": "dirigente",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/fotos/juvenal.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: Tom Dib / Lancepress!",
+       "recorte": "quedaspfc/fotos/juvenal-recorte.png",
+       "rx": "40%"
+      },
+      {
+       "tipo": "carimbo",
+       "texto": "O MAIS PODEROSO",
+       "x": 1350,
+       "y": 300,
+       "rot": -4,
+       "em": "poderoso"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "estatuto",
+   "texto": "Mas o poder cobrou o seu preço. O estatuto do clube foi alterado, e a mudança abriu caminho para um terceiro mandato. Em 2011, Juvenal foi reeleito. A eleição foi parar na Justiça, contestada por opositores. O clube ganhava em campo, mas começava a rachar por dentro.",
+   "planos": [
+    {
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/fotos/estadio.jpg",
+       "kb": [
+        1.12,
+        1.04
+       ],
+       "brilho": 0.3
+      },
+      {
+       "tipo": "numero",
+       "em": "estatuto",
+       "valor": "ESTATUTO",
+       "rotulo": "ALTERADO",
+       "tam": 200
+      }
+     ]
+    },
+    {
+     "de": "terceiro",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/fotos/juvenal.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: Tom Dib / Lancepress!",
+       "recorte": "quedaspfc/fotos/juvenal-recorte.png",
+       "rx": "38%"
+      },
+      {
+       "tipo": "carimbo",
+       "texto": "3º MANDATO",
+       "x": 1350,
+       "y": 300,
+       "rot": -4,
+       "em": "mandato."
+      }
+     ]
+    },
+    {
+     "de": "Justiça,",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/f2/juvenal14.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: saopaulofc.net",
+       "recorte": "quedaspfc/f2/juvenal14-recorte.png",
+       "rx": "64%"
+      },
+      {
+       "tipo": "carimbo",
+       "texto": "NA JUSTIÇA",
+       "x": 600,
+       "y": 300,
+       "rot": -4,
+       "em": "Justiça,"
+      }
+     ]
+    },
+    {
+     "de": "clube",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/f2/aerea.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: Nori Kanashiro / saopaulofc.net",
+       "brilho": 0.5
+      },
+      {
+       "tipo": "carimbo",
+       "texto": "RACHA INTERNO",
+       "x": 960,
+       "y": 300,
+       "rot": -4,
+       "em": "rachar"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "muricy09",
+   "texto": "Em campo, as primeiras rachaduras também apareceram. Em 2009, depois de uma eliminação na Libertadores para o Cruzeiro, Muricy Ramalho foi demitido. O técnico do tri saía, e começava uma troca de treinadores que nunca mais parou.",
+   "planos": [
+    {
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/f2/muricy.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: saopaulofc.net",
+       "recorte": "quedaspfc/f2/muricy-recorte.png",
+       "rx": "36%"
+      },
+      {
+       "tipo": "numero",
+       "em": "2009,",
+       "valor": "2009",
+       "tam": 200
+      }
+     ]
+    },
+    {
+     "de": "eliminação",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/f2/muricy.jpg",
+       "kb": [
+        1.12,
+        1.2
+       ],
+       "credito": "Foto: saopaulofc.net",
+       "foco": "50% 30%",
+       "brilho": 0.45
+      },
+      {
+       "tipo": "placar",
+       "a": "SAO",
+       "b": "CRU",
+       "ga": 0,
+       "gb": 2,
+       "escA": "sao-paulo.png",
+       "escB": "cruzeiro.png",
+       "rotulo": "LIBERTADORES 2009",
+       "tempo": "QUARTAS",
+       "em": "Cruzeiro,"
+      }
+     ]
+    },
+    {
+     "de": "demitido.",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/f2/muricy.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: saopaulofc.net",
+       "recorte": "quedaspfc/f2/muricy-recorte.png",
+       "rx": "62%"
+      },
+      {
+       "tipo": "carimbo",
+       "texto": "DEMITIDO",
+       "x": 600,
+       "y": 300,
+       "rot": -4,
+       "em": "demitido."
+      }
+     ]
+    },
+    {
+     "de": "começava",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/fotos/tecnicos15.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: Maurício Rummens / Fotoarena / Lancepress!",
+       "recorte": "quedaspfc/fotos/tecnicos15-recorte.png",
+       "rx": "60%"
+      },
+      {
+       "tipo": "carimbo",
+       "texto": "TROCA DE TREINADORES",
+       "x": 640,
+       "y": 300,
+       "rot": -4,
+       "em": "treinadores"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "base",
+   "texto": "Ao mesmo tempo, o clube seguia revelando e vendendo talentos. Hernanes, Casemiro e Lucas Moura saíram da base tricolor. Em 2012, Lucas foi vendido ao Paris Saint-Germain, numa das maiores negociações do futebol brasileiro até então. O dinheiro entrava, mas o time não conseguia repetir o auge.",
+   "planos": [
+    {
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/f2/cotia.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: Miguel Schincariol / São Paulo FC"
+      },
+      {
+       "tipo": "carimbo",
+       "texto": "REVELANDO TALENTOS",
+       "x": 960,
+       "y": 280,
+       "rot": -4,
+       "em": "talentos."
+      }
+     ]
+    },
+    {
+     "de": "Hernanes,",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/f2/hernanes.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: saopaulofc.net",
+       "foco": "50% 30%"
+      },
+      {
+       "tipo": "lista",
+       "itens": [
+        {
+         "texto": "HERNANES",
+         "em": "Hernanes,"
+        },
+        {
+         "texto": "CASEMIRO",
+         "em": "Casemiro"
+        },
+        {
+         "texto": "LUCAS MOURA",
+         "em": "Lucas"
+        }
+       ],
+       "y": 170
+      }
+     ]
+    },
+    {
+     "de": "2012,",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/f2/lucas12.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: saopaulofc.net",
+       "foco": "50% 30%"
+      },
+      {
+       "tipo": "numero",
+       "em": "Paris",
+       "valor": "PSG",
+       "antes": "LUCAS VENDIDO AO",
+       "tam": 220
+      }
+     ]
+    },
+    {
+     "de": "dinheiro",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/fotos/estadio.jpg",
+       "kb": [
+        1.12,
+        1.04
+       ],
+       "brilho": 0.35
+      },
+      {
+       "tipo": "carimbo",
+       "texto": "O AUGE NÃO VOLTA",
+       "x": 960,
+       "y": 320,
+       "rot": -4,
+       "em": "auge."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sula12",
+   "texto": "Em 2012, ainda veio um título internacional: a Copa Sul-Americana, contra o Tigre, da Argentina. Uma final estranha. No Morumbi, o Tigre não voltou para o segundo tempo, alegando agressões no vestiário. O São Paulo foi campeão. Ninguém imaginava que aquele seria o último título internacional do clube até hoje.",
+   "planos": [
+    {
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/f2/poster12.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Pôster: Show de Bola / Acervo SPFC",
+       "brilho": 0.5
+      },
+      {
+       "tipo": "numero",
+       "em": "2012,",
+       "valor": "2012",
+       "rotulo": "COPA SUL-AMERICANA",
+       "tam": 220
+      }
+     ]
+    },
+    {
+     "de": "estranha.",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/f2/tigre12b.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: saopaulofc.net"
+      },
+      {
+       "tipo": "carimbo",
+       "texto": "FINAL ESTRANHA",
+       "x": 960,
+       "y": 280,
+       "rot": -4,
+       "em": "estranha."
+      }
+     ]
+    },
+    {
+     "de": "Tigre",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/fotos/estadio.jpg",
+       "kb": [
+        1.12,
+        1.04
+       ],
+       "brilho": 0.35
+      },
+      {
+       "tipo": "numero",
+       "em": "Tigre",
+       "valor": "2 × 0",
+       "rotulo": "O TIGRE NÃO VOLTOU PARA O 2º TEMPO",
+       "tam": 200
+      }
+     ]
+    },
+    {
+     "de": "São",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/f2/tigre12.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: saopaulofc.net",
+       "foco": "50% 30%"
+      },
+      {
+       "tipo": "carimbo",
+       "texto": "CAMPEÃO",
+       "x": 960,
+       "y": 260,
+       "rot": -4,
+       "em": "campeão."
+      }
+     ]
+    },
+    {
+     "de": "Ninguém",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/f2/tigre12.jpg",
+       "kb": [
+        1.12,
+        1.2
+       ],
+       "credito": "Foto: saopaulofc.net",
+       "brilho": 0.4
+      },
+      {
+       "tipo": "numero",
+       "em": "último",
+       "valor": "ÚLTIMO",
+       "rotulo": "TÍTULO INTERNACIONAL ATÉ HOJE",
+       "tam": 220
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t2013",
+   "texto": "Em 2013, o tombo. O São Paulo passou doze jogos seguidos sem vencer e entrou na zona de rebaixamento. Muricy voltou às pressas e salvou o time. Pela primeira vez, a torcida do Soberano conheceu o medo de cair.",
+   "planos": [
+    {
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/fotos/estadio.jpg",
+       "kb": [
+        1.12,
+        1.04
+       ],
+       "brilho": 0.3
+      },
+      {
+       "tipo": "capitulo",
+       "numero": "CAPÍTULO 4",
+       "titulo": "AS RACHADURAS"
+      }
+     ]
+    },
+    {
+     "de": "São",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/fotos/estadio.jpg",
+       "kb": [
+        1.12,
+        1.04
+       ],
+       "brilho": 0.38
+      },
+      {
+       "tipo": "numero",
+       "em": "doze",
+       "valor": "12",
+       "rotulo": "JOGOS SEGUIDOS SEM VENCER",
+       "tam": 280
+      }
+     ]
+    },
+    {
+     "de": "entrou",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/fotos/protesto1.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: Rafaela Cardoso / Lance!",
+       "brilho": 0.5
+      },
+      {
+       "tipo": "carimbo",
+       "texto": "ZONA DE REBAIXAMENTO",
+       "x": 960,
+       "y": 300,
+       "rot": -4,
+       "em": "rebaixamento."
+      }
+     ]
+    },
+    {
+     "de": "Muricy",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/f2/muricy.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: saopaulofc.net",
+       "recorte": "quedaspfc/f2/muricy-recorte.png",
+       "rx": "64%"
+      },
+      {
+       "tipo": "carimbo",
+       "texto": "MURICY VOLTA",
+       "x": 600,
+       "y": 300,
+       "rot": -4,
+       "em": "voltou"
+      }
+     ]
+    },
+    {
+     "de": "Pela",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/f2/torcida24.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: Nilton Fukuda / saopaulofc.net",
+       "brilho": 0.5
+      },
+      {
+       "tipo": "carimbo",
+       "texto": "MEDO DE CAIR",
+       "x": 960,
+       "y": 300,
+       "rot": -4,
+       "em": "cair."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t2014",
+   "texto": "Em 2014, um respiro. Com Kaká de volta e Muricy no banco, o time foi vice-campeão brasileiro. Parecia o começo da reconstrução. Não era.",
+   "planos": [
+    {
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/f2/aerea.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: Nori Kanashiro / saopaulofc.net",
+       "brilho": 0.55
+      },
+      {
+       "tipo": "numero",
+       "em": "2014,",
+       "valor": "2014",
+       "rotulo": "UM RESPIRO",
+       "tam": 220
+      }
+     ]
+    },
+    {
+     "de": "Kaká",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/f2/muricy.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: saopaulofc.net",
+       "recorte": "quedaspfc/f2/muricy-recorte.png",
+       "rx": "64%"
+      },
+      {
+       "tipo": "numero",
+       "em": "vice-campeão",
+       "valor": "VICE",
+       "rotulo": "BRASILEIRO 2014",
+       "tam": 220
+      }
+     ]
+    },
+    {
+     "de": "Parecia",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/fotos/estadio.jpg",
+       "kb": [
+        1.12,
+        1.04
+       ],
+       "brilho": 0.3
+      },
+      {
+       "tipo": "carimbo",
+       "texto": "NÃO ERA",
+       "x": 960,
+       "y": 300,
+       "rot": -4,
+       "em": "Não",
+       "tam": 150
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "aidar",
+   "texto": "Em 2014, Carlos Miguel Aidar assumiu a presidência, eleito com o apoio de Juvenal. A aliança não durou. Os dois romperam, e o clube virou um campo de batalha.",
+   "planos": [
+    {
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/fotos/aidar.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: Eduardo Viana / Lancepress!"
+      },
+      {
+       "tipo": "numero",
+       "em": "Aidar",
+       "valor": "CARLOS MIGUEL AIDAR",
+       "antes": "2014",
+       "tam": 120
+      }
+     ]
+    },
+    {
+     "de": "eleito",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/fotos/juvenal.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: Tom Dib / Lancepress!",
+       "recorte": "quedaspfc/fotos/juvenal-recorte.png",
+       "rx": "38%"
+      },
+      {
+       "tipo": "carimbo",
+       "texto": "APOIO DE JUVENAL",
+       "x": 1350,
+       "y": 300,
+       "rot": -4,
+       "em": "Juvenal."
+      }
+     ]
+    },
+    {
+     "de": "aliança",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/fotos/aidar.jpg",
+       "kb": [
+        1.12,
+        1.2
+       ],
+       "credito": "Foto: Eduardo Viana / Lancepress!",
+       "brilho": 0.45
+      },
+      {
+       "tipo": "carimbo",
+       "texto": "ROMPIMENTO",
+       "x": 960,
+       "y": 300,
+       "rot": -4,
+       "em": "romperam,"
+      }
+     ]
+    },
+    {
+     "de": "clube",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/fotos/estadio.jpg",
+       "kb": [
+        1.12,
+        1.04
+       ],
+       "brilho": 0.3
+      },
+      {
+       "tipo": "carimbo",
+       "texto": "CAMPO DE BATALHA",
+       "x": 960,
+       "y": 320,
+       "rot": -4,
+       "em": "batalha."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "renuncia",
+   "texto": "Em outubro de 2015, Aidar renunciou, no meio de denúncias de corrupção envolvendo contratos do clube. O vice, Carlos Augusto de Barros e Silva, o Leco, assumiu um São Paulo dividido.",
+   "planos": [
+    {
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/fotos/aidar.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: Eduardo Viana / Lancepress!",
+       "brilho": 0.5
+      },
+      {
+       "tipo": "carimbo",
+       "texto": "RENÚNCIA",
+       "x": 960,
+       "y": 280,
+       "rot": -4,
+       "em": "renunciou,",
+       "tam": 140
+      }
+     ]
+    },
+    {
+     "de": "denúncias",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/fotos/aidar.jpg",
+       "kb": [
+        1.1,
+        1.18
+       ],
+       "credito": "Foto: Eduardo Viana / Lancepress!",
+       "brilho": 0.4
+      },
+      {
+       "tipo": "carimbo",
+       "texto": "DENÚNCIAS DE CORRUPÇÃO",
+       "x": 960,
+       "y": 340,
+       "rot": 3,
+       "em": "corrupção"
+      }
+     ]
+    },
+    {
+     "de": "vice,",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/f2/leco.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: saopaulofc.net",
+       "recorte": "quedaspfc/f2/leco-recorte.png",
+       "rx": "62%"
+      },
+      {
+       "tipo": "numero",
+       "em": "Leco,",
+       "valor": "LECO",
+       "antes": "ASSUME O VICE",
+       "tam": 200
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ceni",
+   "texto": "E, no fim daquele ano, outra despedida doeu ainda mais. Rogério Ceni, o maior ídolo da história do clube, pendurou as luvas depois de mais de mil e duzentos jogos e cento e trinta e um gols. Sem o goleiro, o São Paulo perdia também o seu símbolo.",
+   "planos": [
+    {
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/fotos/estadio.jpg",
+       "kb": [
+        1.12,
+        1.04
+       ],
+       "brilho": 0.35
+      },
+      {
+       "tipo": "numero",
+       "em": "despedida",
+       "valor": "A DESPEDIDA",
+       "tam": 170
+      }
+     ]
+    },
+    {
+     "de": "Rogério",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/fotos/ceni05b.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: AP / saopaulofc.net",
+       "recorte": "quedaspfc/fotos/ceni05b-recorte.png",
+       "rx": "62%"
+      },
+      {
+       "tipo": "numero",
+       "em": "ídolo",
+       "valor": "MAIOR ÍDOLO",
+       "tam": 160
+      }
+     ]
+    },
+    {
+     "de": "pendurou",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/fotos/morumbi.jpg",
+       "kb": [
+        1.12,
+        1.04
+       ],
+       "brilho": 0.4
+      },
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/fotos/morumbi.jpg",
+       "recorte": "quedaspfc/fotos/rogerio-ceni-recorte.png",
+       "kb": [
+        1.04,
+        1.1
+       ],
+       "rx": "64%"
+      },
+      {
+       "tipo": "carimbo",
+       "texto": "FIM DE UMA ERA",
+       "x": 520,
+       "y": 300,
+       "rot": -4,
+       "em": "luvas"
+      }
+     ]
+    },
+    {
+     "de": "mil",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/fotos/estadio.jpg",
+       "kb": [
+        1.12,
+        1.04
+       ],
+       "brilho": 0.3
+      },
+      {
+       "tipo": "numero",
+       "em": "duzentos",
+       "valor": "1.237",
+       "rotulo": "JOGOS",
+       "tam": 240
+      }
+     ]
+    },
+    {
+     "de": "cento",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/fotos/estadio.jpg",
+       "kb": [
+        1.12,
+        1.04
+       ],
+       "brilho": 0.3
+      },
+      {
+       "tipo": "numero",
+       "em": "cento",
+       "rotulo": "GOLS DE UM GOLEIRO",
+       "tam": 260,
+       "conta": 131
+      }
+     ]
+    },
+    {
+     "de": "Sem",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/fotos/ceni05b.jpg",
+       "kb": [
+        1.1,
+        1.18
+       ],
+       "credito": "Foto: AP / saopaulofc.net",
+       "brilho": 0.4
+      },
+      {
+       "tipo": "carimbo",
+       "texto": "SEM O SÍMBOLO",
+       "x": 960,
+       "y": 300,
+       "rot": -4,
+       "em": "símbolo."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "leco",
+   "texto": "Com Leco no comando, vieram anos de instabilidade. Em 2016, Edgardo Bauza levou o time à semifinal da Libertadores, mas a eliminação para o Atlético Nacional encerrou o sonho.",
+   "planos": [
+    {
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/f2/leco.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: saopaulofc.net",
+       "recorte": "quedaspfc/f2/leco-recorte.png",
+       "rx": "62%"
+      },
+      {
+       "tipo": "capitulo",
+       "numero": "CAPÍTULO 5",
+       "titulo": "O JEJUM"
+      }
+     ]
+    },
+    {
+     "de": "Leco",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/f2/leco.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: saopaulofc.net",
+       "recorte": "quedaspfc/f2/leco-recorte.png",
+       "rx": "36%"
+      },
+      {
+       "tipo": "carimbo",
+       "texto": "INSTABILIDADE",
+       "x": 1350,
+       "y": 300,
+       "rot": -4,
+       "em": "instabilidade."
+      }
+     ]
+    },
+    {
+     "de": "2016,",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/f2/bauza.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: Rubens Chiri / Perspectiva",
+       "recorte": "quedaspfc/f2/bauza-recorte.png",
+       "rx": "64%"
+      },
+      {
+       "tipo": "numero",
+       "em": "Bauza",
+       "valor": "BAUZA",
+       "antes": "2016",
+       "tam": 190
+      }
+     ]
+    },
+    {
+     "de": "eliminação",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/f2/bauza.jpg",
+       "kb": [
+        1.12,
+        1.2
+       ],
+       "credito": "Foto: Rubens Chiri / Perspectiva",
+       "brilho": 0.4
+      },
+      {
+       "tipo": "placar",
+       "a": "SAO",
+       "b": "NAC",
+       "ga": 0,
+       "gb": 2,
+       "escA": "sao-paulo.png",
+       "escB": "atletico-nacional.png",
+       "rotulo": "LIBERTADORES 2016",
+       "tempo": "SEMIFINAL",
+       "em": "Nacional"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t2017",
+   "texto": "Em 2017, Rogério Ceni estreou como técnico, mas foi demitido no meio do ano. Com Dorival Júnior, o time passou o Brasileirão lutando contra o rebaixamento e só se livrou na reta final.",
+   "planos": [
+    {
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/fotos/ceni05b.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: AP / saopaulofc.net",
+       "recorte": "quedaspfc/fotos/ceni05b-recorte.png",
+       "rx": "62%"
+      },
+      {
+       "tipo": "numero",
+       "em": "técnico,",
+       "valor": "CENI TÉCNICO",
+       "antes": "2017",
+       "tam": 160
+      }
+     ]
+    },
+    {
+     "de": "demitido",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/fotos/ceni05b.jpg",
+       "kb": [
+        1.12,
+        1.2
+       ],
+       "credito": "Foto: AP / saopaulofc.net",
+       "brilho": 0.4
+      },
+      {
+       "tipo": "carimbo",
+       "texto": "DEMITIDO",
+       "x": 960,
+       "y": 300,
+       "rot": -4,
+       "em": "demitido",
+       "tam": 150
+      }
+     ]
+    },
+    {
+     "de": "Dorival",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/f2/dorival.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: saopaulofc.net",
+       "recorte": "quedaspfc/f2/dorival-recorte.png",
+       "rx": "64%"
+      },
+      {
+       "tipo": "numero",
+       "em": "Dorival",
+       "valor": "DORIVAL",
+       "tam": 190
+      }
+     ]
+    },
+    {
+     "de": "lutando",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/fotos/protesto1.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: Rafaela Cardoso / Lance!",
+       "brilho": 0.5
+      },
+      {
+       "tipo": "carimbo",
+       "texto": "LUTA CONTRA A QUEDA",
+       "x": 960,
+       "y": 300,
+       "rot": -4,
+       "em": "rebaixamento"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t2018",
+   "texto": "Em 2018, com o uruguaio Diego Aguirre, o São Paulo chegou a liderar o Brasileirão. No segundo turno, o time desabou, e Aguirre foi demitido antes do fim do campeonato.",
+   "planos": [
+    {
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/f2/aguirre.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: saopaulofc.net",
+       "recorte": "quedaspfc/f2/aguirre-recorte.png",
+       "rx": "64%"
+      },
+      {
+       "tipo": "numero",
+       "em": "Aguirre,",
+       "valor": "AGUIRRE",
+       "antes": "2018",
+       "tam": 190
+      }
+     ]
+    },
+    {
+     "de": "chegou",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/fotos/estadio.jpg",
+       "kb": [
+        1.12,
+        1.04
+       ],
+       "brilho": 0.4
+      },
+      {
+       "tipo": "numero",
+       "em": "liderar",
+       "valor": "1º",
+       "rotulo": "LÍDER DO BRASILEIRÃO",
+       "tam": 280
+      }
+     ]
+    },
+    {
+     "de": "segundo",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/f2/torcida24.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: Nilton Fukuda / saopaulofc.net",
+       "brilho": 0.45
+      },
+      {
+       "tipo": "carimbo",
+       "texto": "O TIME DESABA",
+       "x": 960,
+       "y": 300,
+       "rot": -4,
+       "em": "desabou,"
+      }
+     ]
+    },
+    {
+     "de": "Aguirre",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/f2/aguirre.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: saopaulofc.net",
+       "recorte": "quedaspfc/f2/aguirre-recorte.png",
+       "rx": "36%"
+      },
+      {
+       "tipo": "carimbo",
+       "texto": "DEMITIDO",
+       "x": 1350,
+       "y": 300,
+       "rot": -4,
+       "em": "demitido",
+       "tam": 150
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t2020",
+   "texto": "Em 2020, Fernando Diniz montou um time que encantava e abriu vantagem na liderança. Mas, na reta final, veio uma sequência de derrotas. O título escapou, Diniz foi demitido, e o São Paulo terminou em quarto.",
+   "planos": [
+    {
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/f2/diniz.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: saopaulofc.net",
+       "recorte": "quedaspfc/f2/diniz-recorte.png",
+       "rx": "64%"
+      },
+      {
+       "tipo": "numero",
+       "em": "Diniz",
+       "valor": "DINIZ",
+       "antes": "2020",
+       "tam": 190
+      }
+     ]
+    },
+    {
+     "de": "abriu",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/fotos/estadio.jpg",
+       "kb": [
+        1.12,
+        1.04
+       ],
+       "brilho": 0.4
+      },
+      {
+       "tipo": "numero",
+       "em": "liderança.",
+       "valor": "LÍDER",
+       "rotulo": "COM VANTAGEM",
+       "tam": 220
+      }
+     ]
+    },
+    {
+     "de": "reta",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/f2/diniz.jpg",
+       "kb": [
+        1.12,
+        1.2
+       ],
+       "credito": "Foto: saopaulofc.net",
+       "brilho": 0.4
+      },
+      {
+       "tipo": "carimbo",
+       "texto": "SEQUÊNCIA DE DERROTAS",
+       "x": 960,
+       "y": 300,
+       "rot": -4,
+       "em": "derrotas."
+      }
+     ]
+    },
+    {
+     "de": "título",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/f2/diniz.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: saopaulofc.net",
+       "recorte": "quedaspfc/f2/diniz-recorte.png",
+       "rx": "36%"
+      },
+      {
+       "tipo": "carimbo",
+       "texto": "DEMITIDO",
+       "x": 1350,
+       "y": 300,
+       "rot": -4,
+       "em": "demitido,",
+       "tam": 150
+      }
+     ]
+    },
+    {
+     "de": "terminou",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/fotos/estadio.jpg",
+       "kb": [
+        1.12,
+        1.04
+       ],
+       "brilho": 0.35
+      },
+      {
+       "tipo": "numero",
+       "em": "quarto.",
+       "valor": "4º",
+       "rotulo": "BRASILEIRÃO 2020",
+       "tam": 280
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tecnicos",
+   "texto": "Nesse período, o clube trocou de técnico tantas vezes que a lista virou piada entre os rivais. Cada novo nome chegava como solução e saía como culpado.",
+   "planos": [
+    {
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/fotos/tecnicos15.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: Maurício Rummens / Fotoarena / Lancepress!",
+       "recorte": "quedaspfc/fotos/tecnicos15-recorte.png",
+       "rx": "62%"
+      },
+      {
+       "tipo": "carimbo",
+       "texto": "CARROSSEL DE TÉCNICOS",
+       "x": 600,
+       "y": 300,
+       "rot": -4,
+       "em": "técnico"
+      }
+     ]
+    },
+    {
+     "de": "Cada",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/fotos/estadio.jpg",
+       "kb": [
+        1.12,
+        1.04
+       ],
+       "brilho": 0.3
+      },
+      {
+       "tipo": "lista",
+       "itens": [
+        {
+         "texto": "TELÊ → MURICY",
+         "em": "Cada"
+        },
+        {
+         "texto": "BAUZA · CENI · DORIVAL",
+         "em": "solução"
+        },
+        {
+         "texto": "AGUIRRE · DINIZ · CRESPO",
+         "em": "culpado."
+        }
+       ],
+       "y": 200
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "rivais",
+   "texto": "Enquanto isso, os rivais cresciam. O Palmeiras ganhou Libertadores e Brasileirões. O Flamengo virou uma potência financeira. E o São Paulo, que já tinha sido o clube mais organizado do país, ficou para trás.",
+   "planos": [
+    {
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/fotos/estadio.jpg",
+       "kb": [
+        1.12,
+        1.04
+       ],
+       "brilho": 0.35
+      },
+      {
+       "tipo": "numero",
+       "em": "rivais",
+       "valor": "ENQUANTO ISSO...",
+       "tam": 150
+      }
+     ]
+    },
+    {
+     "de": "Palmeiras",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/fotos/estadio.jpg",
+       "kb": [
+        1.12,
+        1.04
+       ],
+       "brilho": 0.3
+      },
+      {
+       "tipo": "numero",
+       "valor": "PALMEIRAS",
+       "rotulo": "LIBERTADORES E BRASILEIRÕES",
+       "tam": 190,
+       "em": "Palmeiras"
+      }
+     ]
+    },
+    {
+     "de": "Flamengo",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/fotos/estadio.jpg",
+       "kb": [
+        1.12,
+        1.04
+       ],
+       "brilho": 0.3
+      },
+      {
+       "tipo": "numero",
+       "em": "Flamengo",
+       "valor": "FLAMENGO",
+       "rotulo": "POTÊNCIA FINANCEIRA",
+       "tam": 190
+      }
+     ]
+    },
+    {
+     "de": "São",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/f2/torcida24.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: Nilton Fukuda / saopaulofc.net",
+       "brilho": 0.45
+      },
+      {
+       "tipo": "carimbo",
+       "texto": "FICOU PARA TRÁS",
+       "x": 960,
+       "y": 300,
+       "rot": -4,
+       "em": "trás."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "contas",
+   "texto": "E as contas começaram a pesar. Ano após ano, o clube gastava mais do que arrecadava, pegava empréstimos e antecipava receitas. A dívida, que já era alta, crescia sem parar.",
+   "planos": [
+    {
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/fotos/estadio.jpg",
+       "kb": [
+        1.12,
+        1.04
+       ],
+       "brilho": 0.3
+      },
+      {
+       "tipo": "numero",
+       "em": "contas",
+       "valor": "AS CONTAS",
+       "tam": 200
+      }
+     ]
+    },
+    {
+     "de": "Ano",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/fotos/estadio.jpg",
+       "kb": [
+        1.12,
+        1.04
+       ],
+       "brilho": 0.3
+      },
+      {
+       "tipo": "lista",
+       "itens": [
+        {
+         "texto": "GASTA MAIS DO QUE ARRECADA",
+         "em": "gastava"
+        },
+        {
+         "texto": "EMPRÉSTIMOS",
+         "em": "empréstimos"
+        },
+        {
+         "texto": "RECEITAS ANTECIPADAS",
+         "em": "antecipava"
+        }
+       ],
+       "y": 200
+      }
+     ]
+    },
+    {
+     "de": "dívida,",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/fotos/morumbi.jpg",
+       "kb": [
+        1.12,
+        1.04
+       ],
+       "brilho": 0.35
+      },
+      {
+       "tipo": "numero",
+       "em": "dívida,",
+       "valor": "DÍVIDA ↑",
+       "rotulo": "CRESCENDO SEM PARAR",
+       "tam": 220
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "casares",
+   "texto": "No fim de 2020, Julio Casares foi eleito presidente, com a promessa de reorganizar as finanças e voltar a ganhar.",
+   "planos": [
+    {
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/fotos/casares2.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: Divulgação / SPFC",
+       "recorte": "quedaspfc/fotos/casares2-recorte.png",
+       "rx": "62%"
+      },
+      {
+       "tipo": "numero",
+       "em": "Casares",
+       "valor": "JULIO CASARES",
+       "antes": "2020",
+       "tam": 150
+      }
+     ]
+    },
+    {
+     "de": "promessa",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/fotos/casares1.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: Reprodução / SPFC TV"
+      },
+      {
+       "tipo": "carimbo",
+       "texto": "A PROMESSA",
+       "x": 1300,
+       "y": 300,
+       "rot": -4,
+       "em": "promessa"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pau21",
+   "texto": "E, em campo, o jejum enfim acabou. Em maio de 2021, com o argentino Hernán Crespo, o São Paulo venceu o Palmeiras na final do Paulistão e encerrou quase nove anos sem títulos.",
+   "planos": [
+    {
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/fotos/pau21.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: saopaulofc.net",
+       "brilho": 0.45
+      },
+      {
+       "tipo": "capitulo",
+       "numero": "CAPÍTULO 6",
+       "titulo": "O RESPIRO"
+      }
+     ]
+    },
+    {
+     "de": "2021,",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/f2/crespo.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: saopaulofc.net",
+       "recorte": "quedaspfc/f2/crespo-recorte.png",
+       "rx": "64%"
+      },
+      {
+       "tipo": "numero",
+       "em": "Crespo,",
+       "valor": "CRESPO",
+       "antes": "MAIO DE 2021",
+       "tam": 190
+      }
+     ]
+    },
+    {
+     "de": "venceu",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/f2/pau21b.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: saopaulofc.net",
+       "foco": "50% 30%"
+      },
+      {
+       "tipo": "placar",
+       "a": "SAO",
+       "b": "PAL",
+       "ga": 2,
+       "gb": 0,
+       "escA": "sao-paulo.png",
+       "escB": "palmeiras.png",
+       "rotulo": "FINAL · PAULISTÃO",
+       "tempo": "2021",
+       "em": "Palmeiras"
+      }
+     ]
+    },
+    {
+     "de": "encerrou",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/fotos/pau21.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: saopaulofc.net"
+      },
+      {
+       "tipo": "carimbo",
+       "texto": "FIM DO JEJUM",
+       "x": 600,
+       "y": 280,
+       "rot": -4,
+       "em": "títulos."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sula22",
+   "texto": "Em 2022, o time chegou à final da Sul-Americana, mas perdeu para o Independiente del Valle, do Equador. O título internacional, de novo, ficou para depois.",
+   "planos": [
+    {
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/fotos/estadio.jpg",
+       "kb": [
+        1.12,
+        1.04
+       ],
+       "brilho": 0.35
+      },
+      {
+       "tipo": "numero",
+       "em": "2022,",
+       "valor": "2022",
+       "rotulo": "FINAL DA SUL-AMERICANA",
+       "tam": 220
+      }
+     ]
+    },
+    {
+     "de": "perdeu",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/fotos/estadio.jpg",
+       "kb": [
+        1.12,
+        1.04
+       ],
+       "brilho": 0.3
+      },
+      {
+       "tipo": "placar",
+       "a": "IDV",
+       "b": "SAO",
+       "ga": 2,
+       "gb": 0,
+       "escA": "independiente-del-valle.png",
+       "escB": "sao-paulo.png",
+       "rotulo": "FINAL · SUL-AMERICANA",
+       "tempo": "CÓRDOBA",
+       "em": "Independiente"
+      }
+     ]
+    },
+    {
+     "de": "título",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/f2/torcida24.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: Nilton Fukuda / saopaulofc.net",
+       "brilho": 0.4
+      },
+      {
+       "tipo": "carimbo",
+       "texto": "FICOU PARA DEPOIS",
+       "x": 960,
+       "y": 300,
+       "rot": -4,
+       "em": "depois."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cdb23",
+   "texto": "Até que, em 2023, veio a noite mais feliz em anos. Com Dorival Júnior, o São Paulo enfrentou o Flamengo na final da Copa do Brasil. Venceu por um a zero no Maracanã e empatou no Morumbi. Era o primeiro título de Copa do Brasil da história do clube.",
+   "planos": [
+    {
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/f2/cdb23d.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: saopaulofc.net",
+       "brilho": 0.5
+      },
+      {
+       "tipo": "numero",
+       "em": "2023,",
+       "valor": "2023",
+       "rotulo": "A NOITE MAIS FELIZ EM ANOS",
+       "tam": 220
+      }
+     ]
+    },
+    {
+     "de": "Dorival",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/f2/dorival.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: saopaulofc.net",
+       "recorte": "quedaspfc/f2/dorival-recorte.png",
+       "rx": "62%"
+      },
+      {
+       "tipo": "numero",
+       "em": "Dorival",
+       "valor": "DORIVAL",
+       "antes": "DE VOLTA",
+       "tam": 190
+      }
+     ]
+    },
+    {
+     "de": "Venceu",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/f2/cdb23c.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: saopaulofc.net",
+       "foco": "50% 40%"
+      },
+      {
+       "tipo": "placar",
+       "a": "FLA",
+       "b": "SAO",
+       "ga": 0,
+       "gb": 1,
+       "escA": "flamengo.png",
+       "escB": "sao-paulo.png",
+       "rotulo": "FINAL · IDA · MARACANÃ",
+       "tempo": "2023",
+       "em": "Venceu"
+      }
+     ]
+    },
+    {
+     "de": "empatou",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/fotos/cdb23b.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: Fernando Roberto / Lance!"
+      },
+      {
+       "tipo": "placar",
+       "a": "SAO",
+       "b": "FLA",
+       "ga": 1,
+       "gb": 1,
+       "escA": "sao-paulo.png",
+       "escB": "flamengo.png",
+       "rotulo": "FINAL · VOLTA · MORUMBI",
+       "tempo": "24/09/2023",
+       "em": "empatou"
+      }
+     ]
+    },
+    {
+     "de": "primeiro",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/fotos/cdb23b.jpg",
+       "kb": [
+        1.1,
+        1.2
+       ],
+       "credito": "Foto: Fernando Roberto / Lance!"
+      },
+      {
+       "tipo": "carimbo",
+       "texto": "1ª COPA DO BRASIL",
+       "x": 960,
+       "y": 280,
+       "rot": -4,
+       "em": "Copa"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "super24",
+   "texto": "Em 2024, mais uma taça: a Supercopa do Brasil, contra o Palmeiras, nos pênaltis. O estádio ganhou um novo nome comercial, MorumBIS, e a torcida voltou a acreditar.",
+   "planos": [
+    {
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/f2/super24b.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: saopaulofc.net"
+      },
+      {
+       "tipo": "placar",
+       "a": "PAL",
+       "b": "SAO",
+       "ga": 0,
+       "gb": 0,
+       "escA": "palmeiras.png",
+       "escB": "sao-paulo.png",
+       "rotulo": "SUPERCOPA · PÊNALTIS 2 × 4",
+       "tempo": "2024",
+       "em": "Supercopa"
+      }
+     ]
+    },
+    {
+     "de": "pênaltis.",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/fotos/super24a.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: saopaulofc.net"
+      },
+      {
+       "tipo": "carimbo",
+       "texto": "SUPERCOPA 2024",
+       "x": 960,
+       "y": 280,
+       "rot": -4,
+       "em": "pênaltis."
+      }
+     ]
+    },
+    {
+     "de": "estádio",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/f2/torcida24.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: Nilton Fukuda / saopaulofc.net",
+       "brilho": 0.55
+      },
+      {
+       "tipo": "numero",
+       "em": "MorumBIS,",
+       "valor": "MORUMBIS",
+       "antes": "NOVO NOME",
+       "tam": 200
+      }
+     ]
+    },
+    {
+     "de": "torcida",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/f2/torcida26b.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: Nilton Fukuda / saopaulofc.net"
+      },
+      {
+       "tipo": "carimbo",
+       "texto": "VOLTA A ACREDITAR",
+       "x": 960,
+       "y": 300,
+       "rot": -4,
+       "em": "acreditar."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ilusao",
+   "texto": "Mas os títulos escondiam um problema. Para montar esses times, o clube continuava gastando mais do que podia. E a conta estava chegando.",
+   "planos": [
+    {
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/fotos/super24a.jpg",
+       "kb": [
+        1.12,
+        1.2
+       ],
+       "credito": "Foto: saopaulofc.net",
+       "brilho": 0.4
+      },
+      {
+       "tipo": "carimbo",
+       "texto": "O PROBLEMA",
+       "x": 960,
+       "y": 300,
+       "rot": -4,
+       "em": "problema."
+      }
+     ]
+    },
+    {
+     "de": "Para",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/fotos/estadio.jpg",
+       "kb": [
+        1.12,
+        1.04
+       ],
+       "brilho": 0.3
+      },
+      {
+       "tipo": "numero",
+       "em": "gastando",
+       "valor": "GASTOS",
+       "rotulo": "ACIMA DO QUE PODIA",
+       "tam": 200
+      }
+     ]
+    },
+    {
+     "de": "conta",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/fotos/morumbi.jpg",
+       "kb": [
+        1.12,
+        1.04
+       ],
+       "brilho": 0.3
+      },
+      {
+       "tipo": "carimbo",
+       "texto": "A CONTA CHEGA",
+       "x": 960,
+       "y": 320,
+       "rot": -4,
+       "em": "chegando."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bilhao",
+   "texto": "Em 2026, a dívida do São Paulo passa de um bilhão de reais, uma das maiores do futebol brasileiro. Salários começam a atrasar.",
+   "planos": [
+    {
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/fotos/morumbi.jpg",
+       "kb": [
+        1.12,
+        1.04
+       ],
+       "brilho": 0.35
+      },
+      {
+       "tipo": "capitulo",
+       "numero": "CAPÍTULO 7",
+       "titulo": "O COLAPSO"
+      }
+     ]
+    },
+    {
+     "de": "dívida",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/fotos/estadio.jpg",
+       "kb": [
+        1.12,
+        1.04
+       ],
+       "brilho": 0.35
+      },
+      {
+       "tipo": "numero",
+       "em": "bilhão",
+       "rotulo": "DE DÍVIDA",
+       "conta": 1,
+       "prefixo": "+R$ ",
+       "sufixo": " BILHÃO"
+      }
+     ]
+    },
+    {
+     "de": "Salários",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/fotos/protesto1.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: Rafaela Cardoso / Lance!",
+       "brilho": 0.5
+      },
+      {
+       "tipo": "carimbo",
+       "texto": "SALÁRIOS ATRASADOS",
+       "x": 960,
+       "y": 300,
+       "rot": -4,
+       "em": "atrasar."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "impeachment",
+   "texto": "Em janeiro de 2026, o Conselho Deliberativo aprova o impeachment de Julio Casares, por cento e oitenta e oito votos. É o primeiro impeachment de um presidente na história do clube. Dias depois, Casares renuncia, negando ter cometido irregularidades.",
+   "planos": [
+    {
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/fotos/casares2.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: Divulgação / SPFC",
+       "recorte": "quedaspfc/fotos/casares2-recorte.png",
+       "rx": "38%"
+      },
+      {
+       "tipo": "carimbo",
+       "texto": "IMPEACHMENT",
+       "x": 1350,
+       "y": 300,
+       "rot": -4,
+       "em": "impeachment",
+       "tam": 130
+      }
+     ]
+    },
+    {
+     "de": "cento",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/fotos/estadio.jpg",
+       "kb": [
+        1.12,
+        1.04
+       ],
+       "brilho": 0.35
+      },
+      {
+       "tipo": "numero",
+       "em": "cento",
+       "rotulo": "VOTOS NO CONSELHO",
+       "tam": 260,
+       "conta": 188
+      }
+     ]
+    },
+    {
+     "de": "primeiro",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/fotos/casares1.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: Reprodução / SPFC TV"
+      },
+      {
+       "tipo": "carimbo",
+       "texto": "O PRIMEIRO DA HISTÓRIA",
+       "x": 1250,
+       "y": 300,
+       "rot": -4,
+       "em": "primeiro"
+      }
+     ]
+    },
+    {
+     "de": "Dias",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/fotos/caos.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: Rubens Chiri / saopaulofc.net"
+      },
+      {
+       "tipo": "carimbo",
+       "texto": "RENUNCIOU",
+       "x": 960,
+       "y": 280,
+       "rot": -4,
+       "em": "renuncia,",
+       "tam": 140
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "massis",
+   "texto": "Quem assume é o interino Harry Massis. E a primeira mensagem é dura: ele admite que o clube não tem dinheiro. A crise sai da sala do Conselho e chega ao campo.",
+   "planos": [
+    {
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/fotos/estadio.jpg",
+       "kb": [
+        1.12,
+        1.04
+       ],
+       "brilho": 0.35
+      },
+      {
+       "tipo": "numero",
+       "em": "Massis.",
+       "valor": "HARRY MASSIS",
+       "antes": "PRESIDENTE INTERINO",
+       "tam": 150
+      }
+     ]
+    },
+    {
+     "de": "primeira",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/fotos/morumbi.jpg",
+       "kb": [
+        1.12,
+        1.04
+       ],
+       "brilho": 0.3
+      },
+      {
+       "tipo": "carimbo",
+       "texto": "SEM DINHEIRO",
+       "x": 960,
+       "y": 300,
+       "rot": -4,
+       "em": "dinheiro.",
+       "tam": 150
+      }
+     ]
+    },
+    {
+     "de": "crise",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/fotos/protesto2.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: Peter Leone / Ofotográfico / Folhapress",
+       "recorte": "quedaspfc/fotos/protesto2-recorte.png",
+       "rx": "62%"
+      },
+      {
+       "tipo": "carimbo",
+       "texto": "CRISE NO CAMPO",
+       "x": 600,
+       "y": 300,
+       "rot": -4,
+       "em": "campo."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "campo26",
+   "texto": "No Brasileirão de 2026, o São Paulo passa dez jogos seguidos sem vencer. A torcida, que lotava o Morumbi para festejar títulos, agora vai ao estádio para protestar.",
+   "planos": [
+    {
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/fotos/estadio.jpg",
+       "kb": [
+        1.12,
+        1.04
+       ],
+       "brilho": 0.38
+      },
+      {
+       "tipo": "numero",
+       "em": "dez",
+       "valor": "10",
+       "rotulo": "JOGOS SEGUIDOS SEM VENCER",
+       "tam": 280
+      }
+     ]
+    },
+    {
+     "de": "torcida,",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/f2/torcida26.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: saopaulofc.net"
+      },
+      {
+       "tipo": "carimbo",
+       "texto": "PROTESTO",
+       "x": 960,
+       "y": 300,
+       "rot": -4,
+       "em": "protestar.",
+       "tam": 140
+      }
+     ]
+    },
+    {
+     "de": "agora",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/fotos/protesto3.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: Reprodução"
+      },
+      {
+       "tipo": "carimbo",
+       "texto": "FORA!",
+       "x": 1400,
+       "y": 260,
+       "rot": -4,
+       "em": "protestar."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "faixa",
+   "texto": "Em novembro, diante de mais de dezesseis mil torcedores, uma faixa resume tudo: até quando ficaremos jogando para não cair?",
+   "planos": [
+    {
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/f2/torcida26b.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: Nilton Fukuda / saopaulofc.net",
+       "brilho": 0.5
+      },
+      {
+       "tipo": "numero",
+       "em": "dezesseis",
+       "valor": "16 MIL",
+       "rotulo": "TORCEDORES NO MORUMBIS",
+       "tam": 220
+      }
+     ]
+    },
+    {
+     "de": "faixa",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/fotos/estadio.jpg",
+       "kb": [
+        1.12,
+        1.04
+       ],
+       "brilho": 0.35
+      },
+      {
+       "tipo": "faixa",
+       "texto": "ATÉ QUANDO FICAREMOS JOGANDO PARA NÃO CAIR?",
+       "fonte": "FAIXA DA TORCIDA NO MORUMBIS, NOV/2026",
+       "y": 330,
+       "em": "faixa"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tabela",
+   "texto": "O São Paulo termina o Brasileirão de 2026 em décimo primeiro lugar, com quarenta e nove pontos. Escapou do rebaixamento, mas completou dezoito anos sem ganhar o Campeonato Brasileiro. O clube que foi o primeiro hexacampeão agora assiste aos rivais levantarem a taça.",
+   "planos": [
+    {
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/fotos/protesto2.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: Peter Leone / Ofotográfico / Folhapress",
+       "recorte": "quedaspfc/fotos/protesto2-recorte.png",
+       "rx": "62%"
+      },
+      {
+       "tipo": "numero",
+       "em": "décimo",
+       "valor": "11º",
+       "rotulo": "BRASILEIRÃO 2026",
+       "tam": 260
+      }
+     ]
+    },
+    {
+     "de": "quarenta",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/fotos/estadio.jpg",
+       "kb": [
+        1.12,
+        1.04
+       ],
+       "brilho": 0.35
+      },
+      {
+       "tipo": "numero",
+       "em": "quarenta",
+       "rotulo": "PONTOS",
+       "tam": 260,
+       "conta": 49
+      }
+     ]
+    },
+    {
+     "de": "completou",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/fotos/protesto2.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: Peter Leone / Ofotográfico / Folhapress",
+       "recorte": "quedaspfc/fotos/protesto2-recorte.png",
+       "rx": "38%"
+      },
+      {
+       "tipo": "numero",
+       "em": "dezoito",
+       "valor": "18",
+       "rotulo": "ANOS SEM BRASILEIRÃO",
+       "tam": 280
+      }
+     ]
+    },
+    {
+     "de": "clube",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/fotos/br2008a.jpg",
+       "kb": [
+        1.1,
+        1.2
+       ],
+       "credito": "Foto: saopaulofc.net",
+       "brilho": 0.35
+      },
+      {
+       "tipo": "carimbo",
+       "texto": "DO HEXA AO JEJUM",
+       "x": 960,
+       "y": 300,
+       "rot": -4,
+       "em": "hexacampeão"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "eleicao",
+   "texto": "No dia dez de dezembro, o São Paulo elege um novo presidente. Marcelo Portugal Gouvêa é o candidato único. Ele vai herdar uma dívida bilionária e uma torcida cansada de esperar.",
+   "planos": [
+    {
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/fotos/eleicao.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: Divulgação / Conmebol",
+       "brilho": 0.5
+      },
+      {
+       "tipo": "capitulo",
+       "numero": "CAPÍTULO 8",
+       "titulo": "E AGORA?"
+      }
+     ]
+    },
+    {
+     "de": "São",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/fotos/eleicao.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: Divulgação / Conmebol"
+      },
+      {
+       "tipo": "carimbo",
+       "texto": "ELEIÇÃO · 10/12",
+       "x": 960,
+       "y": 280,
+       "rot": -4,
+       "em": "presidente."
+      }
+     ]
+    },
+    {
+     "de": "Marcelo",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/fotos/estadio.jpg",
+       "kb": [
+        1.12,
+        1.04
+       ],
+       "brilho": 0.35
+      },
+      {
+       "tipo": "numero",
+       "em": "único.",
+       "valor": "CANDIDATO ÚNICO",
+       "antes": "MARCELO PORTUGAL GOUVÊA",
+       "tam": 150
+      }
+     ]
+    },
+    {
+     "de": "herdar",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/fotos/morumbi.jpg",
+       "kb": [
+        1.12,
+        1.04
+       ],
+       "brilho": 0.3
+      },
+      {
+       "tipo": "lista",
+       "itens": [
+        {
+         "texto": "DÍVIDA BILIONÁRIA",
+         "em": "dívida"
+        },
+        {
+         "texto": "TORCIDA CANSADA",
+         "em": "cansada"
+        }
+       ],
+       "y": 220
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "licao",
+   "texto": "A história do São Paulo mostra que nenhum gigante está livre da queda. O clube que tinha estádio, estrutura, base e títulos se perdeu entre brigas políticas, trocas de técnico e contas que não fechavam. Mas a grandeza não some. O Morumbi continua lotando, e a torcida continua lá.",
+   "planos": [
+    {
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/f2/aerea.jpg",
+       "kb": [
+        1.0,
+        1.12
+       ],
+       "credito": "Foto: Nori Kanashiro / saopaulofc.net"
+      },
+      {
+       "tipo": "carimbo",
+       "texto": "NENHUM GIGANTE ESTÁ LIVRE",
+       "x": 960,
+       "y": 300,
+       "rot": -4,
+       "em": "queda."
+      }
+     ]
+    },
+    {
+     "de": "clube",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/fotos/sp05c.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: AP / saopaulofc.net",
+       "brilho": 0.4
+      },
+      {
+       "tipo": "lista",
+       "itens": [
+        {
+         "texto": "BRIGAS POLÍTICAS",
+         "em": "políticas,"
+        },
+        {
+         "texto": "TROCAS DE TÉCNICO",
+         "em": "técnico"
+        },
+        {
+         "texto": "CONTAS QUE NÃO FECHAVAM",
+         "em": "fechavam."
+        }
+       ],
+       "y": 200
+      }
+     ]
+    },
+    {
+     "de": "grandeza",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/f2/torcida26.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: saopaulofc.net"
+      },
+      {
+       "tipo": "carimbo",
+       "texto": "A GRANDEZA NÃO SOME",
+       "x": 960,
+       "y": 300,
+       "rot": -4,
+       "em": "some."
+      }
+     ]
+    },
+    {
+     "de": "Morumbi",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/f2/torcida24.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: Nilton Fukuda / saopaulofc.net"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pergunta",
+   "texto": "Então fica a pergunta. O Soberano ainda pode voltar?",
+   "planos": [
+    {
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/fotos/caos.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: Rubens Chiri / saopaulofc.net",
+       "recorte": "quedaspfc/fotos/caos-recorte.png",
+       "rx": "58%"
+      },
+      {
+       "tipo": "numero",
+       "em": "voltar?",
+       "valor": "O SOBERANO VAI VOLTAR?",
+       "tam": 130
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "texto": "Comenta aí o que você acha. E se inscreve no futexplicando pra não perder a próxima história.",
+   "planos": [
+    {
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/fotos/estadio.jpg",
+       "kb": [
+        1.12,
+        1.04
+       ],
+       "brilho": 0.3
+      },
+      {
+       "tipo": "fim",
+       "em": 0.2
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

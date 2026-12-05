@@ -356,9 +356,10 @@ export const Documentario: React.FC<{ historia: DocHistoria; tempos: TemposCena[
 };
 
 /** Folha de contato: um quadro por plano de cada cena (no fim do plano). */
-export const ContatoDoc: React.FC<{ historia: DocHistoria; tempos: TemposCena[] }> = ({ historia, tempos }) => {
+export const ContatoDoc: React.FC<{ historia: DocHistoria; tempos: TemposCena[]; desde?: number; ate?: number }> = ({ historia, tempos, desde = 0, ate = 999 }) => {
   const cels: React.ReactNode[] = [];
   historia.cenas.forEach((c, k) => {
+    if (k < desde || k >= ate) return;
     const ini = iniciosPlanos(tempos[k].palavras, c.planos);
     c.planos.forEach((p, i) => {
       const fim = i < ini.length - 1 ? ini[i + 1] : tempos[k].dur;

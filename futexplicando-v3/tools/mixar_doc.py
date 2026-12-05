@@ -62,9 +62,14 @@ for t, tp in ev:
 M = H["musica"]
 def faixa(p, off=0.0):
     x = load(p); x = x[int(off * SR):]; x = x / rms(x[: int(30 * SR)])
-    while len(x) < N: x = np.concatenate([x, x])
+    xf = int(2.5 * SR); base = x.copy()
+    while len(x) < N:  # emenda com crossfade de 2,5 s para o loop não estalar
+        r = np.linspace(0, 1, xf)[:, None]; x = np.concatenate([x[:-xf], x[-xf:] * (1 - r) + base[:xf] * r, base[xf:]])
     return x[:N]
-atos = [(0, 4, M["auge"], 20.0), (4, 11, M["queda"], 0.0), (11, len(T), M["fim"], 20.0)]
+if "atos" in H:
+    A = H["atos"]; atos = [(a[0], A[i + 1][0] if i + 1 < len(A) else len(T), M[a[1]], a[2]) for i, a in enumerate(A)]
+else:
+    atos = [(0, 4, M["auge"], 20.0), (4, 11, M["queda"], 0.0), (11, len(T), M["fim"], 20.0)]
 music = np.zeros((N, 2)); cross = int(1.2 * SR)
 for a, b, p, off in atos:
     s0 = int(ini_c[a] * SR); s1 = int((ini_c[b - 1] + T[b - 1]["dur"]) * SR) if b <= len(T) else N
