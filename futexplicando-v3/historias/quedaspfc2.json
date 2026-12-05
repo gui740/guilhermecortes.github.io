@@ -2264,7 +2264,7 @@
      ]
     },
     {
-     "de": "Leco",
+     "de": "vieram",
      "camadas": [
       {
        "tipo": "foto",
@@ -3257,7 +3257,7 @@
      ]
     },
     {
-     "de": "pênaltis.",
+     "de": "Palmeiras,",
      "camadas": [
       {
        "tipo": "foto",
@@ -3979,6 +3979,43 @@
         1.14
        ],
        "credito": "Foto: AP / saopaulofc.net",
+       "brilho": 0.4
+      },
+      {
+       "tipo": "lista",
+       "itens": [
+        {
+         "texto": "ESTÁDIO",
+         "em": "estádio,"
+        },
+        {
+         "texto": "ESTRUTURA",
+         "em": "estrutura,"
+        },
+        {
+         "texto": "BASE",
+         "em": "base"
+        },
+        {
+         "texto": "TÍTULOS",
+         "em": "títulos"
+        }
+       ],
+       "y": 200
+      }
+     ]
+    },
+    {
+     "de": "perdeu",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/fotos/protesto1.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: Rafaela Cardoso / Lance!",
        "brilho": 0.4
       },
       {

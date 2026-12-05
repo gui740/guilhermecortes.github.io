@@ -11,6 +11,8 @@ import pal from "../historias/palmeiras1951.json";
 import temposPal from "../videos/palmeiras1951/tempos.json";
 import queda from "../historias/quedaspfc.json";
 import temposQueda from "../videos/quedaspfc/tempos.json";
+import queda2 from "../historias/quedaspfc2.json";
+import temposQueda2 from "../videos/quedaspfc2/tempos.json";
 import { ContatoDoc, Documentario, DocHistoria, duracaoTotal as duracaoDoc, FPS as FPS_DOC } from "./doc/Documentario";
 
 /** Cada história registra: o vídeo, a folha de contato de cada cena e a capa. */
@@ -32,6 +34,10 @@ export const RemotionRoot: React.FC = () => (
     ))}
     <Composition id="QuedaSPFC" component={Documentario} defaultProps={{ historia: queda as unknown as DocHistoria, tempos: temposQueda as TemposCena[], trilha: "quedaspfc/mix.wav" }} durationInFrames={duracaoDoc(temposQueda as TemposCena[])} fps={FPS_DOC} width={1920} height={1080} />
     <Composition id="QuedaSPFC-voz" component={Documentario} defaultProps={{ historia: queda as unknown as DocHistoria, tempos: temposQueda as TemposCena[], somenteVoz: true }} durationInFrames={duracaoDoc(temposQueda as TemposCena[])} fps={FPS_DOC} width={1920} height={1080} />
+    <Composition id="QuedaSPFCLongo" component={Documentario} defaultProps={{ historia: queda2 as unknown as DocHistoria, tempos: temposQueda2 as TemposCena[], trilha: "quedaspfc2/mix.wav" }} durationInFrames={duracaoDoc(temposQueda2 as TemposCena[])} fps={FPS_DOC} width={1920} height={1080} />
+    {[0, 15, 30].map((d) => (
+      <Still key={d} id={`QuedaSPFCLongo-Contato-${d}`} component={ContatoDoc} defaultProps={{ historia: queda2 as unknown as DocHistoria, tempos: temposQueda2 as TemposCena[], desde: d, ate: d + 15 }} width={1960} height={2700} />
+    ))}
     <Still id="QuedaSPFC-Contato" component={ContatoDoc} defaultProps={{ historia: queda as unknown as DocHistoria, tempos: temposQueda as TemposCena[] }} width={1960} height={1800} />
     <Still id="FichaPal" component={FichaPal} width={1080} height={1920} />
     <Still id="ElencoPalmeiras" component={ElencoPalmeiras} width={1080} height={1920} />
