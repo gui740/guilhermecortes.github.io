@@ -1,0 +1,977 @@
+{
+ "id": "quedaspfc",
+ "titulo": "A QUEDA DO SOBERANO",
+ "formato": "16:9",
+ "chaves": [
+  "Soberano",
+  "bilhão",
+  "impeachment",
+  "cair",
+  "Mundial",
+  "Liverpool",
+  "tricampeão",
+  "tri",
+  "Ceni",
+  "Rogério",
+  "Sul-Americana",
+  "rebaixamento",
+  "corrupção",
+  "renunciou",
+  "jejum",
+  "dívida",
+  "Copa",
+  "Supercopa",
+  "conta",
+  "dinheiro",
+  "salários",
+  "Brasileirão",
+  "Justiça",
+  "política",
+  "maior",
+  "voltar"
+ ],
+ "musica": {
+  "auge": "biblioteca/musica/epic-blockbuster-2.mp3",
+  "queda": "biblioteca/musica/tension.mp3",
+  "fim": "biblioteca/musica/dark-ambient.mp3"
+ },
+ "capa": {
+  "cena": 0,
+  "plano": 0,
+  "t": 2
+ },
+ "legendaPost": "TÍTULO (YouTube): A QUEDA DO SOBERANO: como o São Paulo foi de campeão do mundo à crise de 1 bilhão\n\nEm 2005, campeão do mundo. Em 2026, R$ 1 bilhão em dívidas, o primeiro impeachment da história do clube e 18 anos sem Brasileirão. 🔴⚪⚫\n\nComo o Soberano chegou até aqui — do tri dos pontos corridos ao colapso político e financeiro.\n\nO São Paulo ainda pode voltar a ser o Soberano? Comenta aí 👇\n\n#saopaulo #spfc #soberano #futebol #brasileirao #futexplicando #documentario #futebolbrasileiro\n",
+ "cenas": [
+  {
+   "id": "gancho",
+   "planos": [
+    {
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/fotos/sp05b.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "foco": "50% 30%",
+       "credito": "Foto: AP / saopaulofc.net"
+      },
+      {
+       "tipo": "placar",
+       "a": "LIV",
+       "b": "SAO",
+       "ga": 0,
+       "gb": 1,
+       "escA": "liverpool.svg",
+       "escB": "sao-paulo.png",
+       "rotulo": "FINAL · MUNDIAL",
+       "tempo": "2005",
+       "em": 0.3
+      }
+     ]
+    },
+    {
+     "de": "Três",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/fotos/br2008a.jpg",
+       "kb": [
+        1.0,
+        1.12
+       ],
+       "foco": "50% 25%",
+       "credito": "Foto: saopaulofc.net"
+      },
+      {
+       "tipo": "carimbo",
+       "texto": "TRI BRASILEIRO",
+       "x": 960,
+       "y": 300,
+       "em": "seguidos."
+      }
+     ]
+    },
+    {
+     "de": "Era",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/fotos/ceni05b.jpg",
+       "recorte": "quedaspfc/fotos/ceni05b-recorte.png",
+       "kb": [
+        1.04,
+        1.12
+       ],
+       "rx": "62%",
+       "credito": "Foto: AP / saopaulofc.net"
+      },
+      {
+       "tipo": "numero",
+       "valor": "SOBERANO",
+       "tam": 200,
+       "em": "Soberano.",
+       "antes": "O APELIDO"
+      }
+     ]
+    }
+   ],
+   "texto": "Em dezembro de 2005, o São Paulo era campeão do mundo. Três anos depois, já tinha três Brasileiros seguidos. Era o clube mais vitorioso do país, e a torcida tinha até um apelido para ele: Soberano."
+  },
+  {
+   "id": "hoje",
+   "planos": [
+    {
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/fotos/morumbi.jpg",
+       "kb": [
+        1.1,
+        1.2
+       ],
+       "brilho": 0.4
+      },
+      {
+       "tipo": "numero",
+       "conta": 1,
+       "prefixo": "R$ ",
+       "sufixo": " BILHÃO",
+       "rotulo": "EM DÍVIDAS",
+       "em": "bilhão"
+      }
+     ]
+    },
+    {
+     "de": "Viveu",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/fotos/casares2.jpg",
+       "recorte": "quedaspfc/fotos/casares2-recorte.png",
+       "kb": [
+        1.04,
+        1.1
+       ],
+       "rx": "40%",
+       "credito": "Foto: Divulgação/SPFC"
+      },
+      {
+       "tipo": "carimbo",
+       "texto": "1º IMPEACHMENT",
+       "x": 1380,
+       "y": 330,
+       "em": "impeachment"
+      }
+     ]
+    },
+    {
+     "de": "passou",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/fotos/protesto1.jpg",
+       "kb": [
+        1.04,
+        1.16
+       ],
+       "credito": "Foto: Rafaela Cardoso / Lance!"
+      },
+      {
+       "tipo": "carimbo",
+       "texto": "MEDO DE CAIR",
+       "x": 960,
+       "y": 330,
+       "rot": 5,
+       "em": "cair."
+      }
+     ]
+    },
+    {
+     "de": "Como",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/fotos/estadio.jpg",
+       "kb": [
+        1.15,
+        1.05
+       ],
+       "brilho": 0.35
+      },
+      {
+       "tipo": "capitulo",
+       "numero": "FUTEXPLICANDO APRESENTA",
+       "titulo": "A QUEDA DO SOBERANO"
+      }
+     ]
+    }
+   ],
+   "texto": "Dezoito anos depois, o mesmo clube deve mais de um bilhão de reais, viveu o primeiro impeachment da sua história e passou o Brasileirão de 2026 com medo de cair. Como o Soberano chegou até aqui?"
+  },
+  {
+   "id": "auge",
+   "planos": [
+    {
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/fotos/sp05c.jpg",
+       "kb": [
+        1.08,
+        1.12
+       ],
+       "brilho": 0.5
+      },
+      {
+       "tipo": "capitulo",
+       "numero": "CAPÍTULO 1",
+       "titulo": "O AUGE"
+      }
+     ]
+    },
+    {
+     "de": "Em",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/fotos/sp05c.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "foco": "50% 30%",
+       "credito": "Foto: AP / saopaulofc.net"
+      },
+      {
+       "tipo": "placar",
+       "a": "SAO",
+       "b": "LIV",
+       "ga": 1,
+       "gb": 0,
+       "escA": "sao-paulo.png",
+       "escB": "liverpool.svg",
+       "rotulo": "YOKOHAMA",
+       "tempo": "18/12/2005",
+       "em": 0.2
+      }
+     ]
+    },
+    {
+     "de": "2006,",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/fotos/br2008a.jpg",
+       "kb": [
+        1.0,
+        1.08
+       ],
+       "foco": "50% 20%",
+       "brilho": 0.4
+      },
+      {
+       "tipo": "anos",
+       "anos": [
+        "2006",
+        "2007",
+        "2008"
+       ],
+       "y": 330,
+       "em": "2006,",
+       "ritmo": 0.9
+      }
+     ]
+    },
+    {
+     "de": "Nenhum",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/fotos/ceni05b.jpg",
+       "recorte": "quedaspfc/fotos/ceni05b-recorte.png",
+       "kb": [
+        1.04,
+        1.1
+       ],
+       "rx": "30%",
+       "ralt": 88
+      },
+      {
+       "tipo": "numero",
+       "valor": "ÚNICO TRI",
+       "rotulo": "NOS PONTOS CORRIDOS",
+       "tam": 190,
+       "em": "Nenhum"
+      }
+     ]
+    }
+   ],
+   "texto": "Tudo começa no auge. Em 2005, com Rogério Ceni, o São Paulo bate o Liverpool no Japão e é tricampeão mundial. Em 2006, 2007 e 2008, vem o tri brasileiro seguido, com Muricy Ramalho. Nenhum outro clube fez isso nos pontos corridos."
+  },
+  {
+   "id": "modelo",
+   "planos": [
+    {
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/fotos/estadio.jpg",
+       "kb": [
+        1.02,
+        1.14
+       ],
+       "pan": [
+        40,
+        0
+       ],
+       "brilho": 0.75
+      }
+     ]
+    },
+    {
+     "de": "Parecia",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/fotos/sp05a.jpg",
+       "kb": [
+        1.06,
+        1.14
+       ],
+       "foco": "50% 30%",
+       "credito": "Foto: AP / saopaulofc.net"
+      }
+     ]
+    }
+   ],
+   "texto": "O São Paulo era o modelo do futebol brasileiro: centro de treinamento de ponta, estádio próprio, gestão admirada. Parecia que a fase nunca ia acabar."
+  },
+  {
+   "id": "politica",
+   "planos": [
+    {
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/fotos/aidar.jpg",
+       "kb": [
+        1.1,
+        1.14
+       ],
+       "brilho": 0.45
+      },
+      {
+       "tipo": "capitulo",
+       "numero": "CAPÍTULO 2",
+       "titulo": "A POLÍTICA"
+      }
+     ]
+    },
+    {
+     "de": "2011,",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/fotos/juvenal.jpg",
+       "recorte": "quedaspfc/fotos/juvenal-recorte.png",
+       "kb": [
+        1.03,
+        1.1
+       ],
+       "rx": "35%",
+       "credito": "Foto: Tom Dib / Lancepress!"
+      },
+      {
+       "tipo": "carimbo",
+       "texto": "3º MANDATO",
+       "x": 1350,
+       "y": 330,
+       "em": "terceiro"
+      }
+     ]
+    },
+    {
+     "de": "A",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/fotos/aidar.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: Eduardo Viana / Lancepress"
+      },
+      {
+       "tipo": "carimbo",
+       "texto": "NA JUSTIÇA",
+       "x": 960,
+       "y": 330,
+       "em": "Justiça."
+      }
+     ]
+    }
+   ],
+   "texto": "Mas, por trás dos títulos, a política começava a pesar. Em 2011, o presidente Juvenal Juvêncio foi reeleito para um terceiro mandato seguido, com base numa mudança no estatuto. A eleição foi parar na Justiça."
+  },
+  {
+   "id": "declinio",
+   "planos": [
+    {
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/fotos/morumbi.jpg",
+       "kb": [
+        1.12,
+        1.2
+       ],
+       "brilho": 0.35
+      },
+      {
+       "tipo": "numero",
+       "valor": "2012",
+       "antes": "ÚLTIMO TÍTULO INTERNACIONAL",
+       "rotulo": "SUL-AMERICANA",
+       "em": "2012:"
+      }
+     ]
+    },
+    {
+     "de": "Depois,",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/fotos/tecnicos15.jpg",
+       "recorte": "quedaspfc/fotos/tecnicos15-recorte.png",
+       "kb": [
+        1.03,
+        1.1
+       ],
+       "rx": "62%",
+       "credito": "Foto: Maurício Rummens / Fotoarena / Lancepress!"
+      },
+      {
+       "tipo": "carimbo",
+       "texto": "CARROSSEL DE TÉCNICOS",
+       "x": 700,
+       "y": 300,
+       "tam": 80,
+       "em": "carrossel"
+      }
+     ]
+    },
+    {
+     "de": "Em",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/fotos/morumbi.jpg",
+       "kb": [
+        1.2,
+        1.1
+       ],
+       "brilho": 0.3
+      },
+      {
+       "tipo": "numero",
+       "conta": 12,
+       "rotulo": "JOGOS SEM VENCER EM 2013",
+       "em": "doze"
+      }
+     ]
+    }
+   ],
+   "texto": "Em campo, o último título internacional veio em 2012: a Sul-Americana. Depois, o time entrou num carrossel de técnicos. Em 2013, passou doze jogos sem vencer no Brasileirão e brigou contra o rebaixamento."
+  },
+  {
+   "id": "2015",
+   "planos": [
+    {
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/fotos/aidar.jpg",
+       "kb": [
+        1.06,
+        1.16
+       ],
+       "brilho": 0.4
+      },
+      {
+       "tipo": "carimbo",
+       "texto": "RENÚNCIA",
+       "x": 960,
+       "y": 360,
+       "tam": 140,
+       "em": "renunciou"
+      },
+      {
+       "tipo": "carimbo",
+       "texto": "DENÚNCIAS DE CORRUPÇÃO",
+       "x": 960,
+       "y": 560,
+       "tam": 70,
+       "rot": 4,
+       "em": "corrupção,"
+      }
+     ]
+    },
+    {
+     "de": "Rogério",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/fotos/morumbi.jpg",
+       "recorte": "quedaspfc/fotos/rogerio-ceni-recorte.png",
+       "kb": [
+        1.03,
+        1.08
+       ],
+       "rx": "55%",
+       "ralt": 95
+      },
+      {
+       "tipo": "carimbo",
+       "texto": "FIM DE UMA ERA",
+       "x": 430,
+       "y": 700,
+       "em": "luvas."
+      }
+     ]
+    }
+   ],
+   "texto": "Em 2015, o golpe foi duplo: o presidente Carlos Miguel Aidar renunciou em meio a denúncias de corrupção, e Rogério Ceni, o maior ídolo da história do clube, pendurou as luvas."
+  },
+  {
+   "id": "jejum",
+   "planos": [
+    {
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/fotos/protesto3.jpg",
+       "kb": [
+        1.08,
+        1.12
+       ],
+       "brilho": 0.4
+      },
+      {
+       "tipo": "capitulo",
+       "numero": "CAPÍTULO 3",
+       "titulo": "O JEJUM"
+      }
+     ]
+    },
+    {
+     "de": "O",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/fotos/pau21.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: saopaulofc.net"
+      },
+      {
+       "tipo": "carimbo",
+       "texto": "PAULISTA 2021",
+       "x": 960,
+       "y": 300,
+       "em": "2021,"
+      }
+     ]
+    },
+    {
+     "de": "E,",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/fotos/estadio.jpg",
+       "kb": [
+        1.1,
+        1.2
+       ],
+       "brilho": 0.3
+      },
+      {
+       "tipo": "numero",
+       "valor": "DÍVIDA ↑",
+       "rotulo": "ANO APÓS ANO",
+       "em": "dívida"
+      }
+     ]
+    }
+   ],
+   "texto": "Vieram anos de jejum. O Paulista só voltou em 2021, depois de quase nove anos sem títulos. E, enquanto isso, a dívida crescia, ano após ano."
+  },
+  {
+   "id": "respiro",
+   "planos": [
+    {
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/fotos/cdb23b.jpg",
+       "kb": [
+        1.08,
+        1.12
+       ],
+       "brilho": 0.45
+      },
+      {
+       "tipo": "capitulo",
+       "numero": "CAPÍTULO 4",
+       "titulo": "O RESPIRO"
+      }
+     ]
+    },
+    {
+     "de": "A",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/fotos/cdb23b.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: Fernando Roberto / Lance!"
+      },
+      {
+       "tipo": "placar",
+       "a": "SAO",
+       "b": "FLA",
+       "ga": 1,
+       "gb": 1,
+       "escA": "sao-paulo.png",
+       "escB": "flamengo.png",
+       "rotulo": "FINAL · COPA DO BRASIL",
+       "tempo": "24/09/2023",
+       "em": 0.2
+      },
+      {
+       "tipo": "carimbo",
+       "texto": "1ª COPA DO BRASIL",
+       "x": 960,
+       "y": 330,
+       "em": "Flamengo,"
+      }
+     ]
+    },
+    {
+     "de": "Em",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/fotos/super24a.jpg",
+       "kb": [
+        1.04,
+        1.12
+       ],
+       "credito": "Foto: saopaulofc.net"
+      },
+      {
+       "tipo": "carimbo",
+       "texto": "SUPERCOPA 2024",
+       "x": 960,
+       "y": 300,
+       "em": "Supercopa."
+      }
+     ]
+    }
+   ],
+   "texto": "Em 2023, um respiro: a primeira Copa do Brasil da história, contra o Flamengo, com o Morumbi lotado. Em 2024, a Supercopa. Parecia o recomeço."
+  },
+  {
+   "id": "colapso",
+   "planos": [
+    {
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/fotos/protesto1.jpg",
+       "kb": [
+        1.1,
+        1.14
+       ],
+       "brilho": 0.4
+      },
+      {
+       "tipo": "capitulo",
+       "numero": "CAPÍTULO 5",
+       "titulo": "O COLAPSO"
+      }
+     ]
+    },
+    {
+     "de": "dívida",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/fotos/morumbi.jpg",
+       "kb": [
+        1.12,
+        1.2
+       ],
+       "brilho": 0.3
+      },
+      {
+       "tipo": "numero",
+       "conta": 1,
+       "prefixo": "+R$ ",
+       "sufixo": " BILHÃO",
+       "rotulo": "DE DÍVIDA",
+       "em": "bilhão"
+      }
+     ]
+    },
+    {
+     "de": "Em",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/fotos/casares2.jpg",
+       "recorte": "quedaspfc/fotos/casares2-recorte.png",
+       "kb": [
+        1.03,
+        1.1
+       ],
+       "rx": "38%",
+       "credito": "Foto: Divulgação/SPFC"
+      },
+      {
+       "tipo": "carimbo",
+       "texto": "IMPEACHMENT",
+       "x": 1370,
+       "y": 320,
+       "tam": 110,
+       "em": "impeachment"
+      }
+     ]
+    },
+    {
+     "de": "e",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/fotos/casares1.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: Reprodução / SPFC TV"
+      },
+      {
+       "tipo": "carimbo",
+       "texto": "RENUNCIOU",
+       "x": 960,
+       "y": 300,
+       "tam": 120,
+       "em": "renunciou,"
+      }
+     ]
+    }
+   ],
+   "texto": "Mas a conta chegou. A dívida passou de um bilhão de reais. Em janeiro de 2026, o Conselho aprovou o primeiro impeachment da história do clube, e o presidente Julio Casares renunciou, negando irregularidades."
+  },
+  {
+   "id": "crise",
+   "planos": [
+    {
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/fotos/protesto3.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: Reprodução"
+      }
+     ]
+    },
+    {
+     "de": "Teve",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/fotos/morumbi.jpg",
+       "kb": [
+        1.1,
+        1.18
+       ],
+       "brilho": 0.28
+      },
+      {
+       "tipo": "lista",
+       "y": 250,
+       "itens": [
+        {
+         "texto": "SEM DINHEIRO",
+         "em": "Teve"
+        },
+        {
+         "texto": "SALÁRIOS ATRASADOS",
+         "em": "salários,"
+        },
+        {
+         "texto": "10 JOGOS SEM VENCER",
+         "em": "dez"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "de": "faixas",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/fotos/protesto1.jpg",
+       "kb": [
+        1.06,
+        1.16
+       ],
+       "brilho": 0.45
+      },
+      {
+       "tipo": "faixa",
+       "texto": "ATÉ QUANDO FICAREMOS JOGANDO PARA NÃO CAIR?",
+       "fonte": "Faixa da torcida no Morumbis, nov/2026",
+       "y": 340,
+       "em": "faixas"
+      }
+     ]
+    }
+   ],
+   "texto": "O sucessor admitiu que o clube estava sem dinheiro. Teve atraso de salários, dez jogos seguidos sem vencer no Brasileirão, e faixas da torcida perguntando até quando o time ia jogar só para não cair."
+  },
+  {
+   "id": "tabela",
+   "planos": [
+    {
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/fotos/protesto2.jpg",
+       "recorte": "quedaspfc/fotos/protesto2-recorte.png",
+       "kb": [
+        1.03,
+        1.1
+       ],
+       "rx": "68%",
+       "credito": "Foto: Peter Leone / Ofotográfico / Folhapress"
+      },
+      {
+       "tipo": "numero",
+       "valor": "11º",
+       "rotulo": "BRASILEIRÃO 2026",
+       "tam": 260,
+       "em": "décimo"
+      }
+     ]
+    },
+    {
+     "de": "dezoito",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/fotos/protesto2.jpg",
+       "recorte": "quedaspfc/fotos/protesto2-recorte.png",
+       "kb": [
+        1.1,
+        1.16
+       ],
+       "rx": "68%"
+      },
+      {
+       "tipo": "numero",
+       "conta": 18,
+       "rotulo": "ANOS SEM BRASILEIRÃO",
+       "tam": 260,
+       "em": "dezoito"
+      }
+     ]
+    }
+   ],
+   "texto": "O São Paulo terminou 2026 em décimo primeiro lugar. São dezoito anos sem ganhar o Brasileirão."
+  },
+  {
+   "id": "futuro",
+   "planos": [
+    {
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/fotos/eleicao.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: Divulgação / Conmebol"
+      },
+      {
+       "tipo": "carimbo",
+       "texto": "ELEIÇÃO · 10/12",
+       "x": 960,
+       "y": 300,
+       "em": "dez"
+      }
+     ]
+    },
+    {
+     "de": "Soberano",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/fotos/caos.jpg",
+       "recorte": "quedaspfc/fotos/caos-recorte.png",
+       "kb": [
+        1.03,
+        1.12
+       ],
+       "rx": "50%",
+       "credito": "Foto: Rubens Chiri / saopaulofc.net"
+      },
+      {
+       "tipo": "numero",
+       "valor": "O SOBERANO VAI VOLTAR?",
+       "tam": 120,
+       "em": "Soberano"
+      }
+     ]
+    }
+   ],
+   "texto": "Em dez de dezembro, o clube elege um novo presidente, com a missão de reconstruir o que um dia foi o maior do Brasil. O Soberano ainda pode voltar?"
+  },
+  {
+   "id": "cta",
+   "planos": [
+    {
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "quedaspfc/fotos/estadio.jpg",
+       "kb": [
+        1.05,
+        1.15
+       ],
+       "brilho": 0.45
+      },
+      {
+       "tipo": "fim",
+       "em": 0.1
+      }
+     ]
+    }
+   ],
+   "texto": "Comenta aí o que você acha. E segue o futexplicando pra próxima."
+  }
+ ]
+}

@@ -9,6 +9,9 @@ import lusa from "../historias/lusa2013.json";
 import temposLusa from "../videos/lusa2013/tempos.json";
 import pal from "../historias/palmeiras1951.json";
 import temposPal from "../videos/palmeiras1951/tempos.json";
+import queda from "../historias/quedaspfc.json";
+import temposQueda from "../videos/quedaspfc/tempos.json";
+import { ContatoDoc, Documentario, DocHistoria, duracaoTotal as duracaoDoc, FPS as FPS_DOC } from "./doc/Documentario";
 
 /** Cada história registra: o vídeo, a folha de contato de cada cena e a capa. */
 const HISTORIAS: { comp: string; h: Historia & { capa?: { cena: number; plano: number; t: number } }; t: TemposCena[] }[] = [
@@ -27,6 +30,9 @@ export const RemotionRoot: React.FC = () => (
         <Still id={`Capa-${h.id}`} component={Capa} defaultProps={{ historia: h, tempos: t, cena: h.capa?.cena ?? 0, plano: h.capa?.plano ?? 0, t: h.capa?.t ?? 3 }} width={1080} height={1920} />
       </React.Fragment>
     ))}
+    <Composition id="QuedaSPFC" component={Documentario} defaultProps={{ historia: queda as unknown as DocHistoria, tempos: temposQueda as TemposCena[], trilha: "quedaspfc/mix.wav" }} durationInFrames={duracaoDoc(temposQueda as TemposCena[])} fps={FPS_DOC} width={1920} height={1080} />
+    <Composition id="QuedaSPFC-voz" component={Documentario} defaultProps={{ historia: queda as unknown as DocHistoria, tempos: temposQueda as TemposCena[], somenteVoz: true }} durationInFrames={duracaoDoc(temposQueda as TemposCena[])} fps={FPS_DOC} width={1920} height={1080} />
+    <Still id="QuedaSPFC-Contato" component={ContatoDoc} defaultProps={{ historia: queda as unknown as DocHistoria, tempos: temposQueda as TemposCena[] }} width={1960} height={1800} />
     <Still id="FichaPal" component={FichaPal} width={1080} height={1920} />
     <Still id="ElencoPalmeiras" component={ElencoPalmeiras} width={1080} height={1920} />
     <Still id="FichaLusa" component={FichaLusa} width={1080} height={1920} />

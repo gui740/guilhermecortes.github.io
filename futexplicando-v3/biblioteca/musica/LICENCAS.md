@@ -30,3 +30,10 @@ A Pixabay, sugerida no briefing, recusou o acesso automatizado daqui (HTTP 403),
 |---|---|---|
 | `musica/vintage-party.mp3` ("Vintage Party", trilha anos 50 das cenas 2–4) | FreePD, espelho no archive.org: https://archive.org/download/freepd/comedy/Vintage%20Party.mp3 | CC0 / domínio público |
 | `sfx/tecla.wav` (máquina de escrever) | SSE_Library_COMMUNICATIONS · "COMTelm_Teletype or printing machine" (recorte de uma batida) | CC0 |
+
+## Adições do documentário "A queda do São Paulo"
+| Arquivo | Origem | Licença |
+|---|---|---|
+| `musica/epic-blockbuster-2.mp3` ("Epic Blockbuster 2", trecho do auge) | FreePD, https://archive.org/download/freepd/epic/Epic%20Blockbuster%202.mp3 | CC0 / domínio público |
+| `musica/tension.mp3` ("Tension", trecho da queda) | FreePD, https://archive.org/download/freepd/Page2/Tension.mp3 | CC0 / domínio público |
+| `musica/dark-ambient.mp3` ("Dark Ambient", fim) | FreePD, https://archive.org/download/freepd/Page2/Dark%20Ambient.mp3 | CC0 / domínio público |
