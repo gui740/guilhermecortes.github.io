@@ -1,0 +1,3852 @@
+{
+ "id": "palmeiras2",
+ "titulo": "A RECONSTRUÇÃO DO PALMEIRAS",
+ "formato": "16:9",
+ "cor": "#22C55E",
+ "chaves": [
+  "Palmeiras",
+  "Libertadores",
+  "Série",
+  "rebaixamento",
+  "Abel",
+  "Ferreira",
+  "tetracampeão",
+  "tetracampeonato",
+  "tricampeonato",
+  "Montevidéu",
+  "Flamengo",
+  "Estudiantes",
+  "Allianz",
+  "Nubank",
+  "Nobre",
+  "Leila",
+  "Crefisa",
+  "Prass",
+  "Jesus",
+  "Breno",
+  "Deyverson",
+  "Sosa",
+  "Brasileirão",
+  "Copa",
+  "Maracanã",
+  "Santos",
+  "Endrick",
+  "Estêvão",
+  "Chelsea",
+  "quebrado",
+  "dívida",
+  "reconstrução",
+  "Felipão",
+  "campeão",
+  "bicampeão",
+  "título",
+  "Centenário",
+  "Carlos",
+  "1968",
+  "Volta"
+ ],
+ "musica": {
+  "auge": "biblioteca/musica/epic-blockbuster-2.mp3",
+  "queda": "biblioteca/musica/tension.mp3",
+  "fim": "biblioteca/musica/dark-ambient.mp3"
+ },
+ "atos": [
+  [
+   0,
+   "fim",
+   20.0
+  ],
+  [
+   1,
+   "auge",
+   20.0
+  ],
+  [
+   2,
+   "fim",
+   40.0
+  ],
+  [
+   6,
+   "queda",
+   0.0
+  ],
+  [
+   13,
+   "auge",
+   60.0
+  ],
+  [
+   28,
+   "fim",
+   60.0
+  ],
+  [
+   31,
+   "queda",
+   40.0
+  ],
+  [
+   35,
+   "auge",
+   90.0
+  ]
+ ],
+ "cenas": [
+  {
+   "id": "gancho",
+   "texto": "Dezoito de novembro de 2012. Em Volta Redonda, um gol no último minuto empurra o Palmeiras para a Série B pela segunda vez em dez anos. O clube estava quebrado, sem estádio e sem rumo.",
+   "planos": [
+    {
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "palmeiras2/f/estadio.jpg",
+       "kb": [
+        1.12,
+        1.04
+       ],
+       "brilho": 0.3
+      },
+      {
+       "tipo": "numero",
+       "em": 0.4,
+       "valor": "18/11/2012",
+       "rotulo": "VOLTA REDONDA",
+       "tam": 200
+      }
+     ]
+    },
+    {
+     "de": "gol",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "palmeiras2/f/estadio18.jpg",
+       "kb": [
+        1.12,
+        1.04
+       ],
+       "brilho": 0.3
+      },
+      {
+       "tipo": "placar",
+       "a": "FLA",
+       "b": "PAL",
+       "ga": 1,
+       "gb": 1,
+       "escA": "flamengo.png",
+       "escB": "palmeiras.png",
+       "rotulo": "BRASILEIRÃO 2012",
+       "tempo": "44' 2ºT",
+       "em": "minuto,"
+      }
+     ]
+    },
+    {
+     "de": "Série",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "palmeiras2/f/estadio.jpg",
+       "kb": [
+        1.12,
+        1.04
+       ],
+       "brilho": 0.25
+      },
+      {
+       "tipo": "numero",
+       "em": "Série",
+       "valor": "SÉRIE B",
+       "rotulo": "PELA 2ª VEZ EM 10 ANOS",
+       "antes": "REBAIXADO",
+       "tam": 230
+      }
+     ]
+    },
+    {
+     "de": "clube",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "palmeiras2/f/palestra.jpg",
+       "kb": [
+        1.12,
+        1.04
+       ],
+       "brilho": 0.35
+      },
+      {
+       "tipo": "lista",
+       "itens": [
+        {
+         "texto": "QUEBRADO",
+         "em": "quebrado,"
+        },
+        {
+         "texto": "SEM ESTÁDIO",
+         "em": "estádio"
+        },
+        {
+         "texto": "SEM RUMO",
+         "em": "rumo."
+        }
+       ],
+       "y": 200
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hoje",
+   "texto": "Vinte e oito de novembro de 2026. Em Montevidéu, o mesmo Palmeiras levanta a Libertadores pela quarta vez e iguala o Flamengo como o brasileiro com mais títulos do continente. Neste vídeo, a gente vai contar, ano a ano, como um clube saiu do fundo do poço e virou a maior máquina de títulos do futebol brasileiro. É a história da reconstrução do Palmeiras.",
+   "planos": [
+    {
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "palmeiras2/f/campeao26.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: Cesar Greco / Palmeiras",
+       "foco": "50% 30%"
+      },
+      {
+       "tipo": "numero",
+       "em": 0.4,
+       "valor": "28/11/2026",
+       "rotulo": "MONTEVIDÉU",
+       "tam": 200
+      }
+     ]
+    },
+    {
+     "de": "levanta",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "palmeiras2/f/campeao26.jpg",
+       "kb": [
+        1.1,
+        1.2
+       ],
+       "credito": "Foto: Cesar Greco / Palmeiras"
+      },
+      {
+       "tipo": "carimbo",
+       "texto": "TETRACAMPEÃO DA AMÉRICA",
+       "x": 960,
+       "y": 300,
+       "rot": -4,
+       "em": "quarta"
+      }
+     ]
+    },
+    {
+     "de": "iguala",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "palmeiras2/f/estadio.jpg",
+       "kb": [
+        1.12,
+        1.04
+       ],
+       "brilho": 0.35
+      },
+      {
+       "tipo": "numero",
+       "em": "iguala",
+       "valor": "4 × 4",
+       "rotulo": "PALMEIRAS × FLAMENGO EM LIBERTADORES",
+       "tam": 220
+      }
+     ]
+    },
+    {
+     "de": "Neste",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "palmeiras2/f/aerea.jpg",
+       "kb": [
+        1.0,
+        1.15
+       ],
+       "credito": "Foto: Divulgação / Palmeiras",
+       "brilho": 0.6
+      },
+      {
+       "tipo": "numero",
+       "em": "ano,",
+       "valor": "ANO A ANO",
+       "tam": 170
+      }
+     ]
+    },
+    {
+     "de": "máquina",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "palmeiras2/f/noite.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: Fabio Menotti / Palmeiras",
+       "brilho": 0.6
+      },
+      {
+       "tipo": "carimbo",
+       "texto": "MÁQUINA DE TÍTULOS",
+       "x": 960,
+       "y": 300,
+       "rot": -4,
+       "em": "máquina"
+      }
+     ]
+    },
+    {
+     "de": "história",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "palmeiras2/f/estadio.jpg",
+       "kb": [
+        1.12,
+        1.04
+       ],
+       "brilho": 0.3
+      },
+      {
+       "tipo": "capitulo",
+       "numero": "PALMEIRAS · 2012–2026",
+       "titulo": "A RECONSTRUÇÃO"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "copa12",
+   "texto": "Para entender o tamanho da queda, é preciso voltar alguns meses. Em julho de 2012, o Palmeiras de Felipão era campeão da Copa do Brasil, em cima do Coritiba. Parecia o começo de uma nova fase. Mas o título escondia um time curto, um elenco envelhecido e um clube sem dinheiro.",
+   "planos": [
+    {
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "palmeiras2/f/palestra.jpg",
+       "kb": [
+        1.12,
+        1.04
+       ],
+       "brilho": 0.4
+      },
+      {
+       "tipo": "capitulo",
+       "numero": "CAPÍTULO 1",
+       "titulo": "O FUNDO DO POÇO"
+      }
+     ]
+    },
+    {
+     "de": "julho",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "palmeiras2/f/estadio18.jpg",
+       "kb": [
+        1.12,
+        1.04
+       ],
+       "brilho": 0.4
+      },
+      {
+       "tipo": "placar",
+       "a": "CFC",
+       "b": "PAL",
+       "ga": 1,
+       "gb": 1,
+       "escA": "coritiba.png",
+       "escB": "palmeiras.png",
+       "rotulo": "FINAL · COPA DO BRASIL · CURITIBA",
+       "tempo": "JULHO DE 2012",
+       "em": "Coritiba."
+      }
+     ]
+    },
+    {
+     "de": "Parecia",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "palmeiras2/f/estadio.jpg",
+       "kb": [
+        1.12,
+        1.04
+       ],
+       "brilho": 0.4
+      },
+      {
+       "tipo": "carimbo",
+       "texto": "CAMPEÃO DA COPA DO BRASIL",
+       "x": 960,
+       "y": 300,
+       "rot": -4,
+       "em": "fase."
+      }
+     ]
+    },
+    {
+     "de": "escondia",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "palmeiras2/f/palestra.jpg",
+       "kb": [
+        1.12,
+        1.04
+       ],
+       "brilho": 0.3
+      },
+      {
+       "tipo": "lista",
+       "itens": [
+        {
+         "texto": "TIME CURTO",
+         "em": "curto,"
+        },
+        {
+         "texto": "ELENCO ENVELHECIDO",
+         "em": "envelhecido"
+        },
+        {
+         "texto": "SEM DINHEIRO",
+         "em": "dinheiro."
+        }
+       ],
+       "y": 200
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "brasileiro12",
+   "texto": "No Brasileirão, o Palmeiras despencou. Felipão saiu em setembro, Gilson Kleina chegou para tentar o milagre, e o time passou a reta final inteira na zona de rebaixamento, fazendo contas a cada rodada.",
+   "planos": [
+    {
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "palmeiras2/f/estadio.jpg",
+       "kb": [
+        1.12,
+        1.04
+       ],
+       "brilho": 0.3
+      },
+      {
+       "tipo": "carimbo",
+       "texto": "DESPENCOU",
+       "x": 960,
+       "y": 320,
+       "rot": -4,
+       "em": "despencou.",
+       "tam": 150
+      }
+     ]
+    },
+    {
+     "de": "Felipão",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "palmeiras2/f/estadio18.jpg",
+       "kb": [
+        1.12,
+        1.04
+       ],
+       "brilho": 0.3
+      },
+      {
+       "tipo": "numero",
+       "em": "Felipão",
+       "valor": "FELIPÃO SAI",
+       "rotulo": "GILSON KLEINA ASSUME",
+       "antes": "SETEMBRO DE 2012",
+       "tam": 170
+      }
+     ]
+    },
+    {
+     "de": "zona",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "palmeiras2/f/estadio.jpg",
+       "kb": [
+        1.12,
+        1.04
+       ],
+       "brilho": 0.25
+      },
+      {
+       "tipo": "carimbo",
+       "texto": "ZONA DE REBAIXAMENTO",
+       "x": 960,
+       "y": 320,
+       "rot": -4,
+       "em": "rebaixamento,"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "volta",
+   "texto": "Até que chegou o jogo contra o Flamengo, em Volta Redonda. O Palmeiras saiu na frente, com Vinícius, e segurou o resultado até o fim. Mas, aos quarenta e quatro do segundo tempo, Vágner Love empatou. Naquela mesma noite, a Portuguesa empatou com o Grêmio, e o rebaixamento estava confirmado.",
+   "planos": [
+    {
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "palmeiras2/f/estadio18.jpg",
+       "kb": [
+        1.12,
+        1.04
+       ],
+       "brilho": 0.3
+      },
+      {
+       "tipo": "numero",
+       "em": "Volta",
+       "valor": "VOLTA REDONDA",
+       "antes": "18/11/2012",
+       "tam": 170
+      }
+     ]
+    },
+    {
+     "de": "Palmeiras",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "palmeiras2/f/estadio18.jpg",
+       "kb": [
+        1.12,
+        1.04
+       ],
+       "brilho": 0.3
+      },
+      {
+       "tipo": "placar",
+       "a": "FLA",
+       "b": "PAL",
+       "ga": 0,
+       "gb": 1,
+       "escA": "flamengo.png",
+       "escB": "palmeiras.png",
+       "rotulo": "BRASILEIRÃO 2012 · VOLTA REDONDA",
+       "tempo": "VINÍCIUS",
+       "em": "Vinícius,"
+      }
+     ]
+    },
+    {
+     "de": "Mas,",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "palmeiras2/f/estadio18.jpg",
+       "kb": [
+        1.12,
+        1.04
+       ],
+       "brilho": 0.25
+      },
+      {
+       "tipo": "placar",
+       "a": "FLA",
+       "b": "PAL",
+       "ga": 1,
+       "gb": 1,
+       "escA": "flamengo.png",
+       "escB": "palmeiras.png",
+       "rotulo": "BRASILEIRÃO 2012 · VOLTA REDONDA",
+       "tempo": "44' 2ºT",
+       "em": "empatou."
+      }
+     ]
+    },
+    {
+     "de": "Naquela",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "palmeiras2/f/estadio.jpg",
+       "kb": [
+        1.12,
+        1.04
+       ],
+       "brilho": 0.25
+      },
+      {
+       "tipo": "placar",
+       "a": "POR",
+       "b": "GRE",
+       "ga": 2,
+       "gb": 2,
+       "escA": "portuguesa.png",
+       "escB": "gremio.png",
+       "rotulo": "NA MESMA NOITE · CANINDÉ",
+       "tempo": "FIM",
+       "em": "Portuguesa"
+      }
+     ]
+    },
+    {
+     "de": "rebaixamento",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "palmeiras2/f/estadio.jpg",
+       "kb": [
+        1.12,
+        1.04
+       ],
+       "brilho": 0.2
+      },
+      {
+       "tipo": "carimbo",
+       "texto": "REBAIXADO",
+       "x": 960,
+       "y": 330,
+       "rot": -4,
+       "em": "confirmado.",
+       "tam": 170
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "poco",
+   "texto": "O cenário era de terra arrasada. O velho Palestra Itália tinha sido demolido para dar lugar a uma arena que ainda não estava pronta. O time jogava longe de casa, a dívida crescia, e a política do clube era uma guerra permanente entre grupos que não se entendiam.",
+   "planos": [
+    {
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "palmeiras2/f/palestra.jpg",
+       "kb": [
+        1.12,
+        1.04
+       ],
+       "brilho": 0.4
+      },
+      {
+       "tipo": "carimbo",
+       "texto": "TERRA ARRASADA",
+       "x": 960,
+       "y": 300,
+       "rot": -4,
+       "em": "arrasada."
+      }
+     ]
+    },
+    {
+     "de": "Palestra",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "palmeiras2/f/palestra.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: Divulgação / Palmeiras",
+       "brilho": 0.7
+      },
+      {
+       "tipo": "carimbo",
+       "texto": "O VELHO PALESTRA VAI ABAIXO",
+       "x": 960,
+       "y": 760,
+       "rot": -4,
+       "em": "demolido"
+      }
+     ]
+    },
+    {
+     "de": "time",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "palmeiras2/f/estadio.jpg",
+       "kb": [
+        1.12,
+        1.04
+       ],
+       "brilho": 0.3
+      },
+      {
+       "tipo": "lista",
+       "itens": [
+        {
+         "texto": "LONGE DE CASA",
+         "em": "casa,"
+        },
+        {
+         "texto": "DÍVIDA CRESCENDO",
+         "em": "dívida"
+        },
+        {
+         "texto": "GUERRA POLÍTICA",
+         "em": "política"
+        }
+       ],
+       "y": 200
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nobre",
+   "texto": "Em janeiro de 2013, assumiu a presidência Paulo Nobre, um empresário e ex-piloto de rali. Ele encontrou o clube sem crédito na praça e tomou uma decisão incomum: emprestou milhões do próprio bolso para pagar as contas e manter o Palmeiras de pé.",
+   "planos": [
+    {
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "palmeiras2/f/nobre_col.jpg",
+       "kb": [
+        1.12,
+        1.04
+       ],
+       "brilho": 0.4
+      },
+      {
+       "tipo": "capitulo",
+       "numero": "CAPÍTULO 2",
+       "titulo": "A ARRUMAÇÃO"
+      }
+     ]
+    },
+    {
+     "de": "Paulo",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "palmeiras2/f/nobre.jpg",
+       "kb": [
+        1.3,
+        1.4
+       ],
+       "credito": "Foto: Cesar Greco / Fotoarena / Palmeiras",
+       "foco": "85% 30%"
+      },
+      {
+       "tipo": "carimbo",
+       "texto": "PAULO NOBRE · PRESIDENTE",
+       "x": 560,
+       "y": 820,
+       "rot": -4,
+       "em": "Nobre,"
+      }
+     ]
+    },
+    {
+     "de": "crédito",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "palmeiras2/f/nobre_col.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: Divulgação / Palmeiras",
+       "brilho": 0.5
+      },
+      {
+       "tipo": "carimbo",
+       "texto": "SEM CRÉDITO NA PRAÇA",
+       "x": 960,
+       "y": 300,
+       "rot": -4,
+       "em": "crédito"
+      }
+     ]
+    },
+    {
+     "de": "emprestou",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "palmeiras2/f/estadio.jpg",
+       "kb": [
+        1.12,
+        1.04
+       ],
+       "brilho": 0.3
+      },
+      {
+       "tipo": "numero",
+       "em": "bolso",
+       "valor": "DO PRÓPRIO BOLSO",
+       "antes": "EMPRESTOU MILHÕES",
+       "tam": 150
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "regras",
+   "texto": "Nobre cortou gastos, renegociou dívidas e passou a tratar o clube como uma empresa. Nada de contratações por impulso. Nada de salário acima do que o caixa aguentava. Era uma gestão impopular, mas necessária.",
+   "planos": [
+    {
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "palmeiras2/f/nobre_col.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: Divulgação / Palmeiras",
+       "brilho": 0.4
+      },
+      {
+       "tipo": "lista",
+       "itens": [
+        {
+         "texto": "CORTE DE GASTOS",
+         "em": "gastos,"
+        },
+        {
+         "texto": "DÍVIDAS RENEGOCIADAS",
+         "em": "renegociou"
+        },
+        {
+         "texto": "CLUBE COMO EMPRESA",
+         "em": "empresa."
+        }
+       ],
+       "y": 200
+      }
+     ]
+    },
+    {
+     "de": "Nada",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "palmeiras2/f/estadio.jpg",
+       "kb": [
+        1.12,
+        1.04
+       ],
+       "brilho": 0.3
+      },
+      {
+       "tipo": "carimbo",
+       "texto": "SEM LOUCURAS",
+       "x": 960,
+       "y": 320,
+       "rot": -4,
+       "em": "impulso."
+      }
+     ]
+    },
+    {
+     "de": "Era",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "palmeiras2/f/nobre.jpg",
+       "kb": [
+        1.3,
+        1.4
+       ],
+       "credito": "Foto: Cesar Greco / Fotoarena / Palmeiras",
+       "foco": "85% 30%",
+       "brilho": 0.5
+      },
+      {
+       "tipo": "carimbo",
+       "texto": "IMPOPULAR, MAS NECESSÁRIA",
+       "x": 960,
+       "y": 300,
+       "rot": -4,
+       "em": "necessária."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "serieb",
+   "texto": "Em campo, o Palmeiras de Kleina fez o que precisava. Liderou a Série B de 2013 com folga e voltou à elite como campeão. No mesmo ano, jogou a Libertadores ainda na Segunda Divisão e caiu nas oitavas de final para o Tijuana, do México.",
+   "planos": [
+    {
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "palmeiras2/f/estadio18.jpg",
+       "kb": [
+        1.12,
+        1.04
+       ],
+       "brilho": 0.4
+      },
+      {
+       "tipo": "numero",
+       "em": 0.8,
+       "valor": "2013",
+       "rotulo": "CAMPEÃO DA SÉRIE B",
+       "tam": 230
+      }
+     ]
+    },
+    {
+     "de": "voltou",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "palmeiras2/f/estadio.jpg",
+       "kb": [
+        1.12,
+        1.04
+       ],
+       "brilho": 0.4
+      },
+      {
+       "tipo": "carimbo",
+       "texto": "DE VOLTA À ELITE",
+       "x": 960,
+       "y": 300,
+       "rot": -4,
+       "em": "elite"
+      }
+     ]
+    },
+    {
+     "de": "Libertadores",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "palmeiras2/f/estadio.jpg",
+       "kb": [
+        1.12,
+        1.04
+       ],
+       "brilho": 0.3
+      },
+      {
+       "tipo": "numero",
+       "em": "Tijuana,",
+       "valor": "TIJUANA",
+       "rotulo": "ELIMINADO NAS OITAVAS",
+       "antes": "LIBERTADORES NA SÉRIE B",
+       "tam": 190
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "centenario",
+   "texto": "Em 2014, ano do centenário, veio um novo susto. O time foi mal, trocou de técnico e só escapou de um novo rebaixamento na última rodada do Brasileirão. A festa dos cem anos quase virou tragédia esportiva.",
+   "planos": [
+    {
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "palmeiras2/f/palestra.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: Divulgação / Palmeiras",
+       "brilho": 0.5
+      },
+      {
+       "tipo": "numero",
+       "em": "centenário,",
+       "valor": "100 ANOS",
+       "antes": "2014",
+       "tam": 220
+      }
+     ]
+    },
+    {
+     "de": "time",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "palmeiras2/f/valdivia14.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: Cesar Greco / Fotoarena / Palmeiras",
+       "brilho": 0.5
+      },
+      {
+       "tipo": "carimbo",
+       "texto": "NOVO SUSTO",
+       "x": 960,
+       "y": 300,
+       "rot": -4,
+       "em": "técnico"
+      }
+     ]
+    },
+    {
+     "de": "escapou",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "palmeiras2/f/estadio.jpg",
+       "kb": [
+        1.12,
+        1.04
+       ],
+       "brilho": 0.3
+      },
+      {
+       "tipo": "numero",
+       "em": "última",
+       "valor": "ÚLTIMA RODADA",
+       "antes": "ESCAPOU NA",
+       "tam": 170
+      }
+     ]
+    },
+    {
+     "de": "festa",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "palmeiras2/f/palestra.jpg",
+       "kb": [
+        1.12,
+        1.04
+       ],
+       "brilho": 0.3
+      },
+      {
+       "tipo": "carimbo",
+       "texto": "QUASE CAIU DE NOVO",
+       "x": 960,
+       "y": 320,
+       "rot": -4,
+       "em": "tragédia"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "arena",
+   "texto": "Mas, fora de campo, 2014 trouxe a peça que mudaria tudo. Em novembro, foi inaugurado o Allianz Parque, construído no lugar do antigo Palestra Itália. Uma arena moderna, de padrão internacional, que passou a lotar jogo após jogo.",
+   "planos": [
+    {
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "palmeiras2/f/estadio.jpg",
+       "kb": [
+        1.12,
+        1.04
+       ],
+       "brilho": 0.35
+      },
+      {
+       "tipo": "carimbo",
+       "texto": "A PEÇA QUE MUDOU TUDO",
+       "x": 960,
+       "y": 300,
+       "rot": -4,
+       "em": "tudo."
+      }
+     ]
+    },
+    {
+     "de": "inaugurado",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "palmeiras2/f/estadio.jpg",
+       "kb": [
+        1.0,
+        1.12
+       ],
+       "credito": "Foto: Divulgação / Palmeiras"
+      },
+      {
+       "tipo": "numero",
+       "em": "Allianz",
+       "valor": "ALLIANZ PARQUE",
+       "antes": "NOVEMBRO DE 2014",
+       "tam": 170
+      }
+     ]
+    },
+    {
+     "de": "arena",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "palmeiras2/f/estadio18.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: Divulgação / Palmeiras"
+      },
+      {
+       "tipo": "carimbo",
+       "texto": "CASA CHEIA",
+       "x": 960,
+       "y": 760,
+       "rot": -4,
+       "em": "lotar"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "avanti",
+   "texto": "Com o estádio novo, o programa de sócio-torcedor explodiu. O Palmeiras passou a ter uma das maiores bases de sócios do país e uma bilheteria muito acima da média. Pela primeira vez em anos, o dinheiro começava a entrar de verdade.",
+   "planos": [
+    {
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "palmeiras2/f/torcida.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: Cesar Greco / Palmeiras"
+      },
+      {
+       "tipo": "carimbo",
+       "texto": "SÓCIO-TORCEDOR",
+       "x": 960,
+       "y": 300,
+       "rot": -4,
+       "em": "explodiu."
+      }
+     ]
+    },
+    {
+     "de": "Palmeiras",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "palmeiras2/f/estadio18.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: Divulgação / Palmeiras",
+       "brilho": 0.45
+      },
+      {
+       "tipo": "lista",
+       "itens": [
+        {
+         "texto": "UMA DAS MAIORES BASES DE SÓCIOS",
+         "em": "sócios"
+        },
+        {
+         "texto": "BILHETERIA ACIMA DA MÉDIA",
+         "em": "bilheteria"
+        }
+       ],
+       "y": 220
+      }
+     ]
+    },
+    {
+     "de": "Pela",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "palmeiras2/f/noite.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: Fabio Menotti / Palmeiras",
+       "brilho": 0.45
+      },
+      {
+       "tipo": "numero",
+       "em": "dinheiro",
+       "valor": "R$",
+       "rotulo": "O DINHEIRO COMEÇA A ENTRAR",
+       "tam": 260
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "crefisa",
+   "texto": "Em 2015, chegou o patrocínio que virou símbolo da nova era: a Crefisa, empresa de Leila Pereira e José Roberto Lamacchia. O contrato era um dos maiores do futebol brasileiro, e o Palmeiras foi ao mercado como não fazia havia muito tempo.",
+   "planos": [
+    {
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "palmeiras2/f/estadio.jpg",
+       "kb": [
+        1.12,
+        1.04
+       ],
+       "brilho": 0.35
+      },
+      {
+       "tipo": "numero",
+       "em": 0.5,
+       "valor": "2015",
+       "rotulo": "O PATROCÍNIO DA NOVA ERA",
+       "tam": 230
+      }
+     ]
+    },
+    {
+     "de": "Crefisa,",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "palmeiras2/f/leila.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: Divulgação / Palmeiras",
+       "recorte": "palmeiras2/f/leila-recorte.png",
+       "rx": "72%"
+      },
+      {
+       "tipo": "numero",
+       "em": "Crefisa,",
+       "valor": "CREFISA",
+       "antes": "LEILA PEREIRA",
+       "tam": 200,
+       "lado": "esq"
+      }
+     ]
+    },
+    {
+     "de": "contrato",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "palmeiras2/f/willian16.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: Cesar Greco / Palmeiras",
+       "brilho": 0.5
+      },
+      {
+       "tipo": "carimbo",
+       "texto": "UM DOS MAIORES DO PAÍS",
+       "x": 960,
+       "y": 300,
+       "rot": -4,
+       "em": "maiores"
+      }
+     ]
+    },
+    {
+     "de": "mercado",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "palmeiras2/f/dudu.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: Cesar Greco / Palmeiras",
+       "brilho": 0.6
+      },
+      {
+       "tipo": "carimbo",
+       "texto": "DE VOLTA AO MERCADO",
+       "x": 960,
+       "y": 760,
+       "rot": -4,
+       "em": "mercado"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cdb15",
+   "texto": "O primeiro grande fruto veio rápido. No fim de 2015, o Palmeiras decidiu a Copa do Brasil contra o Santos. Perdeu a ida por um a zero, venceu a volta por dois a um, e a decisão foi para os pênaltis. O goleiro Fernando Prass bateu a última cobrança e deu o título ao Palmeiras.",
+   "planos": [
+    {
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "palmeiras2/f/prass15.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: Cesar Greco / Fotoarena / Palmeiras",
+       "brilho": 0.4
+      },
+      {
+       "tipo": "capitulo",
+       "numero": "CAPÍTULO 3",
+       "titulo": "OS PRIMEIROS TÍTULOS"
+      }
+     ]
+    },
+    {
+     "de": "Perdeu",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "palmeiras2/f/estadio.jpg",
+       "kb": [
+        1.12,
+        1.04
+       ],
+       "brilho": 0.35
+      },
+      {
+       "tipo": "placar",
+       "a": "SAN",
+       "b": "PAL",
+       "ga": 1,
+       "gb": 0,
+       "escA": "santos.png",
+       "escB": "palmeiras.png",
+       "rotulo": "FINAL · IDA · VILA BELMIRO",
+       "tempo": "COPA DO BRASIL 2015",
+       "em": "ida"
+      }
+     ]
+    },
+    {
+     "de": "venceu",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "palmeiras2/f/estadio18.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: Divulgação / Palmeiras",
+       "brilho": 0.45
+      },
+      {
+       "tipo": "placar",
+       "a": "PAL",
+       "b": "SAN",
+       "ga": 2,
+       "gb": 1,
+       "escA": "palmeiras.png",
+       "escB": "santos.png",
+       "rotulo": "FINAL · VOLTA · ALLIANZ PARQUE",
+       "tempo": "PÊNALTIS 4 × 3",
+       "em": "volta"
+      }
+     ]
+    },
+    {
+     "de": "goleiro",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "palmeiras2/f/prass15.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: Cesar Greco / Fotoarena / Palmeiras",
+       "recorte": "palmeiras2/f/prass15-recorte.png",
+       "rx": "72%"
+      },
+      {
+       "tipo": "numero",
+       "em": "Prass",
+       "valor": "FERNANDO PRASS",
+       "antes": "O ÚLTIMO PÊNALTI",
+       "tam": 127,
+       "lado": "esq"
+      }
+     ]
+    },
+    {
+     "de": "título",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "palmeiras2/f/prass15.jpg",
+       "kb": [
+        1.1,
+        1.2
+       ],
+       "credito": "Foto: Cesar Greco / Fotoarena / Palmeiras"
+      },
+      {
+       "tipo": "carimbo",
+       "texto": "CAMPEÃO DA COPA DO BRASIL",
+       "x": 960,
+       "y": 760,
+       "rot": -4,
+       "em": "título"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "br16",
+   "texto": "Em 2016, com Cuca no comando, o Palmeiras foi além. Com Gabriel Jesus, Dudu e Moisés, liderou o Brasileirão em boa parte do campeonato e foi campeão. Era o primeiro título brasileiro do clube em vinte e dois anos.",
+   "planos": [
+    {
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "palmeiras2/f/willian16.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: Cesar Greco / Palmeiras",
+       "brilho": 0.5
+      },
+      {
+       "tipo": "numero",
+       "em": 0.5,
+       "valor": "2016",
+       "rotulo": "CUCA NO COMANDO",
+       "tam": 230
+      }
+     ]
+    },
+    {
+     "de": "Gabriel",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "palmeiras2/f/jesus.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: Cesar Greco / Fotoarena / Palmeiras",
+       "foco": "50% 30%",
+       "brilho": 0.6
+      },
+      {
+       "tipo": "lista",
+       "itens": [
+        {
+         "texto": "GABRIEL JESUS",
+         "em": "Jesus,"
+        },
+        {
+         "texto": "DUDU",
+         "em": "Dudu"
+        },
+        {
+         "texto": "MOISÉS",
+         "em": "Moisés,"
+        }
+       ],
+       "y": 200
+      }
+     ]
+    },
+    {
+     "de": "campeão.",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "palmeiras2/f/willian16.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: Cesar Greco / Palmeiras"
+      },
+      {
+       "tipo": "carimbo",
+       "texto": "CAMPEÃO BRASILEIRO",
+       "x": 960,
+       "y": 760,
+       "rot": -4,
+       "em": "campeão."
+      }
+     ]
+    },
+    {
+     "de": "primeiro",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "palmeiras2/f/estadio.jpg",
+       "kb": [
+        1.12,
+        1.04
+       ],
+       "brilho": 0.35
+      },
+      {
+       "tipo": "numero",
+       "em": "primeiro",
+       "valor": "22",
+       "rotulo": "ANOS SEM BRASILEIRÃO",
+       "tam": 280
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "jesus",
+   "texto": "Gabriel Jesus foi vendido ao Manchester City. A venda mostrou outra peça do projeto: revelar, valorizar e vender jogadores. O dinheiro voltava para o clube, e o Palmeiras seguia forte mesmo perdendo a sua maior estrela.",
+   "planos": [
+    {
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "palmeiras2/f/jesus.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: Cesar Greco / Fotoarena / Palmeiras",
+       "recorte": "palmeiras2/f/jesus-recorte.png",
+       "rx": "72%"
+      },
+      {
+       "tipo": "numero",
+       "em": "City.",
+       "valor": "MAN. CITY",
+       "antes": "GABRIEL JESUS VENDIDO AO",
+       "tam": 190,
+       "lado": "esq"
+      }
+     ]
+    },
+    {
+     "de": "revelar,",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "palmeiras2/f/academia.jpg",
+       "kb": [
+        1.12,
+        1.04
+       ],
+       "brilho": 0.4
+      },
+      {
+       "tipo": "lista",
+       "itens": [
+        {
+         "texto": "REVELAR",
+         "em": "revelar,"
+        },
+        {
+         "texto": "VALORIZAR",
+         "em": "valorizar"
+        },
+        {
+         "texto": "VENDER",
+         "em": "vender"
+        }
+       ],
+       "y": 200
+      }
+     ]
+    },
+    {
+     "de": "dinheiro",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "palmeiras2/f/dudu.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: Cesar Greco / Palmeiras",
+       "brilho": 0.55
+      },
+      {
+       "tipo": "carimbo",
+       "texto": "FORTE MESMO SEM A ESTRELA",
+       "x": 960,
+       "y": 760,
+       "rot": -4,
+       "em": "estrela."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "galiotte",
+   "texto": "No fim de 2016, Maurício Galiotte assumiu a presidência e manteve a mesma linha de trabalho. E, em 2018, a volta de Felipão rendeu mais um Brasileirão, conquistado com uma longa sequência invicta no segundo turno.",
+   "planos": [
+    {
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "palmeiras2/f/titulo18.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: Divulgação / Palmeiras",
+       "brilho": 0.45
+      },
+      {
+       "tipo": "numero",
+       "em": "Galiotte",
+       "valor": "GALIOTTE",
+       "antes": "NOVO PRESIDENTE",
+       "tam": 200
+      }
+     ]
+    },
+    {
+     "de": "Felipão",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "palmeiras2/f/felipao18.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: Divulgação / Palmeiras",
+       "recorte": "palmeiras2/f/felipao18-recorte.png",
+       "rx": "72%"
+      },
+      {
+       "tipo": "numero",
+       "em": "Felipão",
+       "valor": "FELIPÃO",
+       "antes": "A VOLTA DE",
+       "tam": 190,
+       "lado": "esq"
+      }
+     ]
+    },
+    {
+     "de": "Brasileirão,",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "palmeiras2/f/titulo18.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: Divulgação / Palmeiras"
+      },
+      {
+       "tipo": "carimbo",
+       "texto": "CAMPEÃO BRASILEIRO 2018",
+       "x": 960,
+       "y": 760,
+       "rot": -4,
+       "em": "Brasileirão,"
+      }
+     ]
+    },
+    {
+     "de": "invicta",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "palmeiras2/f/estadio18.jpg",
+       "kb": [
+        1.12,
+        1.04
+       ],
+       "brilho": 0.4
+      },
+      {
+       "tipo": "carimbo",
+       "texto": "INVICTO NO 2º TURNO",
+       "x": 960,
+       "y": 300,
+       "rot": -4,
+       "em": "invicta"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "academia",
+   "texto": "Enquanto isso, o clube investia pesado na Academia de Futebol e nas categorias de base. A estrutura passou a ser uma das mais modernas da América do Sul. Ali começava a nascer a próxima geração.",
+   "planos": [
+    {
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "palmeiras2/f/academia.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: Cesar Greco / Palmeiras"
+      },
+      {
+       "tipo": "carimbo",
+       "texto": "ACADEMIA DE FUTEBOL",
+       "x": 960,
+       "y": 760,
+       "rot": -4,
+       "em": "Academia"
+      }
+     ]
+    },
+    {
+     "de": "estrutura",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "palmeiras2/f/academia.jpg",
+       "kb": [
+        1.12,
+        1.04
+       ],
+       "brilho": 0.45
+      },
+      {
+       "tipo": "numero",
+       "em": "modernas",
+       "valor": "DE PONTA",
+       "rotulo": "UMA DAS MAIS MODERNAS DA AMÉRICA DO SUL",
+       "antes": "ESTRUTURA",
+       "tam": 200
+      }
+     ]
+    },
+    {
+     "de": "Ali",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "palmeiras2/f/endrick.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: Cesar Greco / Palmeiras",
+       "brilho": 0.5
+      },
+      {
+       "tipo": "carimbo",
+       "texto": "A PRÓXIMA GERAÇÃO",
+       "x": 960,
+       "y": 300,
+       "rot": -4,
+       "em": "geração."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "seca",
+   "texto": "Mesmo assim, faltava uma coisa. A Libertadores. O Palmeiras tinha um único título continental, de 1999, e as eliminações seguidas viraram motivo de piada para os rivais.",
+   "planos": [
+    {
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "palmeiras2/f/estadio.jpg",
+       "kb": [
+        1.12,
+        1.04
+       ],
+       "brilho": 0.3
+      },
+      {
+       "tipo": "carimbo",
+       "texto": "FALTAVA UMA COISA",
+       "x": 960,
+       "y": 320,
+       "rot": -4,
+       "em": "coisa."
+      }
+     ]
+    },
+    {
+     "de": "Palmeiras",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "palmeiras2/f/time99.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: Divulgação / Palmeiras",
+       "brilho": 0.55
+      },
+      {
+       "tipo": "numero",
+       "em": "1999,",
+       "valor": "1999",
+       "rotulo": "A ÚNICA LIBERTADORES",
+       "tam": 230
+      }
+     ]
+    },
+    {
+     "de": "eliminações",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "palmeiras2/f/marcos99.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: Divulgação / Palmeiras",
+       "brilho": 0.4
+      },
+      {
+       "tipo": "carimbo",
+       "texto": "PIADA DOS RIVAIS",
+       "x": 960,
+       "y": 300,
+       "rot": -4,
+       "em": "piada"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "abel",
+   "texto": "Em novembro de 2020, o Palmeiras contratou um técnico português pouco conhecido no Brasil. Ele vinha do PAOK, da Grécia, e se chamava Abel Ferreira. Ninguém imaginava que aquela seria a contratação mais importante da história recente do clube.",
+   "planos": [
+    {
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "palmeiras2/f/abel2.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: Cesar Greco / Palmeiras",
+       "brilho": 0.45
+      },
+      {
+       "tipo": "capitulo",
+       "numero": "CAPÍTULO 4",
+       "titulo": "A ERA ABEL"
+      }
+     ]
+    },
+    {
+     "de": "Ele",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "palmeiras2/f/estadio.jpg",
+       "kb": [
+        1.12,
+        1.04
+       ],
+       "brilho": 0.35
+      },
+      {
+       "tipo": "numero",
+       "em": "PAOK,",
+       "valor": "PAOK",
+       "rotulo": "GRÉCIA",
+       "antes": "VINDO DO",
+       "tam": 240
+      }
+     ]
+    },
+    {
+     "de": "Abel",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "palmeiras2/f/abel.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: Cesar Greco / Palmeiras",
+       "recorte": "palmeiras2/f/abel-recorte.png",
+       "rx": "72%"
+      },
+      {
+       "tipo": "numero",
+       "em": "Ferreira.",
+       "valor": "ABEL FERREIRA",
+       "antes": "NOVEMBRO DE 2020",
+       "tam": 137,
+       "lado": "esq"
+      }
+     ]
+    },
+    {
+     "de": "Ninguém",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "palmeiras2/f/abel2.jpg",
+       "kb": [
+        1.05,
+        1.15
+       ],
+       "credito": "Foto: Cesar Greco / Palmeiras",
+       "brilho": 0.55
+      },
+      {
+       "tipo": "carimbo",
+       "texto": "A CONTRATAÇÃO MAIS IMPORTANTE",
+       "x": 960,
+       "y": 300,
+       "rot": -4,
+       "em": "importante"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lib20",
+   "texto": "Pouco mais de dois meses depois, o Palmeiras estava na final da Libertadores, no Maracanã, contra o Santos. Jogo duro, travado, sem gols. Até que, nos acréscimos do segundo tempo, Breno Lopes subiu de cabeça e fez o gol do título. O Palmeiras era bicampeão da América.",
+   "planos": [
+    {
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "palmeiras2/f/breno_cab.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: Cesar Greco / Palmeiras",
+       "brilho": 0.5
+      },
+      {
+       "tipo": "numero",
+       "em": "Maracanã,",
+       "valor": "MARACANÃ",
+       "antes": "30/01/2021 · FINAL",
+       "tam": 200
+      }
+     ]
+    },
+    {
+     "de": "Jogo",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "palmeiras2/f/breno_cab.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: Cesar Greco / Palmeiras"
+      },
+      {
+       "tipo": "carimbo",
+       "texto": "SEM GOLS",
+       "x": 960,
+       "y": 300,
+       "rot": -4,
+       "em": "gols."
+      }
+     ]
+    },
+    {
+     "de": "Breno",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "palmeiras2/f/breno_gol.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: Cesar Greco / Palmeiras",
+       "recorte": "palmeiras2/f/breno_gol-recorte.png",
+       "rx": "72%"
+      },
+      {
+       "tipo": "numero",
+       "em": "Lopes",
+       "valor": "BRENO LOPES",
+       "antes": "NOS ACRÉSCIMOS",
+       "tam": 160,
+       "lado": "esq"
+      }
+     ]
+    },
+    {
+     "de": "gol",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "palmeiras2/f/breno_gol.jpg",
+       "kb": [
+        1.1,
+        1.2
+       ],
+       "credito": "Foto: Cesar Greco / Palmeiras",
+       "brilho": 0.6
+      },
+      {
+       "tipo": "placar",
+       "a": "PAL",
+       "b": "SAN",
+       "ga": 1,
+       "gb": 0,
+       "escA": "palmeiras.png",
+       "escB": "santos.png",
+       "rotulo": "FINAL · LIBERTADORES 2020",
+       "tempo": "99' · BRENO LOPES",
+       "em": "título."
+      }
+     ]
+    },
+    {
+     "de": "Palmeiras",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "palmeiras2/f/breno_taca.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: Cesar Greco / Palmeiras",
+       "foco": "50% 30%"
+      },
+      {
+       "tipo": "carimbo",
+       "texto": "BICAMPEÃO DA AMÉRICA",
+       "x": 960,
+       "y": 760,
+       "rot": -4,
+       "em": "bicampeão"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cdb20",
+   "texto": "E não parou por aí. Semanas depois, venceu o Grêmio nos dois jogos da final e levantou também a Copa do Brasil. Em poucos meses, Abel tinha dois títulos gigantes.",
+   "planos": [
+    {
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "palmeiras2/f/estadio.jpg",
+       "kb": [
+        1.12,
+        1.04
+       ],
+       "brilho": 0.35
+      },
+      {
+       "tipo": "placar",
+       "a": "PAL",
+       "b": "GRE",
+       "ga": 2,
+       "gb": 0,
+       "escA": "palmeiras.png",
+       "escB": "gremio.png",
+       "rotulo": "FINAL · COPA DO BRASIL 2020",
+       "tempo": "AGREGADO 3 × 0",
+       "em": "Grêmio"
+      }
+     ]
+    },
+    {
+     "de": "levantou",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "palmeiras2/f/abel_abraco.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: Cesar Greco / Palmeiras",
+       "brilho": 0.55
+      },
+      {
+       "tipo": "carimbo",
+       "texto": "CAMPEÃO DA COPA DO BRASIL",
+       "x": 960,
+       "y": 300,
+       "rot": -4,
+       "em": "Copa"
+      }
+     ]
+    },
+    {
+     "de": "poucos",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "palmeiras2/f/estadio18.jpg",
+       "kb": [
+        1.12,
+        1.04
+       ],
+       "brilho": 0.35
+      },
+      {
+       "tipo": "numero",
+       "em": "títulos",
+       "valor": "2",
+       "rotulo": "TÍTULOS GIGANTES EM POUCOS MESES",
+       "tam": 280
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lib21",
+   "texto": "Em novembro de 2021, a final foi em Montevidéu, no Estádio Centenário, contra o Flamengo. Raphael Veiga abriu o placar logo no começo, Gabigol empatou, e o jogo foi para a prorrogação. Aí, Deyverson aproveitou um erro da defesa rubro-negra e fez o gol do tricampeonato.",
+   "planos": [
+    {
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "palmeiras2/f/lib21.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: Divulgação / Palmeiras",
+       "brilho": 0.45
+      },
+      {
+       "tipo": "numero",
+       "em": "Montevidéu,",
+       "valor": "MONTEVIDÉU",
+       "rotulo": "ESTÁDIO CENTENÁRIO",
+       "antes": "27/11/2021 · FINAL",
+       "tam": 200
+      }
+     ]
+    },
+    {
+     "de": "Raphael",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "palmeiras2/f/veiga22.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: Cesar Greco / Palmeiras",
+       "brilho": 0.5
+      },
+      {
+       "tipo": "placar",
+       "a": "PAL",
+       "b": "FLA",
+       "ga": 1,
+       "gb": 0,
+       "escA": "palmeiras.png",
+       "escB": "flamengo.png",
+       "rotulo": "FINAL · LIBERTADORES 2021",
+       "tempo": "RAPHAEL VEIGA",
+       "em": "Veiga"
+      }
+     ]
+    },
+    {
+     "de": "Gabigol",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "palmeiras2/f/estadio.jpg",
+       "kb": [
+        1.12,
+        1.04
+       ],
+       "brilho": 0.3
+      },
+      {
+       "tipo": "placar",
+       "a": "PAL",
+       "b": "FLA",
+       "ga": 1,
+       "gb": 1,
+       "escA": "palmeiras.png",
+       "escB": "flamengo.png",
+       "rotulo": "FINAL · LIBERTADORES 2021",
+       "tempo": "PRORROGAÇÃO",
+       "em": "empatou,"
+      }
+     ]
+    },
+    {
+     "de": "Aí,",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "palmeiras2/f/deyverson.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: Cesar Greco / Palmeiras",
+       "recorte": "palmeiras2/f/deyverson-recorte.png",
+       "rx": "72%"
+      },
+      {
+       "tipo": "numero",
+       "em": "Deyverson",
+       "valor": "DEYVERSON",
+       "antes": "NA PRORROGAÇÃO",
+       "tam": 180,
+       "lado": "esq"
+      }
+     ]
+    },
+    {
+     "de": "gol",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "palmeiras2/f/lib21.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: Divulgação / Palmeiras"
+      },
+      {
+       "tipo": "placar",
+       "a": "PAL",
+       "b": "FLA",
+       "ga": 2,
+       "gb": 1,
+       "escA": "palmeiras.png",
+       "escB": "flamengo.png",
+       "rotulo": "FINAL · LIBERTADORES 2021",
+       "tempo": "TRICAMPEÃO",
+       "em": "gol"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "leila",
+   "texto": "No mesmo mês, Leila Pereira foi eleita presidente do Palmeiras. A patrocinadora agora comandava o clube. Com ela, o modelo ficou ainda mais claro: contas em dia, elenco forte e nenhuma loucura financeira.",
+   "planos": [
+    {
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "palmeiras2/f/leila.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: Divulgação / Palmeiras",
+       "recorte": "palmeiras2/f/leila-recorte.png",
+       "rx": "72%"
+      },
+      {
+       "tipo": "numero",
+       "em": "Leila",
+       "valor": "LEILA PEREIRA",
+       "antes": "PRESIDENTE · DEZ/2021",
+       "tam": 137,
+       "lado": "esq"
+      }
+     ]
+    },
+    {
+     "de": "patrocinadora",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "palmeiras2/f/leila2.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: Divulgação / Palmeiras",
+       "brilho": 0.6
+      },
+      {
+       "tipo": "carimbo",
+       "texto": "DA CREFISA À PRESIDÊNCIA",
+       "x": 960,
+       "y": 760,
+       "rot": -4,
+       "em": "clube."
+      }
+     ]
+    },
+    {
+     "de": "contas",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "palmeiras2/f/estadio.jpg",
+       "kb": [
+        1.12,
+        1.04
+       ],
+       "brilho": 0.35
+      },
+      {
+       "tipo": "lista",
+       "itens": [
+        {
+         "texto": "CONTAS EM DIA",
+         "em": "dia,"
+        },
+        {
+         "texto": "ELENCO FORTE",
+         "em": "forte"
+        },
+        {
+         "texto": "SEM LOUCURAS",
+         "em": "loucura"
+        }
+       ],
+       "y": 200
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t2022",
+   "texto": "Em 2022, o Palmeiras ganhou a Recopa, ganhou o Paulistão com uma goleada de quatro a zero na final contra o São Paulo e ganhou o Brasileirão com folga. A máquina estava montada.",
+   "planos": [
+    {
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "palmeiras2/f/recopa.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: Cesar Greco / Palmeiras",
+       "foco": "50% 30%"
+      },
+      {
+       "tipo": "numero",
+       "em": 0.5,
+       "valor": "2022",
+       "rotulo": "RECOPA SUL-AMERICANA",
+       "tam": 230
+      }
+     ]
+    },
+    {
+     "de": "Paulistão",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "palmeiras2/f/paulista22.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: Cesar Greco / Palmeiras",
+       "brilho": 0.6
+      },
+      {
+       "tipo": "placar",
+       "a": "PAL",
+       "b": "SAO",
+       "ga": 4,
+       "gb": 0,
+       "escA": "palmeiras.png",
+       "escB": "sao-paulo.png",
+       "rotulo": "FINAL · PAULISTÃO 2022",
+       "tempo": "VOLTA",
+       "em": "goleada"
+      }
+     ]
+    },
+    {
+     "de": "Brasileirão",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "palmeiras2/f/veiga22.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: Cesar Greco / Palmeiras"
+      },
+      {
+       "tipo": "carimbo",
+       "texto": "CAMPEÃO BRASILEIRO",
+       "x": 960,
+       "y": 760,
+       "rot": -4,
+       "em": "Brasileirão"
+      }
+     ]
+    },
+    {
+     "de": "máquina",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "palmeiras2/f/br23.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: Divulgação / Palmeiras",
+       "brilho": 0.5
+      },
+      {
+       "tipo": "carimbo",
+       "texto": "A MÁQUINA ESTÁ MONTADA",
+       "x": 960,
+       "y": 300,
+       "rot": -4,
+       "em": "montada."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t2023",
+   "texto": "Em 2023, veio o título mais improvável. O Botafogo abriu uma vantagem enorme na liderança, mas o Palmeiras foi buscando ponto a ponto, passou o rival na reta final e foi bicampeão brasileiro seguido.",
+   "planos": [
+    {
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "palmeiras2/f/estadio18.jpg",
+       "kb": [
+        1.12,
+        1.04
+       ],
+       "brilho": 0.4
+      },
+      {
+       "tipo": "numero",
+       "em": 0.5,
+       "valor": "2023",
+       "rotulo": "O TÍTULO MAIS IMPROVÁVEL",
+       "tam": 230
+      }
+     ]
+    },
+    {
+     "de": "Botafogo",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "palmeiras2/f/estadio.jpg",
+       "kb": [
+        1.12,
+        1.04
+       ],
+       "brilho": 0.3
+      },
+      {
+       "tipo": "carimbo",
+       "texto": "BOTAFOGO DISPARA",
+       "x": 960,
+       "y": 320,
+       "rot": -4,
+       "em": "vantagem"
+      }
+     ]
+    },
+    {
+     "de": "passou",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "palmeiras2/f/lomba23.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: Cesar Greco / Palmeiras",
+       "foco": "50% 30%"
+      },
+      {
+       "tipo": "carimbo",
+       "texto": "VIRADA HISTÓRICA",
+       "x": 960,
+       "y": 760,
+       "rot": -4,
+       "em": "rival"
+      }
+     ]
+    },
+    {
+     "de": "bicampeão",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "palmeiras2/f/br23.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: Divulgação / Palmeiras"
+      },
+      {
+       "tipo": "carimbo",
+       "texto": "BICAMPEÃO BRASILEIRO",
+       "x": 960,
+       "y": 760,
+       "rot": -4,
+       "em": "bicampeão"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "base",
+   "texto": "E a base começou a dar frutos de verdade. Endrick estreou ainda adolescente e foi vendido ao Real Madrid. Depois, Estêvão seguiu o mesmo caminho e foi negociado com o Chelsea. Vendas que renderam centenas de milhões de reais ao clube.",
+   "planos": [
+    {
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "palmeiras2/f/academia.jpg",
+       "kb": [
+        1.12,
+        1.04
+       ],
+       "brilho": 0.45
+      },
+      {
+       "tipo": "carimbo",
+       "texto": "A BASE DÁ FRUTOS",
+       "x": 960,
+       "y": 300,
+       "rot": -4,
+       "em": "frutos"
+      }
+     ]
+    },
+    {
+     "de": "Endrick",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "palmeiras2/f/endrick.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: Cesar Greco / Palmeiras"
+      },
+      {
+       "tipo": "carimbo",
+       "texto": "ENDRICK: REAL MADRID",
+       "x": 960,
+       "y": 760,
+       "rot": -4,
+       "em": "Madrid."
+      }
+     ]
+    },
+    {
+     "de": "Estêvão,",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "palmeiras2/f/estevao_porto.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: Cesar Greco / Palmeiras"
+      },
+      {
+       "tipo": "carimbo",
+       "texto": "ESTÊVÃO: CHELSEA",
+       "x": 960,
+       "y": 760,
+       "rot": -4,
+       "em": "Chelsea."
+      }
+     ]
+    },
+    {
+     "de": "Vendas",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "palmeiras2/f/estadio.jpg",
+       "kb": [
+        1.12,
+        1.04
+       ],
+       "brilho": 0.3
+      },
+      {
+       "tipo": "numero",
+       "em": "centenas",
+       "valor": "CENTENAS DE MILHÕES",
+       "rotulo": "EM VENDAS DA BASE",
+       "tam": 150
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "modelo",
+   "texto": "Esse era o segredo do Palmeiras. Receitas fortes com estádio e sócios, um patrocínio robusto, um técnico estável e uma base que fabricava craques. Enquanto muitos rivais se endividavam, o Palmeiras crescia sem quebrar.",
+   "planos": [
+    {
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "palmeiras2/f/estadio.jpg",
+       "kb": [
+        1.12,
+        1.04
+       ],
+       "brilho": 0.35
+      },
+      {
+       "tipo": "numero",
+       "em": "segredo",
+       "valor": "O SEGREDO",
+       "tam": 200
+      }
+     ]
+    },
+    {
+     "de": "Receitas",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "palmeiras2/f/estadio18.jpg",
+       "kb": [
+        1.12,
+        1.04
+       ],
+       "brilho": 0.3
+      },
+      {
+       "tipo": "lista",
+       "itens": [
+        {
+         "texto": "ESTÁDIO E SÓCIOS",
+         "em": "sócios,"
+        },
+        {
+         "texto": "PATROCÍNIO ROBUSTO",
+         "em": "robusto,"
+        },
+        {
+         "texto": "TÉCNICO ESTÁVEL",
+         "em": "estável"
+        },
+        {
+         "texto": "BASE QUE FABRICA CRAQUES",
+         "em": "craques."
+        }
+       ],
+       "y": 160
+      }
+     ]
+    },
+    {
+     "de": "Enquanto",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "palmeiras2/f/noite.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: Fabio Menotti / Palmeiras",
+       "brilho": 0.5
+      },
+      {
+       "tipo": "carimbo",
+       "texto": "CRESCER SEM QUEBRAR",
+       "x": 960,
+       "y": 300,
+       "rot": -4,
+       "em": "quebrar."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mundial",
+   "texto": "Mas nem tudo era festa. Em 2025, no Mundial de Clubes dos Estados Unidos, o Palmeiras chegou às quartas de final e caiu para o Chelsea. Estêvão, já vendido aos ingleses, ainda marcou contra o seu futuro clube, mas não evitou a derrota.",
+   "planos": [
+    {
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "palmeiras2/f/cwc_time.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: Fabio Menotti / Palmeiras",
+       "brilho": 0.45
+      },
+      {
+       "tipo": "capitulo",
+       "numero": "CAPÍTULO 5",
+       "titulo": "A DOR"
+      }
+     ]
+    },
+    {
+     "de": "Mundial",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "palmeiras2/f/estevao_porto.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: Cesar Greco / Palmeiras",
+       "brilho": 0.6
+      },
+      {
+       "tipo": "numero",
+       "em": "quartas",
+       "valor": "QUARTAS",
+       "rotulo": "ELIMINADO PELO CHELSEA",
+       "antes": "MUNDIAL DE CLUBES 2025",
+       "tam": 200
+      }
+     ]
+    },
+    {
+     "de": "Estêvão,",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "palmeiras2/f/estevao_che.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: Cesar Greco / Palmeiras",
+       "recorte": "palmeiras2/f/estevao_che-recorte.png",
+       "rx": "72%"
+      },
+      {
+       "tipo": "numero",
+       "em": "futuro",
+       "valor": "1 × 2",
+       "rotulo": "PALMEIRAS × CHELSEA",
+       "antes": "ESTÊVÃO MARCA",
+       "tam": 200,
+       "lado": "esq"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lima",
+   "texto": "E, no fim de 2025, veio a dor maior. Na final da Libertadores, em Lima, o Palmeiras perdeu para o Flamengo por um a zero. Com aquele título, o rival chegou à quarta Libertadores e passou a ser o único brasileiro tetracampeão da América.",
+   "planos": [
+    {
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "palmeiras2/f/estadio.jpg",
+       "kb": [
+        1.12,
+        1.04
+       ],
+       "brilho": 0.25
+      },
+      {
+       "tipo": "carimbo",
+       "texto": "A DOR MAIOR",
+       "x": 960,
+       "y": 320,
+       "rot": -4,
+       "em": "maior."
+      }
+     ]
+    },
+    {
+     "de": "Na",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "palmeiras2/f/estadio18.jpg",
+       "kb": [
+        1.12,
+        1.04
+       ],
+       "brilho": 0.25
+      },
+      {
+       "tipo": "placar",
+       "a": "PAL",
+       "b": "FLA",
+       "ga": 0,
+       "gb": 1,
+       "escA": "palmeiras.png",
+       "escB": "flamengo.png",
+       "rotulo": "FINAL · LIBERTADORES 2025 · LIMA",
+       "tempo": "29/11/2025",
+       "em": "perdeu"
+      }
+     ]
+    },
+    {
+     "de": "Com",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "palmeiras2/f/estadio.jpg",
+       "kb": [
+        1.12,
+        1.04
+       ],
+       "brilho": 0.25
+      },
+      {
+       "tipo": "numero",
+       "em": "quarta",
+       "valor": "4",
+       "rotulo": "O ÚNICO TETRA BRASILEIRO",
+       "antes": "FLAMENGO",
+       "tam": 280
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resposta",
+   "texto": "A torcida ficou na bronca, e muita gente achou que o ciclo de Abel tinha chegado ao fim. Mas o Palmeiras manteve o técnico, manteve o projeto e foi atrás da resposta.",
+   "planos": [
+    {
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "palmeiras2/f/torcida.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: Cesar Greco / Palmeiras",
+       "brilho": 0.5
+      },
+      {
+       "tipo": "carimbo",
+       "texto": "FIM DO CICLO?",
+       "x": 960,
+       "y": 300,
+       "rot": -4,
+       "em": "fim."
+      }
+     ]
+    },
+    {
+     "de": "Mas",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "palmeiras2/f/abel.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: Cesar Greco / Palmeiras",
+       "recorte": "palmeiras2/f/abel-recorte.png",
+       "rx": "72%"
+      },
+      {
+       "tipo": "numero",
+       "em": "técnico,",
+       "valor": "MANTEVE ABEL",
+       "tam": 148,
+       "lado": "esq"
+      }
+     ]
+    },
+    {
+     "de": "projeto",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "palmeiras2/f/academia.jpg",
+       "kb": [
+        1.12,
+        1.04
+       ],
+       "brilho": 0.4
+      },
+      {
+       "tipo": "carimbo",
+       "texto": "ATRÁS DA RESPOSTA",
+       "x": 960,
+       "y": 300,
+       "rot": -4,
+       "em": "resposta."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nubank",
+   "texto": "Em 2026, até a casa mudou de nome. O Allianz Parque passou a se chamar Nubank Parque, depois de uma votação com quase meio milhão de participantes. Mas, dentro de campo, a meta era a mesma de sempre: a Libertadores.",
+   "planos": [
+    {
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "palmeiras2/f/aerea.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: Divulgação / Palmeiras",
+       "brilho": 0.45
+      },
+      {
+       "tipo": "capitulo",
+       "numero": "CAPÍTULO 6",
+       "titulo": "O TETRA"
+      }
+     ]
+    },
+    {
+     "de": "Allianz",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "palmeiras2/f/aerea.jpg",
+       "kb": [
+        1.0,
+        1.15
+       ],
+       "credito": "Foto: Divulgação / Palmeiras"
+      },
+      {
+       "tipo": "numero",
+       "em": "Nubank",
+       "valor": "NUBANK PARQUE",
+       "antes": "NOVO NOME DA ARENA",
+       "tam": 170
+      }
+     ]
+    },
+    {
+     "de": "votação",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "palmeiras2/f/estadio.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: Divulgação / Palmeiras",
+       "brilho": 0.5
+      },
+      {
+       "tipo": "numero",
+       "em": "meio",
+       "valor": "~500 MIL",
+       "rotulo": "VOTOS NA ESCOLHA DO NOME",
+       "tam": 220
+      }
+     ]
+    },
+    {
+     "de": "Mas,",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "palmeiras2/f/noite.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: Fabio Menotti / Palmeiras",
+       "brilho": 0.5
+      },
+      {
+       "tipo": "carimbo",
+       "texto": "A META: LIBERTADORES",
+       "x": 960,
+       "y": 300,
+       "rot": -4,
+       "em": "Libertadores."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "caminho",
+   "texto": "E o Palmeiras voltou a chegar. Mais uma vez, chegou à final continental, a quarta da era Abel. O adversário seria o Estudiantes, da Argentina.",
+   "planos": [
+    {
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "palmeiras2/f/arias.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: Cesar Greco / Palmeiras",
+       "brilho": 0.55
+      },
+      {
+       "tipo": "carimbo",
+       "texto": "DE VOLTA À FINAL",
+       "x": 960,
+       "y": 760,
+       "rot": -4,
+       "em": "chegar."
+      }
+     ]
+    },
+    {
+     "de": "quarta",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "palmeiras2/f/estadio.jpg",
+       "kb": [
+        1.12,
+        1.04
+       ],
+       "brilho": 0.35
+      },
+      {
+       "tipo": "anos",
+       "anos": [
+        "2020",
+        "2021",
+        "2025",
+        "2026"
+       ],
+       "y": 330,
+       "em": "quarta",
+       "ritmo": 0.4
+      }
+     ]
+    },
+    {
+     "de": "adversário",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "palmeiras2/f/estadio18.jpg",
+       "kb": [
+        1.12,
+        1.04
+       ],
+       "brilho": 0.35
+      },
+      {
+       "tipo": "numero",
+       "em": "Estudiantes,",
+       "valor": "ESTUDIANTES",
+       "rotulo": "ARGENTINA",
+       "antes": "O ADVERSÁRIO",
+       "tam": 190
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "1968",
+   "texto": "Não era um adversário qualquer. Em 1968, Palmeiras e Estudiantes fizeram a final da Libertadores, e o título ficou com os argentinos, depois de três jogos. Quase sessenta anos depois, o reencontro seria em Montevidéu.",
+   "planos": [
+    {
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "palmeiras2/f/palestra.jpg",
+       "kb": [
+        1.12,
+        1.04
+       ],
+       "brilho": 0.4
+      },
+      {
+       "tipo": "numero",
+       "em": "1968,",
+       "valor": "1968",
+       "rotulo": "PALMEIRAS × ESTUDIANTES",
+       "tam": 230
+      }
+     ]
+    },
+    {
+     "de": "título",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "palmeiras2/f/palestra.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: Divulgação / Palmeiras",
+       "brilho": 0.45
+      },
+      {
+       "tipo": "carimbo",
+       "texto": "TÍTULO ARGENTINO",
+       "x": 960,
+       "y": 300,
+       "rot": -4,
+       "em": "argentinos,"
+      }
+     ]
+    },
+    {
+     "de": "Quase",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "palmeiras2/f/estadio.jpg",
+       "kb": [
+        1.12,
+        1.04
+       ],
+       "brilho": 0.35
+      },
+      {
+       "tipo": "carimbo",
+       "texto": "A REVANCHE",
+       "x": 960,
+       "y": 320,
+       "rot": -4,
+       "em": "reencontro"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "final26",
+   "texto": "Vinte e oito de novembro de 2026. Estádio Centenário, o mesmo palco do tricampeonato. O primeiro tempo foi tenso, nervoso, e terminou sem gols.",
+   "planos": [
+    {
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "palmeiras2/f/campeao26.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: Cesar Greco / Palmeiras",
+       "brilho": 0.3
+      },
+      {
+       "tipo": "numero",
+       "em": 0.4,
+       "valor": "28/11/2026",
+       "rotulo": "FINAL · MONTEVIDÉU",
+       "tam": 200
+      }
+     ]
+    },
+    {
+     "de": "Estádio",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "palmeiras2/f/lib21.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: Divulgação / Palmeiras",
+       "brilho": 0.45
+      },
+      {
+       "tipo": "carimbo",
+       "texto": "O MESMO PALCO DE 2021",
+       "x": 960,
+       "y": 300,
+       "rot": -4,
+       "em": "palco"
+      }
+     ]
+    },
+    {
+     "de": "primeiro",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "palmeiras2/f/estadio18.jpg",
+       "kb": [
+        1.12,
+        1.04
+       ],
+       "brilho": 0.3
+      },
+      {
+       "tipo": "placar",
+       "a": "PAL",
+       "b": "EST",
+       "ga": 0,
+       "gb": 0,
+       "escA": "palmeiras.png",
+       "escB": "estudiantes.png",
+       "rotulo": "FINAL · LIBERTADORES 2026",
+       "tempo": "INTERVALO",
+       "em": "gols."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gol",
+   "texto": "Aos seis minutos do segundo tempo, a bola veio pela esquerda, Jhon Arias desviou de cabeça, e Ramón Sosa bateu de primeira. Palmeiras um, Estudiantes zero.",
+   "planos": [
+    {
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "palmeiras2/f/arias.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: Cesar Greco / Palmeiras",
+       "brilho": 0.5
+      },
+      {
+       "tipo": "numero",
+       "em": 0.4,
+       "valor": "51'",
+       "rotulo": "2º TEMPO",
+       "tam": 280
+      }
+     ]
+    },
+    {
+     "de": "Ramón",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "palmeiras2/f/sosa_gol.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: Cesar Greco / Palmeiras",
+       "recorte": "palmeiras2/f/sosa_gol-recorte.png",
+       "rx": "72%"
+      },
+      {
+       "tipo": "numero",
+       "em": "Sosa",
+       "valor": "RAMÓN SOSA",
+       "antes": "DE PRIMEIRA",
+       "tam": 170,
+       "lado": "esq"
+      }
+     ]
+    },
+    {
+     "de": "Palmeiras",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "palmeiras2/f/sosa_gol.jpg",
+       "kb": [
+        1.1,
+        1.2
+       ],
+       "credito": "Foto: Cesar Greco / Palmeiras",
+       "brilho": 0.6
+      },
+      {
+       "tipo": "placar",
+       "a": "PAL",
+       "b": "EST",
+       "ga": 1,
+       "gb": 0,
+       "escA": "palmeiras.png",
+       "escB": "estudiantes.png",
+       "rotulo": "FINAL · LIBERTADORES 2026",
+       "tempo": "51' · SOSA",
+       "em": 0.2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pressao",
+   "texto": "Depois, foi sofrimento. O Estudiantes pressionou até o último segundo, mas o goleiro Carlos Miguel fez defesas decisivas, e o Palmeiras segurou o resultado nos oito minutos de acréscimo.",
+   "planos": [
+    {
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "palmeiras2/f/estadio.jpg",
+       "kb": [
+        1.12,
+        1.04
+       ],
+       "brilho": 0.3
+      },
+      {
+       "tipo": "carimbo",
+       "texto": "SOFRIMENTO",
+       "x": 960,
+       "y": 320,
+       "rot": -4,
+       "em": "sofrimento.",
+       "tam": 150
+      }
+     ]
+    },
+    {
+     "de": "goleiro",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "palmeiras2/f/carlos.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: Cesar Greco / Palmeiras",
+       "recorte": "palmeiras2/f/carlos-recorte.png",
+       "rx": "72%"
+      },
+      {
+       "tipo": "numero",
+       "em": "Miguel",
+       "valor": "CARLOS MIGUEL",
+       "antes": "DEFESAS DECISIVAS",
+       "tam": 137,
+       "lado": "esq"
+      }
+     ]
+    },
+    {
+     "de": "segurou",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "palmeiras2/f/estadio18.jpg",
+       "kb": [
+        1.12,
+        1.04
+       ],
+       "brilho": 0.3
+      },
+      {
+       "tipo": "numero",
+       "em": "acréscimo.",
+       "valor": "+8",
+       "rotulo": "MINUTOS DE ACRÉSCIMO",
+       "tam": 300
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tetra",
+   "texto": "Apito final. O Palmeiras era tetracampeão da Libertadores. Igualava o Flamengo como o clube brasileiro com mais títulos do torneio, e Abel Ferreira chegava à sua terceira Libertadores pelo clube.",
+   "planos": [
+    {
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "palmeiras2/f/campeao26.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: Cesar Greco / Palmeiras",
+       "foco": "50% 30%"
+      },
+      {
+       "tipo": "carimbo",
+       "texto": "TETRACAMPEÃO!",
+       "x": 960,
+       "y": 760,
+       "rot": -4,
+       "em": "tetracampeão",
+       "tam": 150
+      }
+     ]
+    },
+    {
+     "de": "Igualava",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "palmeiras2/f/estadio.jpg",
+       "kb": [
+        1.12,
+        1.04
+       ],
+       "brilho": 0.35
+      },
+      {
+       "tipo": "anos",
+       "anos": [
+        "1999",
+        "2020",
+        "2021",
+        "2026"
+       ],
+       "y": 330,
+       "em": "Igualava",
+       "ritmo": 0.45
+      }
+     ]
+    },
+    {
+     "de": "Abel",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "palmeiras2/f/abel.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: Cesar Greco / Palmeiras",
+       "recorte": "palmeiras2/f/abel-recorte.png",
+       "rx": "72%"
+      },
+      {
+       "tipo": "numero",
+       "em": "terceira",
+       "valor": "3",
+       "rotulo": "LIBERTADORES PELO PALMEIRAS",
+       "antes": "ABEL FERREIRA",
+       "tam": 280,
+       "lado": "esq"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "numeros",
+   "texto": "Dá para medir a reconstrução em números. Desde a queda de 2012, o Palmeiras ganhou três Libertadores, quatro Brasileirões e duas Copas do Brasil, além de Recopa, Supercopa e vários títulos paulistas.",
+   "planos": [
+    {
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "palmeiras2/f/noite.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: Fabio Menotti / Palmeiras",
+       "brilho": 0.4
+      },
+      {
+       "tipo": "capitulo",
+       "numero": "CAPÍTULO 7",
+       "titulo": "A LIÇÃO"
+      }
+     ]
+    },
+    {
+     "de": "Desde",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "palmeiras2/f/estadio.jpg",
+       "kb": [
+        1.12,
+        1.04
+       ],
+       "brilho": 0.3
+      },
+      {
+       "tipo": "lista",
+       "itens": [
+        {
+         "texto": "3 LIBERTADORES",
+         "em": "Libertadores,"
+        },
+        {
+         "texto": "4 BRASILEIRÕES",
+         "em": "Brasileirões"
+        },
+        {
+         "texto": "2 COPAS DO BRASIL",
+         "em": "Copas"
+        },
+        {
+         "texto": "RECOPA · SUPERCOPA · PAULISTAS",
+         "em": "Recopa,"
+        }
+       ],
+       "y": 160
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "contraste",
+   "texto": "Em 2012, o clube estava sem estádio, sem dinheiro e na Série B. Em 2026, tem uma arena lotada, contas organizadas, uma base que revela craques e um técnico há seis anos no cargo. Coisa raríssima no futebol brasileiro.",
+   "planos": [
+    {
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "palmeiras2/f/palestra.jpg",
+       "kb": [
+        1.12,
+        1.04
+       ],
+       "brilho": 0.3
+      },
+      {
+       "tipo": "numero",
+       "em": 0.4,
+       "valor": "2012",
+       "rotulo": "SEM ESTÁDIO · SEM DINHEIRO · SÉRIE B",
+       "tam": 230
+      }
+     ]
+    },
+    {
+     "de": "arena",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "palmeiras2/f/estadio18.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: Divulgação / Palmeiras",
+       "brilho": 0.5
+      },
+      {
+       "tipo": "numero",
+       "em": "arena",
+       "valor": "2026",
+       "rotulo": "ARENA · CONTAS · BASE · ABEL",
+       "tam": 230
+      }
+     ]
+    },
+    {
+     "de": "Coisa",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "palmeiras2/f/abel2.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: Cesar Greco / Palmeiras",
+       "brilho": 0.55
+      },
+      {
+       "tipo": "carimbo",
+       "texto": "RARÍSSIMO NO BRASIL",
+       "x": 960,
+       "y": 300,
+       "rot": -4,
+       "em": "raríssima"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "licao",
+   "texto": "A lição do Palmeiras é simples de falar e difícil de fazer. Não teve milagre. Teve um estádio que gera dinheiro, uma gestão que não gasta o que não tem e a paciência de manter um trabalho mesmo depois das derrotas.",
+   "planos": [
+    {
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "palmeiras2/f/aerea.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: Divulgação / Palmeiras",
+       "brilho": 0.55
+      },
+      {
+       "tipo": "carimbo",
+       "texto": "SIMPLES DE FALAR",
+       "x": 960,
+       "y": 300,
+       "rot": -4,
+       "em": "simples"
+      }
+     ]
+    },
+    {
+     "de": "Não",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "palmeiras2/f/estadio.jpg",
+       "kb": [
+        1.12,
+        1.04
+       ],
+       "brilho": 0.35
+      },
+      {
+       "tipo": "carimbo",
+       "texto": "NÃO TEVE MILAGRE",
+       "x": 960,
+       "y": 320,
+       "rot": -4,
+       "em": "milagre.",
+       "tam": 140
+      }
+     ]
+    },
+    {
+     "de": "Teve",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "palmeiras2/f/estadio18.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: Divulgação / Palmeiras",
+       "brilho": 0.4
+      },
+      {
+       "tipo": "lista",
+       "itens": [
+        {
+         "texto": "ESTÁDIO QUE GERA DINHEIRO",
+         "em": "estádio"
+        },
+        {
+         "texto": "GESTÃO RESPONSÁVEL",
+         "em": "gestão"
+        },
+        {
+         "texto": "PACIÊNCIA",
+         "em": "paciência"
+        }
+       ],
+       "y": 200
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fim",
+   "texto": "Do gol de Vágner Love em Volta Redonda ao chute de Ramón Sosa em Montevidéu, foram quatorze anos. Catorze anos para transformar um clube rebaixado na maior potência do futebol brasileiro.",
+   "planos": [
+    {
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "palmeiras2/f/estadio.jpg",
+       "kb": [
+        1.12,
+        1.04
+       ],
+       "brilho": 0.25
+      },
+      {
+       "tipo": "numero",
+       "em": "Love",
+       "valor": "2012",
+       "rotulo": "VOLTA REDONDA",
+       "tam": 230
+      }
+     ]
+    },
+    {
+     "de": "chute",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "palmeiras2/f/sosa_gol.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: Cesar Greco / Palmeiras",
+       "brilho": 0.6
+      },
+      {
+       "tipo": "numero",
+       "em": "Sosa",
+       "valor": "2026",
+       "rotulo": "MONTEVIDÉU",
+       "tam": 230
+      }
+     ]
+    },
+    {
+     "de": "foram",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "palmeiras2/f/campeao26.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: Cesar Greco / Palmeiras",
+       "brilho": 0.5
+      },
+      {
+       "tipo": "numero",
+       "em": 0.3,
+       "valor": "14 ANOS",
+       "rotulo": "DO REBAIXAMENTO AO TETRA",
+       "tam": 230
+      }
+     ]
+    },
+    {
+     "de": "transformar",
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "palmeiras2/f/noite.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: Fabio Menotti / Palmeiras"
+      },
+      {
+       "tipo": "carimbo",
+       "texto": "A MAIOR POTÊNCIA DO PAÍS",
+       "x": 960,
+       "y": 300,
+       "rot": -4,
+       "em": "potência"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pergunta",
+   "texto": "E agora fica a pergunta: até onde vai esse Palmeiras?",
+   "planos": [
+    {
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "palmeiras2/f/campeao26.jpg",
+       "kb": [
+        1.04,
+        1.14
+       ],
+       "credito": "Foto: Cesar Greco / Palmeiras",
+       "brilho": 0.4
+      },
+      {
+       "tipo": "numero",
+       "em": "Palmeiras?",
+       "valor": "ATÉ ONDE VAI ESSE PALMEIRAS?",
+       "tam": 120
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "texto": "Comenta aí: qual foi o momento mais importante dessa reconstrução? E se você curtiu essa história, se inscreve no canal e ativa o sininho.",
+   "planos": [
+    {
+     "camadas": [
+      {
+       "tipo": "foto",
+       "src": "palmeiras2/f/estadio.jpg",
+       "kb": [
+        1.12,
+        1.04
+       ],
+       "brilho": 0.3
+      },
+      {
+       "tipo": "fim",
+       "em": 0.2
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

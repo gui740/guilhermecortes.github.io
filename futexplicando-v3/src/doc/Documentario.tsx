@@ -14,13 +14,14 @@ import { easeInOut, iniciosPlanos, Palavra, quando, TemposCena } from "../motor/
 export type DocCamada = Record<string, any> & { tipo: string };
 export type DocPlano = { de?: string; camadas: DocCamada[] };
 export type DocCena = { id: string; texto: string; planos: DocPlano[]; chaves?: string[] };
-export type DocHistoria = { id: string; titulo: string; chaves: string[]; cenas: DocCena[] };
+export type DocHistoria = { id: string; titulo: string; chaves: string[]; cenas: DocCena[]; cor?: string };
 
 export const FPS = 30;
 export const TRANS = 8;
 const W = 1920;
 const H = 1080;
-const VERMELHO = "#E3262E";
+// cor de destaque: vermelho por padrão; a história pode trocar (ex.: verde do Palmeiras)
+let VERMELHO = "#E3262E";
 const clamp = (v: number, a = 0, b = 1) => Math.min(b, Math.max(a, v));
 const mola = (u: number, f = 2.2, z = 0.5) => (u <= 0 ? 0 : 1 - Math.exp(-z * 2 * Math.PI * f * u) * Math.cos(2 * Math.PI * f * Math.sqrt(1 - z * z) * u));
 const batida = (u: number) => (u < 0 ? 0 : u < 0.14 ? 2.2 - 1.2 * Math.pow(u / 0.14, 2) : 1 + 0.05 * Math.exp(-(u - 0.14) * 12) * Math.cos((u - 0.14) * 40));
@@ -330,6 +331,7 @@ const Acabamento: React.FC = () => {
 };
 
 export const Documentario: React.FC<{ historia: DocHistoria; tempos: TemposCena[]; trilha?: string; somenteVoz?: boolean }> = ({ historia, tempos, trilha, somenteVoz }) => {
+  VERMELHO = historia.cor ?? "#E3262E";
   const { fps } = useVideoConfig();
   return (
     <AbsoluteFill style={{ background: "#000" }}>
@@ -357,6 +359,7 @@ export const Documentario: React.FC<{ historia: DocHistoria; tempos: TemposCena[
 
 /** Folha de contato: um quadro por plano de cada cena (no fim do plano). */
 export const ContatoDoc: React.FC<{ historia: DocHistoria; tempos: TemposCena[]; desde?: number; ate?: number }> = ({ historia, tempos, desde = 0, ate = 999 }) => {
+  VERMELHO = historia.cor ?? "#E3262E";
   const cels: React.ReactNode[] = [];
   historia.cenas.forEach((c, k) => {
     if (k < desde || k >= ate) return;

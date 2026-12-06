@@ -14,6 +14,8 @@ import temposQueda from "../videos/quedaspfc/tempos.json";
 import { Papillon, PapillonContato, DURACAO as DUR_PAPILLON, FPS as FPS_PAPILLON } from "./papillon/Papillon";
 import queda2 from "../historias/quedaspfc2.json";
 import temposQueda2 from "../videos/quedaspfc2/tempos.json";
+import palmeiras2 from "../historias/palmeiras2.json";
+import temposPal2 from "../videos/palmeiras2/tempos.json";
 import { ContatoDoc, Documentario, DocHistoria, duracaoTotal as duracaoDoc, FPS as FPS_DOC } from "./doc/Documentario";
 
 /** Cada história registra: o vídeo, a folha de contato de cada cena e a capa. */
@@ -37,6 +39,10 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="QuedaSPFC-voz" component={Documentario} defaultProps={{ historia: queda as unknown as DocHistoria, tempos: temposQueda as TemposCena[], somenteVoz: true }} durationInFrames={duracaoDoc(temposQueda as TemposCena[])} fps={FPS_DOC} width={1920} height={1080} />
     <Composition id="Papillon" component={Papillon} durationInFrames={DUR_PAPILLON} fps={FPS_PAPILLON} width={1080} height={1920} />
     <Still id="Papillon-Contato" component={PapillonContato} width={1620} height={1920} />
+    <Composition id="ReconstrucaoPalmeiras" component={Documentario} defaultProps={{ historia: palmeiras2 as unknown as DocHistoria, tempos: temposPal2 as TemposCena[], trilha: "palmeiras2/mix.wav" }} durationInFrames={duracaoDoc(temposPal2 as TemposCena[])} fps={FPS_DOC} width={1920} height={1080} />
+    {[0, 15, 30].map((d) => (
+      <Still key={d} id={`ReconstrucaoPalmeiras-Contato-${d}`} component={ContatoDoc} defaultProps={{ historia: palmeiras2 as unknown as DocHistoria, tempos: temposPal2 as TemposCena[], desde: d, ate: d + 15 }} width={1960} height={2700} />
+    ))}
     <Composition id="QuedaSPFCLongo" component={Documentario} defaultProps={{ historia: queda2 as unknown as DocHistoria, tempos: temposQueda2 as TemposCena[], trilha: "quedaspfc2/mix.wav" }} durationInFrames={duracaoDoc(temposQueda2 as TemposCena[])} fps={FPS_DOC} width={1920} height={1080} />
     {[0, 15, 30].map((d) => (
       <Still key={d} id={`QuedaSPFCLongo-Contato-${d}`} component={ContatoDoc} defaultProps={{ historia: queda2 as unknown as DocHistoria, tempos: temposQueda2 as TemposCena[], desde: d, ate: d + 15 }} width={1960} height={2700} />
