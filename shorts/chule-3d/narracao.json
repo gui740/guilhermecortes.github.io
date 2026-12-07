@@ -1,0 +1,15 @@
+[
+ {"id": "hook",     "pause": 0.10, "text": "Seu pé tá fabricando queijo... agora mesmo, dentro desse tênis."},
+ {"id": "marca",    "pause": 0.10, "text": "Pera, oi?"},
+ {"id": "glandulas","pause": 0.10, "text": "Seus dois pés têm umas duzentas e cinquenta mil glândulas de suor. E soltam quase um copo de suor por dia."},
+ {"id": "suor",     "pause": 0.10, "text": "Só que suor não tem cheiro. Quem fede é quem come ele."},
+ {"id": "resort",   "pause": 0.10, "text": "Dentro do sapato fechado, quente e úmido, as bactérias fazem a festa."},
+ {"id": "come",     "pause": 0.10, "text": "Elas comem suor e pele morta e soltam ácido isovalérico, cheiro de queijo velho, e metanotiol, cheiro de enxofre."},
+ {"id": "queijo",   "pause": 0.10, "text": "Uma delas é parente da bactéria que faz o queijo Limburger. Tanto que o mosquito da malária é atraído pelos dois."},
+ {"id": "porque",   "pause": 0.10, "text": "E por que tem gente com mais chulé que a outra?"},
+ {"id": "suam",     "pause": 0.10, "text": "Tem quem já nasce suando demais: é a hiperidrose. Estresse também liga o suor. E adolescente sua mais por causa dos hormônios."},
+ {"id": "tenis",    "pause": 0.10, "text": "Usar o mesmo tênis todo dia não deixa ele secar, e a colônia de bactéria só cresce. Meia sintética abafa tudo."},
+ {"id": "fungo",    "pause": 0.10, "text": "E às vezes nem é só bactéria: é fungo, o famoso pé de atleta."},
+ {"id": "dica",     "pause": 0.10, "text": "Pra prevenir: lava e seca bem entre os dedos, troca de meia todo dia, reveza o tênis pra ele secar e passa talco ou antitranspirante no pé."},
+ {"id": "cta",      "pause": 0.10, "text": "E aí, você tem chulé ou não? Comenta."}
+]
