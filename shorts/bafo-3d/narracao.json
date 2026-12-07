@@ -1,0 +1,18 @@
+[
+ {"id": "hook",     "pause": 0.10, "text": "Sabe esse bafo de manhã? É literalmente gás de ovo podre... saindo da sua boca."},
+ {"id": "marca",    "pause": 0.10, "text": "Pera, oi?"},
+ {"id": "boca",     "pause": 0.10, "text": "Na sua boca moram bilhões de bactérias, de umas setecentas espécies diferentes."},
+ {"id": "dia",      "pause": 0.10, "text": "De dia, a saliva é a faxineira: lava tudo, afoga as bactérias e ainda vem com antibacteriano."},
+ {"id": "noite",    "pause": 0.10, "text": "Só que quando você dorme, a fábrica de saliva quase desliga."},
+ {"id": "festa",    "pause": 0.10, "text": "Boca seca, sem faxina... é a festa das bactérias."},
+ {"id": "lingua",   "pause": 0.10, "text": "Elas se escondem no fundo da língua, que é cheia de pelinhos, tipo um carpete."},
+ {"id": "comem",    "pause": 0.10, "text": "E lá elas comem resto de comida e célula morta da sua própria boca."},
+ {"id": "gas",      "pause": 0.10, "text": "Só que comer gera gás. E o gás delas é de enxofre."},
+ {"id": "ovo",      "pause": 0.10, "text": "Sulfeto de hidrogênio: cheiro de ovo podre. O mesmo gás do pum."},
+ {"id": "repolho",  "pause": 0.10, "text": "Metilmercaptana: cheiro de repolho estragado. Parente do cheiro que colocam no gás de cozinha."},
+ {"id": "ronco",    "pause": 0.10, "text": "E se você dorme de boca aberta ou ronca, a boca seca mais ainda. Bafo turbinado."},
+ {"id": "nariz",    "pause": 0.10, "text": "E o pior: você quase não sente o próprio bafo, porque o nariz se acostuma. Quem sente é quem dorme do seu lado."},
+ {"id": "solucao",  "pause": 0.10, "text": "A solução? Escova a língua, bebe água e toma café da manhã: mastigar liga a saliva de novo."},
+ {"id": "enxag",    "pause": 0.10, "text": "Enxaguante? Só disfarça por algumas horas."},
+ {"id": "cta",      "pause": 0.10, "text": "Marca aquela pessoa que acorda com bafo de dragão."}
+]
