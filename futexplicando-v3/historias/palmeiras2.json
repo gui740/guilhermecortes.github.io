@@ -101,7 +101,7 @@
      "camadas": [
       {
        "tipo": "foto",
-       "src": "palmeiras2/f/estadio.jpg",
+       "src": "palmeiras2/f/valdivia12.jpg",
        "kb": [
         1.12,
         1.04
@@ -148,12 +148,12 @@
      "camadas": [
       {
        "tipo": "foto",
-       "src": "palmeiras2/f/estadio.jpg",
+       "src": "palmeiras2/f/serieb13.jpg",
        "kb": [
         1.12,
         1.04
        ],
-       "brilho": 0.25
+       "brilho": 0.3
       },
       {
        "tipo": "numero",
@@ -170,12 +170,12 @@
      "camadas": [
       {
        "tipo": "foto",
-       "src": "palmeiras2/f/palestra.jpg",
+       "src": "palmeiras2/f/palestra2010.jpg",
        "kb": [
         1.12,
         1.04
        ],
-       "brilho": 0.35
+       "brilho": 0.3
       },
       {
        "tipo": "lista",
@@ -207,13 +207,13 @@
      "camadas": [
       {
        "tipo": "foto",
-       "src": "palmeiras2/f/campeao26.jpg",
+       "src": "palmeiras2/f/estud_festa.jpg",
        "kb": [
         1.04,
         1.14
        ],
-       "credito": "Foto: Cesar Greco / Palmeiras",
-       "foco": "50% 30%"
+       "credito": "Foto: Cesar Greco/Palmeiras",
+       "foco": "50% 40%"
       },
       {
        "tipo": "numero",
@@ -251,7 +251,7 @@
      "camadas": [
       {
        "tipo": "foto",
-       "src": "palmeiras2/f/estadio.jpg",
+       "src": "palmeiras2/f/lib21_trofeu.jpg",
        "kb": [
         1.12,
         1.04
@@ -293,12 +293,12 @@
      "camadas": [
       {
        "tipo": "foto",
-       "src": "palmeiras2/f/noite.jpg",
+       "src": "palmeiras2/f/br23_taca.jpg",
        "kb": [
         1.04,
         1.14
        ],
-       "credito": "Foto: Fabio Menotti / Palmeiras",
+       "credito": "Foto: Cesar Greco/Palmeiras",
        "brilho": 0.6
       },
       {
@@ -316,7 +316,7 @@
      "camadas": [
       {
        "tipo": "foto",
-       "src": "palmeiras2/f/estadio.jpg",
+       "src": "palmeiras2/f/trofeus.jpg",
        "kb": [
         1.12,
         1.04
@@ -340,7 +340,7 @@
      "camadas": [
       {
        "tipo": "foto",
-       "src": "palmeiras2/f/palestra.jpg",
+       "src": "palmeiras2/f/taca12.jpg",
        "kb": [
         1.12,
         1.04
@@ -359,12 +359,13 @@
      "camadas": [
       {
        "tipo": "foto",
-       "src": "palmeiras2/f/estadio18.jpg",
+       "src": "palmeiras2/f/valdivia12.jpg",
        "kb": [
-        1.12,
-        1.04
+        1.04,
+        1.14
        ],
-       "brilho": 0.4
+       "credito": "Foto: ddesani / Wikimedia Commons (CC BY 3.0)",
+       "brilho": 0.45
       },
       {
        "tipo": "placar",
@@ -385,20 +386,23 @@
      "camadas": [
       {
        "tipo": "foto",
-       "src": "palmeiras2/f/estadio.jpg",
+       "src": "palmeiras2/f/felipao12.jpg",
        "kb": [
-        1.12,
-        1.04
+        1.04,
+        1.14
        ],
-       "brilho": 0.4
+       "credito": "Foto: Sepguilherme / Wikimedia Commons (CC BY-SA 4.0)",
+       "recorte": "palmeiras2/f/felipao12-recorte.png",
+       "rx": "72%"
       },
       {
        "tipo": "carimbo",
        "texto": "CAMPEÃO DA COPA DO BRASIL",
-       "x": 960,
-       "y": 300,
+       "x": 500,
+       "y": 640,
        "rot": -4,
-       "em": "fase."
+       "em": "fase.",
+       "tam": 68
       }
      ]
     },
@@ -407,12 +411,12 @@
      "camadas": [
       {
        "tipo": "foto",
-       "src": "palmeiras2/f/palestra.jpg",
+       "src": "palmeiras2/f/palestra2010.jpg",
        "kb": [
-        1.12,
-        1.04
+        1.0,
+        1.1
        ],
-       "brilho": 0.3
+       "brilho": 0.35
       },
       {
        "tipo": "lista",
@@ -444,12 +448,13 @@
      "camadas": [
       {
        "tipo": "foto",
-       "src": "palmeiras2/f/estadio.jpg",
+       "src": "palmeiras2/f/felipao12.jpg",
        "kb": [
-        1.12,
-        1.04
+        1.25,
+        1.1
        ],
-       "brilho": 0.3
+       "credito": "Foto: Sepguilherme / Wikimedia Commons (CC BY-SA 4.0)",
+       "brilho": 0.4
       },
       {
        "tipo": "carimbo",
@@ -467,12 +472,14 @@
      "camadas": [
       {
        "tipo": "foto",
-       "src": "palmeiras2/f/estadio18.jpg",
+       "src": "palmeiras2/f/kleina.jpg",
        "kb": [
-        1.12,
-        1.04
+        1.04,
+        1.14
        ],
-       "brilho": 0.3
+       "credito": "Foto: TV Palmeiras / Wikimedia Commons (CC BY-SA 4.0)",
+       "recorte": "palmeiras2/f/kleina-recorte.png",
+       "rx": "72%"
       },
       {
        "tipo": "numero",
@@ -480,7 +487,8 @@
        "valor": "FELIPÃO SAI",
        "rotulo": "GILSON KLEINA ASSUME",
        "antes": "SETEMBRO DE 2012",
-       "tam": 170
+       "tam": 162,
+       "lado": "esq"
       }
      ]
     },
@@ -489,12 +497,12 @@
      "camadas": [
       {
        "tipo": "foto",
-       "src": "palmeiras2/f/estadio.jpg",
+       "src": "palmeiras2/f/pacaembu14.jpg",
        "kb": [
         1.12,
         1.04
        ],
-       "brilho": 0.25
+       "brilho": 0.3
       },
       {
        "tipo": "carimbo",
@@ -516,7 +524,7 @@
      "camadas": [
       {
        "tipo": "foto",
-       "src": "palmeiras2/f/estadio18.jpg",
+       "src": "palmeiras2/f/noite.jpg",
        "kb": [
         1.12,
         1.04
@@ -537,7 +545,7 @@
      "camadas": [
       {
        "tipo": "foto",
-       "src": "palmeiras2/f/estadio18.jpg",
+       "src": "palmeiras2/f/pacaembu13.jpg",
        "kb": [
         1.12,
         1.04
@@ -563,12 +571,12 @@
      "camadas": [
       {
        "tipo": "foto",
-       "src": "palmeiras2/f/estadio18.jpg",
+       "src": "palmeiras2/f/pacaembu13.jpg",
        "kb": [
-        1.12,
-        1.04
+        1.0,
+        1.1
        ],
-       "brilho": 0.25
+       "brilho": 0.22
       },
       {
        "tipo": "placar",
@@ -594,7 +602,7 @@
         1.12,
         1.04
        ],
-       "brilho": 0.25
+       "brilho": 0.22
       },
       {
        "tipo": "placar",
@@ -617,8 +625,8 @@
        "tipo": "foto",
        "src": "palmeiras2/f/estadio.jpg",
        "kb": [
-        1.12,
-        1.04
+        1.0,
+        1.12
        ],
        "brilho": 0.2
       },
@@ -665,12 +673,12 @@
      "camadas": [
       {
        "tipo": "foto",
-       "src": "palmeiras2/f/palestra.jpg",
+       "src": "palmeiras2/f/palestra2010.jpg",
        "kb": [
-        1.04,
-        1.14
+        1.15,
+        1.25
        ],
-       "credito": "Foto: Divulgação / Palmeiras",
+       "credito": "Foto: Roberto Sabino from Campinas SP, Brasil / Wikimedia Commons (CC BY 2.0)",
        "brilho": 0.7
       },
       {
@@ -688,12 +696,12 @@
      "camadas": [
       {
        "tipo": "foto",
-       "src": "palmeiras2/f/estadio.jpg",
+       "src": "palmeiras2/f/pacaembu14.jpg",
        "kb": [
-        1.12,
-        1.04
+        1.0,
+        1.1
        ],
-       "brilho": 0.3
+       "brilho": 0.35
       },
       {
        "tipo": "lista",
@@ -744,21 +752,23 @@
      "camadas": [
       {
        "tipo": "foto",
-       "src": "palmeiras2/f/nobre.jpg",
+       "src": "palmeiras2/f/nobre16.jpg",
        "kb": [
-        1.3,
-        1.4
+        1.04,
+        1.14
        ],
-       "credito": "Foto: Cesar Greco / Fotoarena / Palmeiras",
-       "foco": "85% 30%"
+       "credito": "Foto: Sepguilherme / Wikimedia Commons (CC BY-SA 4.0)",
+       "recorte": "palmeiras2/f/nobre16-recorte.png",
+       "rx": "72%"
       },
       {
        "tipo": "carimbo",
        "texto": "PAULO NOBRE · PRESIDENTE",
-       "x": 560,
+       "x": 500,
        "y": 820,
        "rot": -4,
-       "em": "Nobre,"
+       "em": "Nobre,",
+       "tam": 71
       }
      ]
     },
@@ -769,8 +779,8 @@
        "tipo": "foto",
        "src": "palmeiras2/f/nobre_col.jpg",
        "kb": [
-        1.04,
-        1.14
+        1.0,
+        1.12
        ],
        "credito": "Foto: Divulgação / Palmeiras",
        "brilho": 0.5
@@ -790,12 +800,14 @@
      "camadas": [
       {
        "tipo": "foto",
-       "src": "palmeiras2/f/estadio.jpg",
+       "src": "palmeiras2/f/nobre16.jpg",
        "kb": [
-        1.12,
-        1.04
+        1.0,
+        1.08
        ],
-       "brilho": 0.3
+       "credito": "Foto: Sepguilherme / Wikimedia Commons (CC BY-SA 4.0)",
+       "foco": "50% 15%",
+       "brilho": 0.4
       },
       {
        "tipo": "numero",
@@ -816,13 +828,13 @@
      "camadas": [
       {
        "tipo": "foto",
-       "src": "palmeiras2/f/nobre_col.jpg",
+       "src": "palmeiras2/f/nobre16.jpg",
        "kb": [
         1.04,
         1.14
        ],
-       "credito": "Foto: Divulgação / Palmeiras",
-       "brilho": 0.4
+       "credito": "Foto: Sepguilherme / Wikimedia Commons (CC BY-SA 4.0)",
+       "brilho": 0.35
       },
       {
        "tipo": "lista",
@@ -849,12 +861,13 @@
      "camadas": [
       {
        "tipo": "foto",
-       "src": "palmeiras2/f/estadio.jpg",
+       "src": "palmeiras2/f/kleina.jpg",
        "kb": [
-        1.12,
-        1.04
+        1.04,
+        1.14
        ],
-       "brilho": 0.3
+       "credito": "Foto: TV Palmeiras / Wikimedia Commons (CC BY-SA 4.0)",
+       "brilho": 0.4
       },
       {
        "tipo": "carimbo",
@@ -873,20 +886,21 @@
        "tipo": "foto",
        "src": "palmeiras2/f/nobre.jpg",
        "kb": [
-        1.3,
-        1.4
+        1.04,
+        1.14
        ],
        "credito": "Foto: Cesar Greco / Fotoarena / Palmeiras",
-       "foco": "85% 30%",
-       "brilho": 0.5
+       "recorte": "palmeiras2/f/nobre-recorte.png",
+       "rx": "72%"
       },
       {
        "tipo": "carimbo",
        "texto": "IMPOPULAR, MAS NECESSÁRIA",
-       "x": 960,
-       "y": 300,
+       "x": 500,
+       "y": 640,
        "rot": -4,
-       "em": "necessária."
+       "em": "necessária.",
+       "tam": 68
       }
      ]
     }
@@ -900,12 +914,13 @@
      "camadas": [
       {
        "tipo": "foto",
-       "src": "palmeiras2/f/estadio18.jpg",
+       "src": "palmeiras2/f/serieb13.jpg",
        "kb": [
-        1.12,
-        1.04
+        1.04,
+        1.14
        ],
-       "brilho": 0.4
+       "credito": "Foto: Brunofracta / Wikimedia Commons (CC BY-SA 3.0)",
+       "brilho": 0.45
       },
       {
        "tipo": "numero",
@@ -921,12 +936,13 @@
      "camadas": [
       {
        "tipo": "foto",
-       "src": "palmeiras2/f/estadio.jpg",
+       "src": "palmeiras2/f/pacaembu13.jpg",
        "kb": [
         1.12,
-        1.04
+        1.2
        ],
-       "brilho": 0.4
+       "credito": "Foto: vcheregati / Wikimedia Commons (CC BY-SA 2.0)",
+       "brilho": 0.55
       },
       {
        "tipo": "carimbo",
@@ -943,7 +959,7 @@
      "camadas": [
       {
        "tipo": "foto",
-       "src": "palmeiras2/f/estadio.jpg",
+       "src": "palmeiras2/f/valdivia14.jpg",
        "kb": [
         1.12,
         1.04
@@ -972,8 +988,8 @@
        "tipo": "foto",
        "src": "palmeiras2/f/palestra.jpg",
        "kb": [
-        1.04,
-        1.14
+        1.0,
+        1.1
        ],
        "credito": "Foto: Divulgação / Palmeiras",
        "brilho": 0.5
@@ -994,8 +1010,8 @@
        "tipo": "foto",
        "src": "palmeiras2/f/valdivia14.jpg",
        "kb": [
-        1.04,
-        1.14
+        1.1,
+        1.2
        ],
        "credito": "Foto: Cesar Greco / Fotoarena / Palmeiras",
        "brilho": 0.5
@@ -1015,12 +1031,13 @@
      "camadas": [
       {
        "tipo": "foto",
-       "src": "palmeiras2/f/estadio.jpg",
+       "src": "palmeiras2/f/cap14.jpg",
        "kb": [
-        1.12,
-        1.04
+        1.04,
+        1.14
        ],
-       "brilho": 0.3
+       "credito": "Foto: vitor cheregati / Wikimedia Commons (CC BY-SA 2.0)",
+       "brilho": 0.45
       },
       {
        "tipo": "numero",
@@ -1036,12 +1053,13 @@
      "camadas": [
       {
        "tipo": "foto",
-       "src": "palmeiras2/f/palestra.jpg",
+       "src": "palmeiras2/f/br16_vs.jpg",
        "kb": [
-        1.12,
-        1.04
+        1.04,
+        1.14
        ],
-       "brilho": 0.3
+       "credito": "Foto: Palmeiras",
+       "brilho": 0.45
       },
       {
        "tipo": "carimbo",
@@ -1063,12 +1081,12 @@
      "camadas": [
       {
        "tipo": "foto",
-       "src": "palmeiras2/f/estadio.jpg",
+       "src": "palmeiras2/f/inaug14.jpg",
        "kb": [
         1.12,
         1.04
        ],
-       "brilho": 0.35
+       "brilho": 0.4
       },
       {
        "tipo": "carimbo",
@@ -1085,12 +1103,12 @@
      "camadas": [
       {
        "tipo": "foto",
-       "src": "palmeiras2/f/estadio.jpg",
+       "src": "palmeiras2/f/sport14.jpg",
        "kb": [
         1.0,
         1.12
        ],
-       "credito": "Foto: Divulgação / Palmeiras"
+       "credito": "Foto: Leonef / Wikimedia Commons (CC BY-SA 4.0)"
       },
       {
        "tipo": "numero",
@@ -1106,12 +1124,12 @@
      "camadas": [
       {
        "tipo": "foto",
-       "src": "palmeiras2/f/estadio18.jpg",
+       "src": "palmeiras2/f/inaug14.jpg",
        "kb": [
-        1.04,
-        1.14
+        1.12,
+        1.0
        ],
-       "credito": "Foto: Divulgação / Palmeiras"
+       "credito": "Foto: Leonef / Wikimedia Commons (CC BY-SA 4.0)"
       },
       {
        "tipo": "carimbo",
@@ -1186,8 +1204,8 @@
        "tipo": "foto",
        "src": "palmeiras2/f/noite.jpg",
        "kb": [
-        1.04,
-        1.14
+        1.0,
+        1.12
        ],
        "credito": "Foto: Fabio Menotti / Palmeiras",
        "brilho": 0.45
@@ -1211,12 +1229,12 @@
      "camadas": [
       {
        "tipo": "foto",
-       "src": "palmeiras2/f/estadio.jpg",
+       "src": "palmeiras2/f/lamacchia.jpg",
        "kb": [
         1.12,
         1.04
        ],
-       "brilho": 0.35
+       "brilho": 0.4
       },
       {
        "tipo": "numero",
@@ -1256,13 +1274,13 @@
      "camadas": [
       {
        "tipo": "foto",
-       "src": "palmeiras2/f/willian16.jpg",
+       "src": "palmeiras2/f/lamacchia.jpg",
        "kb": [
-        1.04,
-        1.14
+        1.0,
+        1.12
        ],
-       "credito": "Foto: Cesar Greco / Palmeiras",
-       "brilho": 0.5
+       "credito": "Foto: Governo do Estado de São Paulo / Wikimedia Commons (CC BY 2.0)",
+       "brilho": 0.55
       },
       {
        "tipo": "carimbo",
@@ -1307,12 +1325,11 @@
      "camadas": [
       {
        "tipo": "foto",
-       "src": "palmeiras2/f/prass15.jpg",
+       "src": "palmeiras2/f/prass_cm.jpg",
        "kb": [
-        1.04,
-        1.14
+        1.12,
+        1.04
        ],
-       "credito": "Foto: Cesar Greco / Fotoarena / Palmeiras",
        "brilho": 0.4
       },
       {
@@ -1327,12 +1344,13 @@
      "camadas": [
       {
        "tipo": "foto",
-       "src": "palmeiras2/f/estadio.jpg",
+       "src": "palmeiras2/f/prass_cm.jpg",
        "kb": [
-        1.12,
-        1.04
+        1.0,
+        1.12
        ],
-       "brilho": 0.35
+       "credito": "Foto: Douglas Teixeira from Santos, Brasil / Wikimedia Commons (CC BY 2.0)",
+       "brilho": 0.4
       },
       {
        "tipo": "placar",
@@ -1353,12 +1371,12 @@
      "camadas": [
       {
        "tipo": "foto",
-       "src": "palmeiras2/f/estadio18.jpg",
+       "src": "palmeiras2/f/dudu_gol15.jpg",
        "kb": [
         1.04,
         1.14
        ],
-       "credito": "Foto: Divulgação / Palmeiras",
+       "credito": "Foto: Cesar Greco/Palmeiras",
        "brilho": 0.45
       },
       {
@@ -1431,20 +1449,22 @@
      "camadas": [
       {
        "tipo": "foto",
-       "src": "palmeiras2/f/willian16.jpg",
+       "src": "palmeiras2/f/cuca.jpg",
        "kb": [
         1.04,
         1.14
        ],
-       "credito": "Foto: Cesar Greco / Palmeiras",
-       "brilho": 0.5
+       "credito": "Foto: Douglas Teixeira from Santos, Brasil / Wikimedia Commons (CC BY 2.0)",
+       "recorte": "palmeiras2/f/cuca-recorte.png",
+       "rx": "72%"
       },
       {
        "tipo": "numero",
        "em": 0.5,
        "valor": "2016",
        "rotulo": "CUCA NO COMANDO",
-       "tam": 230
+       "tam": 230,
+       "lado": "esq"
       }
      ]
     },
@@ -1453,14 +1473,14 @@
      "camadas": [
       {
        "tipo": "foto",
-       "src": "palmeiras2/f/jesus.jpg",
+       "src": "palmeiras2/f/jesus15.jpg",
        "kb": [
-        1.04,
-        1.14
+        1.0,
+        1.06
        ],
-       "credito": "Foto: Cesar Greco / Fotoarena / Palmeiras",
-       "foco": "50% 30%",
-       "brilho": 0.6
+       "credito": "Foto: Roberto Sabino / Wikimedia Commons (CC BY 2.0)",
+       "foco": "50% 8%",
+       "brilho": 0.55
       },
       {
        "tipo": "lista",
@@ -1487,12 +1507,12 @@
      "camadas": [
       {
        "tipo": "foto",
-       "src": "palmeiras2/f/willian16.jpg",
+       "src": "palmeiras2/f/br16_time.jpg",
        "kb": [
         1.04,
         1.14
        ],
-       "credito": "Foto: Cesar Greco / Palmeiras"
+       "credito": "Foto: Leonef / Wikimedia Commons (CC BY-SA 4.0)"
       },
       {
        "tipo": "carimbo",
@@ -1509,12 +1529,12 @@
      "camadas": [
       {
        "tipo": "foto",
-       "src": "palmeiras2/f/estadio.jpg",
+       "src": "palmeiras2/f/br16_fogos.jpg",
        "kb": [
         1.12,
         1.04
        ],
-       "brilho": 0.35
+       "brilho": 0.45
       },
       {
        "tipo": "numero",
@@ -1559,12 +1579,12 @@
      "camadas": [
       {
        "tipo": "foto",
-       "src": "palmeiras2/f/academia.jpg",
+       "src": "palmeiras2/f/jesus_gre.jpg",
        "kb": [
         1.12,
         1.04
        ],
-       "brilho": 0.4
+       "brilho": 0.45
       },
       {
        "tipo": "lista",
@@ -1591,12 +1611,12 @@
      "camadas": [
       {
        "tipo": "foto",
-       "src": "palmeiras2/f/dudu.jpg",
+       "src": "palmeiras2/f/cuca_gre.jpg",
        "kb": [
         1.04,
         1.14
        ],
-       "credito": "Foto: Cesar Greco / Palmeiras",
+       "credito": "Foto: Palmeiras",
        "brilho": 0.55
       },
       {
@@ -1619,20 +1639,22 @@
      "camadas": [
       {
        "tipo": "foto",
-       "src": "palmeiras2/f/titulo18.jpg",
+       "src": "palmeiras2/f/galiotte.jpg",
        "kb": [
         1.04,
         1.14
        ],
-       "credito": "Foto: Divulgação / Palmeiras",
-       "brilho": 0.45
+       "credito": "Foto: Palácio do Planalto from Brasilia, Brasil / Wikimedia Commons (CC BY 2.0)",
+       "recorte": "palmeiras2/f/galiotte-recorte.png",
+       "rx": "72%"
       },
       {
        "tipo": "numero",
        "em": "Galiotte",
        "valor": "GALIOTTE",
        "antes": "NOVO PRESIDENTE",
-       "tam": 200
+       "tam": 200,
+       "lado": "esq"
       }
      ]
     },
@@ -1687,7 +1709,7 @@
      "camadas": [
       {
        "tipo": "foto",
-       "src": "palmeiras2/f/estadio18.jpg",
+       "src": "palmeiras2/f/willian16.jpg",
        "kb": [
         1.12,
         1.04
@@ -1738,8 +1760,8 @@
        "tipo": "foto",
        "src": "palmeiras2/f/academia.jpg",
        "kb": [
-        1.12,
-        1.04
+        1.0,
+        1.15
        ],
        "brilho": 0.45
       },
@@ -1786,10 +1808,10 @@
      "camadas": [
       {
        "tipo": "foto",
-       "src": "palmeiras2/f/estadio.jpg",
+       "src": "palmeiras2/f/torcida.jpg",
        "kb": [
-        1.12,
-        1.04
+        1.0,
+        1.1
        ],
        "brilho": 0.3
       },
@@ -1878,12 +1900,14 @@
      "camadas": [
       {
        "tipo": "foto",
-       "src": "palmeiras2/f/estadio.jpg",
+       "src": "palmeiras2/f/abel_paok.jpg",
        "kb": [
-        1.12,
-        1.04
+        1.04,
+        1.14
        ],
-       "brilho": 0.35
+       "credito": "Foto: ΕΠΕΝ / Wikimedia Commons (CC BY-SA 4.0)",
+       "recorte": "palmeiras2/f/abel_paok-recorte.png",
+       "rx": "28%"
       },
       {
        "tipo": "numero",
@@ -1891,7 +1915,8 @@
        "valor": "PAOK",
        "rotulo": "GRÉCIA",
        "antes": "VINDO DO",
-       "tam": 240
+       "tam": 240,
+       "lado": "dir"
       }
      ]
     },
@@ -1976,8 +2001,8 @@
        "tipo": "foto",
        "src": "palmeiras2/f/breno_cab.jpg",
        "kb": [
-        1.04,
-        1.14
+        1.15,
+        1.25
        ],
        "credito": "Foto: Cesar Greco / Palmeiras"
       },
@@ -2020,13 +2045,13 @@
      "camadas": [
       {
        "tipo": "foto",
-       "src": "palmeiras2/f/breno_gol.jpg",
+       "src": "palmeiras2/f/breno_taca2.jpg",
        "kb": [
-        1.1,
-        1.2
+        1.04,
+        1.14
        ],
-       "credito": "Foto: Cesar Greco / Palmeiras",
-       "brilho": 0.6
+       "credito": "Foto: Cesar Greco/Palmeiras",
+       "brilho": 0.5
       },
       {
        "tipo": "placar",
@@ -2047,12 +2072,12 @@
      "camadas": [
       {
        "tipo": "foto",
-       "src": "palmeiras2/f/breno_taca.jpg",
+       "src": "palmeiras2/f/felipe_melo21.jpg",
        "kb": [
         1.04,
         1.14
        ],
-       "credito": "Foto: Cesar Greco / Palmeiras",
+       "credito": "Foto: Cesar Greco/Palmeiras",
        "foco": "50% 30%"
       },
       {
@@ -2075,12 +2100,12 @@
      "camadas": [
       {
        "tipo": "foto",
-       "src": "palmeiras2/f/estadio.jpg",
+       "src": "palmeiras2/f/gomez_luan.jpg",
        "kb": [
         1.12,
         1.04
        ],
-       "brilho": 0.35
+       "brilho": 0.4
       },
       {
        "tipo": "placar",
@@ -2124,12 +2149,12 @@
      "camadas": [
       {
        "tipo": "foto",
-       "src": "palmeiras2/f/estadio18.jpg",
+       "src": "palmeiras2/f/breno_taca.jpg",
        "kb": [
         1.12,
         1.04
        ],
-       "brilho": 0.35
+       "brilho": 0.45
       },
       {
        "tipo": "numero",
@@ -2150,12 +2175,12 @@
      "camadas": [
       {
        "tipo": "foto",
-       "src": "palmeiras2/f/lib21.jpg",
+       "src": "palmeiras2/f/lib21_festa.jpg",
        "kb": [
         1.04,
         1.14
        ],
-       "credito": "Foto: Divulgação / Palmeiras",
+       "credito": "Foto: Artigas Pessio / Wikimedia Commons (CC BY-SA 4.0)",
        "brilho": 0.45
       },
       {
@@ -2200,12 +2225,14 @@
      "camadas": [
       {
        "tipo": "foto",
-       "src": "palmeiras2/f/estadio.jpg",
+       "src": "palmeiras2/f/gabigol21.jpg",
        "kb": [
-        1.12,
-        1.04
+        1.0,
+        1.06
        ],
-       "brilho": 0.3
+       "credito": "Foto: Wikimedia Commons (CC BY-SA 4.0)",
+       "foco": "50% 6%",
+       "brilho": 0.45
       },
       {
        "tipo": "placar",
@@ -2250,12 +2277,13 @@
      "camadas": [
       {
        "tipo": "foto",
-       "src": "palmeiras2/f/lib21.jpg",
+       "src": "palmeiras2/f/lib21_taca.jpg",
        "kb": [
         1.04,
         1.14
        ],
-       "credito": "Foto: Divulgação / Palmeiras"
+       "credito": "Foto: Artigas Pessio / Wikimedia Commons (CC BY-SA 4.0)",
+       "brilho": 0.6
       },
       {
        "tipo": "placar",
@@ -2281,13 +2309,13 @@
      "camadas": [
       {
        "tipo": "foto",
-       "src": "palmeiras2/f/leila.jpg",
+       "src": "palmeiras2/f/leila22.jpg",
        "kb": [
         1.04,
         1.14
        ],
-       "credito": "Foto: Divulgação / Palmeiras",
-       "recorte": "palmeiras2/f/leila-recorte.png",
+       "credito": "Foto: SOCCER DIGITAL / Wikimedia Commons (CC BY-SA 4.0)",
+       "recorte": "palmeiras2/f/leila22-recorte.png",
        "rx": "72%"
       },
       {
@@ -2328,12 +2356,12 @@
      "camadas": [
       {
        "tipo": "foto",
-       "src": "palmeiras2/f/estadio.jpg",
+       "src": "palmeiras2/f/leila22.jpg",
        "kb": [
-        1.12,
-        1.04
+        1.0,
+        1.1
        ],
-       "brilho": 0.35
+       "brilho": 0.4
       },
       {
        "tipo": "lista",
@@ -2387,13 +2415,13 @@
      "camadas": [
       {
        "tipo": "foto",
-       "src": "palmeiras2/f/paulista22.jpg",
+       "src": "palmeiras2/f/mosaico22.jpg",
        "kb": [
         1.04,
         1.14
        ],
-       "credito": "Foto: Cesar Greco / Palmeiras",
-       "brilho": 0.6
+       "credito": "Foto: UMA PALESTRINA / Wikimedia Commons (CC BY 3.0)",
+       "brilho": 0.55
       },
       {
        "tipo": "placar",
@@ -2414,12 +2442,12 @@
      "camadas": [
       {
        "tipo": "foto",
-       "src": "palmeiras2/f/veiga22.jpg",
+       "src": "palmeiras2/f/br22_festa.jpg",
        "kb": [
         1.04,
         1.14
        ],
-       "credito": "Foto: Cesar Greco / Palmeiras"
+       "credito": "Foto: Cesar Greco/Palmeiras"
       },
       {
        "tipo": "carimbo",
@@ -2436,12 +2464,12 @@
      "camadas": [
       {
        "tipo": "foto",
-       "src": "palmeiras2/f/br23.jpg",
+       "src": "palmeiras2/f/paulista22.jpg",
        "kb": [
         1.04,
         1.14
        ],
-       "credito": "Foto: Divulgação / Palmeiras",
+       "credito": "Foto: Governo do Estado de São Paulo / Wikimedia Commons (CC BY 2.0)",
        "brilho": 0.5
       },
       {
@@ -2464,7 +2492,7 @@
      "camadas": [
       {
        "tipo": "foto",
-       "src": "palmeiras2/f/estadio18.jpg",
+       "src": "palmeiras2/f/supercopa23.jpg",
        "kb": [
         1.12,
         1.04
@@ -2485,7 +2513,7 @@
      "camadas": [
       {
        "tipo": "foto",
-       "src": "palmeiras2/f/estadio.jpg",
+       "src": "palmeiras2/f/br23.jpg",
        "kb": [
         1.12,
         1.04
@@ -2530,12 +2558,12 @@
      "camadas": [
       {
        "tipo": "foto",
-       "src": "palmeiras2/f/br23.jpg",
+       "src": "palmeiras2/f/br23_taca.jpg",
        "kb": [
-        1.04,
-        1.14
+        1.12,
+        1.2
        ],
-       "credito": "Foto: Divulgação / Palmeiras"
+       "credito": "Foto: Cesar Greco/Palmeiras"
       },
       {
        "tipo": "carimbo",
@@ -2557,7 +2585,7 @@
      "camadas": [
       {
        "tipo": "foto",
-       "src": "palmeiras2/f/academia.jpg",
+       "src": "palmeiras2/f/endrick_desp.jpg",
        "kb": [
         1.12,
         1.04
@@ -2579,20 +2607,23 @@
      "camadas": [
       {
        "tipo": "foto",
-       "src": "palmeiras2/f/endrick.jpg",
+       "src": "palmeiras2/f/endrick_cm.jpg",
        "kb": [
         1.04,
         1.14
        ],
-       "credito": "Foto: Cesar Greco / Palmeiras"
+       "credito": "Foto: Sepguilherme / Wikimedia Commons (CC BY-SA 4.0)",
+       "recorte": "palmeiras2/f/endrick_cm-recorte.png",
+       "rx": "72%"
       },
       {
        "tipo": "carimbo",
        "texto": "ENDRICK: REAL MADRID",
-       "x": 960,
+       "x": 500,
        "y": 760,
        "rot": -4,
-       "em": "Madrid."
+       "em": "Madrid.",
+       "tam": 86
       }
      ]
     },
@@ -2623,19 +2654,22 @@
      "camadas": [
       {
        "tipo": "foto",
-       "src": "palmeiras2/f/estadio.jpg",
+       "src": "palmeiras2/f/estevao25.jpg",
        "kb": [
-        1.12,
-        1.04
+        1.04,
+        1.14
        ],
-       "brilho": 0.3
+       "credito": "Foto: Equipos de fútbol / Wikimedia Commons (CC0)",
+       "recorte": "palmeiras2/f/estevao25-recorte.png",
+       "rx": "72%"
       },
       {
        "tipo": "numero",
        "em": "centenas",
        "valor": "CENTENAS DE MILHÕES",
        "rotulo": "EM VENDAS DA BASE",
-       "tam": 150
+       "tam": 93,
+       "lado": "esq"
       }
      ]
     }
@@ -2649,12 +2683,14 @@
      "camadas": [
       {
        "tipo": "foto",
-       "src": "palmeiras2/f/estadio.jpg",
+       "src": "palmeiras2/f/dudu_cm.jpg",
        "kb": [
-        1.12,
-        1.04
+        1.0,
+        1.06
        ],
-       "brilho": 0.35
+       "credito": "Foto: NullReason / Wikimedia Commons (CC BY-SA 4.0)",
+       "foco": "50% 8%",
+       "brilho": 0.4
       },
       {
        "tipo": "numero",
@@ -2669,10 +2705,10 @@
      "camadas": [
       {
        "tipo": "foto",
-       "src": "palmeiras2/f/estadio18.jpg",
+       "src": "palmeiras2/f/torcida.jpg",
        "kb": [
-        1.12,
-        1.04
+        1.15,
+        1.05
        ],
        "brilho": 0.3
       },
@@ -2705,12 +2741,12 @@
      "camadas": [
       {
        "tipo": "foto",
-       "src": "palmeiras2/f/noite.jpg",
+       "src": "palmeiras2/f/dudu_recopa.jpg",
        "kb": [
         1.04,
         1.14
        ],
-       "credito": "Foto: Fabio Menotti / Palmeiras",
+       "credito": "Foto: Cesar Greco / Palmeiras",
        "brilho": 0.5
       },
       {
@@ -2733,12 +2769,12 @@
      "camadas": [
       {
        "tipo": "foto",
-       "src": "palmeiras2/f/cwc_time.jpg",
+       "src": "palmeiras2/f/cwc25_time.jpg",
        "kb": [
         1.04,
         1.14
        ],
-       "credito": "Foto: Fabio Menotti / Palmeiras",
+       "credito": "Foto: Equipos de fútbol / Wikimedia Commons (CC0)",
        "brilho": 0.45
       },
       {
@@ -2753,12 +2789,12 @@
      "camadas": [
       {
        "tipo": "foto",
-       "src": "palmeiras2/f/estevao_porto.jpg",
+       "src": "palmeiras2/f/cwc_time.jpg",
        "kb": [
         1.04,
         1.14
        ],
-       "credito": "Foto: Cesar Greco / Palmeiras",
+       "credito": "Foto: Fabio Menotti / Palmeiras",
        "brilho": 0.6
       },
       {
@@ -2806,12 +2842,12 @@
      "camadas": [
       {
        "tipo": "foto",
-       "src": "palmeiras2/f/estadio.jpg",
+       "src": "palmeiras2/f/lima25.jpg",
        "kb": [
-        1.12,
-        1.04
+        1.2,
+        1.05
        ],
-       "brilho": 0.25
+       "brilho": 0.3
       },
       {
        "tipo": "carimbo",
@@ -2828,12 +2864,13 @@
      "camadas": [
       {
        "tipo": "foto",
-       "src": "palmeiras2/f/estadio18.jpg",
+       "src": "palmeiras2/f/lima25.jpg",
        "kb": [
-        1.12,
-        1.04
+        1.04,
+        1.14
        ],
-       "brilho": 0.25
+       "credito": "Foto: Cesar Greco/Palmeiras",
+       "brilho": 0.35
       },
       {
        "tipo": "placar",
@@ -2854,12 +2891,14 @@
      "camadas": [
       {
        "tipo": "foto",
-       "src": "palmeiras2/f/estadio.jpg",
+       "src": "palmeiras2/f/gabigol21.jpg",
        "kb": [
-        1.12,
-        1.04
+        1.0,
+        1.06
        ],
-       "brilho": 0.25
+       "credito": "Foto: Wikimedia Commons (CC BY-SA 4.0)",
+       "foco": "50% 6%",
+       "brilho": 0.3
       },
       {
        "tipo": "numero",
@@ -2881,13 +2920,13 @@
      "camadas": [
       {
        "tipo": "foto",
-       "src": "palmeiras2/f/torcida.jpg",
+       "src": "palmeiras2/f/mundial21.jpg",
        "kb": [
         1.04,
         1.14
        ],
-       "credito": "Foto: Cesar Greco / Palmeiras",
-       "brilho": 0.5
+       "credito": "Foto: Fabio Menotti/Palmeiras",
+       "brilho": 0.45
       },
       {
        "tipo": "carimbo",
@@ -2904,21 +2943,19 @@
      "camadas": [
       {
        "tipo": "foto",
-       "src": "palmeiras2/f/abel.jpg",
+       "src": "palmeiras2/f/mundial21b.jpg",
        "kb": [
         1.04,
         1.14
        ],
-       "credito": "Foto: Cesar Greco / Palmeiras",
-       "recorte": "palmeiras2/f/abel-recorte.png",
-       "rx": "72%"
+       "credito": "Foto: Fabio Menotti/Palmeiras",
+       "foco": "60% 30%"
       },
       {
        "tipo": "numero",
        "em": "técnico,",
        "valor": "MANTEVE ABEL",
-       "tam": 148,
-       "lado": "esq"
+       "tam": 170
       }
      ]
     },
@@ -2927,7 +2964,7 @@
      "camadas": [
       {
        "tipo": "foto",
-       "src": "palmeiras2/f/academia.jpg",
+       "src": "palmeiras2/f/abel_felipao.jpg",
        "kb": [
         1.12,
         1.04
@@ -2954,13 +2991,13 @@
      "camadas": [
       {
        "tipo": "foto",
-       "src": "palmeiras2/f/aerea.jpg",
+       "src": "palmeiras2/f/nubank_fachada.jpg",
        "kb": [
         1.04,
         1.14
        ],
-       "credito": "Foto: Divulgação / Palmeiras",
-       "brilho": 0.45
+       "credito": "Foto: Leonef / Wikimedia Commons (CC BY-SA 4.0)",
+       "brilho": 0.4
       },
       {
        "tipo": "capitulo",
@@ -2974,12 +3011,12 @@
      "camadas": [
       {
        "tipo": "foto",
-       "src": "palmeiras2/f/aerea.jpg",
+       "src": "palmeiras2/f/nubank_fachada.jpg",
        "kb": [
-        1.0,
-        1.15
+        1.12,
+        1.0
        ],
-       "credito": "Foto: Divulgação / Palmeiras"
+       "credito": "Foto: Leonef / Wikimedia Commons (CC BY-SA 4.0)"
       },
       {
        "tipo": "numero",
@@ -2995,7 +3032,7 @@
      "camadas": [
       {
        "tipo": "foto",
-       "src": "palmeiras2/f/estadio.jpg",
+       "src": "palmeiras2/f/aerea.jpg",
        "kb": [
         1.04,
         1.14
@@ -3017,13 +3054,13 @@
      "camadas": [
       {
        "tipo": "foto",
-       "src": "palmeiras2/f/noite.jpg",
+       "src": "palmeiras2/f/estadio.jpg",
        "kb": [
-        1.04,
-        1.14
+        1.0,
+        1.12
        ],
-       "credito": "Foto: Fabio Menotti / Palmeiras",
-       "brilho": 0.5
+       "credito": "Foto: Divulgação / Palmeiras",
+       "brilho": 0.45
       },
       {
        "tipo": "carimbo",
@@ -3068,10 +3105,10 @@
      "camadas": [
       {
        "tipo": "foto",
-       "src": "palmeiras2/f/estadio.jpg",
+       "src": "palmeiras2/f/lib21_trofeu.jpg",
        "kb": [
-        1.12,
-        1.04
+        1.0,
+        1.12
        ],
        "brilho": 0.35
       },
@@ -3096,8 +3133,8 @@
        "tipo": "foto",
        "src": "palmeiras2/f/estadio18.jpg",
        "kb": [
-        1.12,
-        1.04
+        1.0,
+        1.1
        ],
        "brilho": 0.35
       },
@@ -3123,8 +3160,8 @@
        "tipo": "foto",
        "src": "palmeiras2/f/palestra.jpg",
        "kb": [
-        1.12,
-        1.04
+        1.2,
+        1.1
        ],
        "brilho": 0.4
       },
@@ -3144,11 +3181,11 @@
        "tipo": "foto",
        "src": "palmeiras2/f/palestra.jpg",
        "kb": [
-        1.04,
-        1.14
+        1.25,
+        1.35
        ],
        "credito": "Foto: Divulgação / Palmeiras",
-       "brilho": 0.45
+       "brilho": 0.4
       },
       {
        "tipo": "carimbo",
@@ -3165,12 +3202,12 @@
      "camadas": [
       {
        "tipo": "foto",
-       "src": "palmeiras2/f/estadio.jpg",
+       "src": "palmeiras2/f/lib21.jpg",
        "kb": [
         1.12,
         1.04
        ],
-       "brilho": 0.35
+       "brilho": 0.4
       },
       {
        "tipo": "carimbo",
@@ -3192,12 +3229,11 @@
      "camadas": [
       {
        "tipo": "foto",
-       "src": "palmeiras2/f/campeao26.jpg",
+       "src": "palmeiras2/f/estadio.jpg",
        "kb": [
-        1.04,
-        1.14
+        1.12,
+        1.04
        ],
-       "credito": "Foto: Cesar Greco / Palmeiras",
        "brilho": 0.3
       },
       {
@@ -3214,13 +3250,13 @@
      "camadas": [
       {
        "tipo": "foto",
-       "src": "palmeiras2/f/lib21.jpg",
+       "src": "palmeiras2/f/lib21_festa.jpg",
        "kb": [
-        1.04,
-        1.14
+        1.12,
+        1.2
        ],
-       "credito": "Foto: Divulgação / Palmeiras",
-       "brilho": 0.45
+       "credito": "Foto: Artigas Pessio / Wikimedia Commons (CC BY-SA 4.0)",
+       "brilho": 0.5
       },
       {
        "tipo": "carimbo",
@@ -3237,12 +3273,12 @@
      "camadas": [
       {
        "tipo": "foto",
-       "src": "palmeiras2/f/estadio18.jpg",
+       "src": "palmeiras2/f/carlos.jpg",
        "kb": [
         1.12,
         1.04
        ],
-       "brilho": 0.3
+       "brilho": 0.35
       },
       {
        "tipo": "placar",
@@ -3270,11 +3306,11 @@
        "tipo": "foto",
        "src": "palmeiras2/f/arias.jpg",
        "kb": [
-        1.04,
-        1.14
+        1.15,
+        1.25
        ],
        "credito": "Foto: Cesar Greco / Palmeiras",
-       "brilho": 0.5
+       "brilho": 0.45
       },
       {
        "tipo": "numero",
@@ -3346,10 +3382,10 @@
      "camadas": [
       {
        "tipo": "foto",
-       "src": "palmeiras2/f/estadio.jpg",
+       "src": "palmeiras2/f/noite.jpg",
        "kb": [
-        1.12,
-        1.04
+        1.15,
+        1.0
        ],
        "brilho": 0.3
       },
@@ -3393,10 +3429,10 @@
      "camadas": [
       {
        "tipo": "foto",
-       "src": "palmeiras2/f/estadio18.jpg",
+       "src": "palmeiras2/f/estud_festa.jpg",
        "kb": [
-        1.12,
-        1.04
+        1.0,
+        1.1
        ],
        "brilho": 0.3
       },
@@ -3443,10 +3479,10 @@
      "camadas": [
       {
        "tipo": "foto",
-       "src": "palmeiras2/f/estadio.jpg",
+       "src": "palmeiras2/f/taca_lib20.jpg",
        "kb": [
-        1.12,
-        1.04
+        1.0,
+        1.1
        ],
        "brilho": 0.35
       },
@@ -3499,12 +3535,12 @@
      "camadas": [
       {
        "tipo": "foto",
-       "src": "palmeiras2/f/noite.jpg",
+       "src": "palmeiras2/f/trofeus.jpg",
        "kb": [
         1.04,
         1.14
        ],
-       "credito": "Foto: Fabio Menotti / Palmeiras",
+       "credito": "Foto: Roberto Sabino / Wikimedia Commons (CC BY 2.0)",
        "brilho": 0.4
       },
       {
@@ -3519,10 +3555,10 @@
      "camadas": [
       {
        "tipo": "foto",
-       "src": "palmeiras2/f/estadio.jpg",
+       "src": "palmeiras2/f/supercopa23.jpg",
        "kb": [
-        1.12,
-        1.04
+        1.0,
+        1.1
        ],
        "brilho": 0.3
       },
@@ -3560,10 +3596,10 @@
      "camadas": [
       {
        "tipo": "foto",
-       "src": "palmeiras2/f/palestra.jpg",
+       "src": "palmeiras2/f/palestra2010.jpg",
        "kb": [
-        1.12,
-        1.04
+        1.2,
+        1.1
        ],
        "brilho": 0.3
       },
@@ -3581,12 +3617,12 @@
      "camadas": [
       {
        "tipo": "foto",
-       "src": "palmeiras2/f/estadio18.jpg",
+       "src": "palmeiras2/f/nubank_fachada.jpg",
        "kb": [
-        1.04,
-        1.14
+        1.0,
+        1.15
        ],
-       "credito": "Foto: Divulgação / Palmeiras",
+       "credito": "Foto: Leonef / Wikimedia Commons (CC BY-SA 4.0)",
        "brilho": 0.5
       },
       {
@@ -3603,13 +3639,13 @@
      "camadas": [
       {
        "tipo": "foto",
-       "src": "palmeiras2/f/abel2.jpg",
+       "src": "palmeiras2/f/abel_abraco.jpg",
        "kb": [
-        1.04,
-        1.14
+        1.12,
+        1.22
        ],
        "credito": "Foto: Cesar Greco / Palmeiras",
-       "brilho": 0.55
+       "brilho": 0.5
       },
       {
        "tipo": "carimbo",
@@ -3633,8 +3669,8 @@
        "tipo": "foto",
        "src": "palmeiras2/f/aerea.jpg",
        "kb": [
-        1.04,
-        1.14
+        1.0,
+        1.1
        ],
        "credito": "Foto: Divulgação / Palmeiras",
        "brilho": 0.55
@@ -3654,7 +3690,7 @@
      "camadas": [
       {
        "tipo": "foto",
-       "src": "palmeiras2/f/estadio.jpg",
+       "src": "palmeiras2/f/paulista22_taca.jpg",
        "kb": [
         1.12,
         1.04
@@ -3677,12 +3713,12 @@
      "camadas": [
       {
        "tipo": "foto",
-       "src": "palmeiras2/f/estadio18.jpg",
+       "src": "palmeiras2/f/sport14.jpg",
        "kb": [
-        1.04,
-        1.14
+        1.15,
+        1.05
        ],
-       "credito": "Foto: Divulgação / Palmeiras",
+       "credito": "Foto: Leonef / Wikimedia Commons (CC BY-SA 4.0)",
        "brilho": 0.4
       },
       {
@@ -3715,12 +3751,12 @@
      "camadas": [
       {
        "tipo": "foto",
-       "src": "palmeiras2/f/estadio.jpg",
+       "src": "palmeiras2/f/serieb13.jpg",
        "kb": [
-        1.12,
-        1.04
+        1.15,
+        1.05
        ],
-       "brilho": 0.25
+       "brilho": 0.3
       },
       {
        "tipo": "numero",
@@ -3738,11 +3774,11 @@
        "tipo": "foto",
        "src": "palmeiras2/f/sosa_gol.jpg",
        "kb": [
-        1.04,
-        1.14
+        1.25,
+        1.35
        ],
        "credito": "Foto: Cesar Greco / Palmeiras",
-       "brilho": 0.6
+       "brilho": 0.55
       },
       {
        "tipo": "numero",
@@ -3760,8 +3796,8 @@
        "tipo": "foto",
        "src": "palmeiras2/f/campeao26.jpg",
        "kb": [
-        1.04,
-        1.14
+        1.0,
+        1.1
        ],
        "credito": "Foto: Cesar Greco / Palmeiras",
        "brilho": 0.5
@@ -3780,12 +3816,12 @@
      "camadas": [
       {
        "tipo": "foto",
-       "src": "palmeiras2/f/noite.jpg",
+       "src": "palmeiras2/f/trofeus.jpg",
        "kb": [
-        1.04,
-        1.14
+        1.0,
+        1.15
        ],
-       "credito": "Foto: Fabio Menotti / Palmeiras"
+       "credito": "Foto: Roberto Sabino / Wikimedia Commons (CC BY 2.0)"
       },
       {
        "tipo": "carimbo",
@@ -3807,12 +3843,12 @@
      "camadas": [
       {
        "tipo": "foto",
-       "src": "palmeiras2/f/campeao26.jpg",
+       "src": "palmeiras2/f/estud_festa.jpg",
        "kb": [
-        1.04,
-        1.14
+        1.15,
+        1.25
        ],
-       "credito": "Foto: Cesar Greco / Palmeiras",
+       "credito": "Foto: Cesar Greco/Palmeiras",
        "brilho": 0.4
       },
       {
@@ -3833,7 +3869,7 @@
      "camadas": [
       {
        "tipo": "foto",
-       "src": "palmeiras2/f/estadio.jpg",
+       "src": "palmeiras2/f/noite.jpg",
        "kb": [
         1.12,
         1.04
