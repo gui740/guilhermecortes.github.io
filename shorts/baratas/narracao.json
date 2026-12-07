@@ -1,0 +1,19 @@
+[
+ {"id": "hook",     "pause": 0.10, "text": "Arrancaram a cabeça dessa barata... e ela continuou viva por uma semana. Sabe do que ela morreu? De sede."},
+ {"id": "marca",    "pause": 0.10, "text": "Pera, oi?"},
+ {"id": "dinos",    "pause": 0.10, "text": "As baratas tão aqui há mais de trezentos milhões de anos. Viram os dinossauros nascer... e morrer."},
+ {"id": "cabeca",   "pause": 0.10, "text": "Elas respiram por furinhos espalhados no corpo. Então a cabeça é tipo... opcional."},
+ {"id": "folego",   "pause": 0.10, "text": "Seguram a respiração por quarenta minutos e passam um mês sem comer."},
+ {"id": "comida",   "pause": 0.10, "text": "E quando comem, vale tudo: cola, sabão, papel, cabelo... até a pele morta que cai de você."},
+ {"id": "fresta",   "pause": 0.10, "text": "Ela passa numa fresta de três milímetros, achatando o corpo até um quarto da altura. E aguenta novecentas vezes o próprio peso sem se machucar."},
+ {"id": "corre",    "pause": 0.10, "text": "Correndo, ela faz cinquenta vezes o tamanho do corpo por segundo. Se fosse do seu tamanho, seria tipo trezentos por hora."},
+ {"id": "bomba",    "pause": 0.10, "text": "E a bomba atômica? Elas aguentam umas dez vezes mais radiação que a gente... mas a explosão frita elas igual. Mito pela metade."},
+ {"id": "especies", "pause": 0.10, "text": "Existem mais de quatro mil espécies de barata. Só umas trinta gostam de morar com a gente."},
+ {"id": "tipos",    "pause": 0.10, "text": "A barata de esgoto mora no cano e sobe pelo ralo. A francesinha mora na sua cozinha, atrás da geladeira e do fogão."},
+ {"id": "voa",      "pause": 0.10, "text": "E a de esgoto voa quando faz calor. Por isso ela escolhe o dia mais quente do ano pra mirar na sua cara."},
+ {"id": "carona",   "pause": 0.10, "text": "Elas chegam de carona: na caixa de papelão, na sacola do mercado, até dentro de eletrodoméstico."},
+ {"id": "ovos",     "pause": 0.10, "text": "Uma cápsula carrega uns quarenta ovos. Em poucos meses, a festa tá montada."},
+ {"id": "dia",      "pause": 0.10, "text": "E se você vê barata de dia... é porque não cabe mais nenhuma no esconderijo."},
+ {"id": "veneno",   "pause": 0.10, "text": "Veneno? Algumas ficam resistentes em uma única geração."},
+ {"id": "cta",      "pause": 0.10, "text": "Fecha o ralo, tampa o lixo, e comenta: você é do time que mata ou do time que sai correndo?"}
+]
