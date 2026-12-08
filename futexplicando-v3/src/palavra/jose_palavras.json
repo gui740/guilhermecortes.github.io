@@ -1,0 +1,695 @@
+[
+{
+"w": "Para.",
+"t": 0.08,
+"f": 0.727,
+"cena": 1,
+"ouro": true
+},
+{
+"w": "Se",
+"t": 1.022,
+"f": 1.189,
+"cena": 1,
+"ouro": false
+},
+{
+"w": "esse",
+"t": 1.189,
+"f": 1.503,
+"cena": 1,
+"ouro": false
+},
+{
+"w": "vídeo",
+"t": 1.503,
+"f": 1.798,
+"cena": 1,
+"ouro": false
+},
+{
+"w": "chegou",
+"t": 1.798,
+"f": 2.168,
+"cena": 1,
+"ouro": false
+},
+{
+"w": "até",
+"t": 2.168,
+"f": 2.445,
+"cena": 1,
+"ouro": false
+},
+{
+"w": "você,",
+"t": 2.445,
+"f": 3.092,
+"cena": 1,
+"ouro": true
+},
+{
+"w": "presta",
+"t": 3.388,
+"f": 3.646,
+"cena": 1,
+"ouro": false
+},
+{
+"w": "atenção.",
+"t": 3.646,
+"f": 4.219,
+"cena": 1,
+"ouro": false
+},
+{
+"w": "Você",
+"t": 4.51,
+"f": 4.67,
+"cena": 2,
+"ouro": false
+},
+{
+"w": "está",
+"t": 4.67,
+"f": 4.89,
+"cena": 2,
+"ouro": false
+},
+{
+"w": "orando",
+"t": 4.89,
+"f": 5.27,
+"cena": 2,
+"ouro": true
+},
+{
+"w": "há",
+"t": 5.27,
+"f": 5.59,
+"cena": 2,
+"ouro": false
+},
+{
+"w": "tanto",
+"t": 5.59,
+"f": 5.91,
+"cena": 2,
+"ouro": false
+},
+{
+"w": "tempo",
+"t": 5.91,
+"f": 6.41,
+"cena": 2,
+"ouro": false
+},
+{
+"w": "que",
+"t": 6.41,
+"f": 6.67,
+"cena": 2,
+"ouro": false
+},
+{
+"w": "já",
+"t": 6.67,
+"f": 6.87,
+"cena": 2,
+"ouro": false
+},
+{
+"w": "nem",
+"t": 6.87,
+"f": 7.11,
+"cena": 2,
+"ouro": false
+},
+{
+"w": "sabe",
+"t": 7.11,
+"f": 7.35,
+"cena": 2,
+"ouro": false
+},
+{
+"w": "mais",
+"t": 7.35,
+"f": 7.71,
+"cena": 2,
+"ouro": false
+},
+{
+"w": "o",
+"t": 7.71,
+"f": 7.85,
+"cena": 2,
+"ouro": false
+},
+{
+"w": "que",
+"t": 7.85,
+"f": 8.03,
+"cena": 2,
+"ouro": false
+},
+{
+"w": "pedir.",
+"t": 8.03,
+"f": 8.35,
+"cena": 2,
+"ouro": false
+},
+{
+"w": "Parece",
+"t": 8.77,
+"f": 9.01,
+"cena": 2,
+"ouro": false
+},
+{
+"w": "que",
+"t": 9.01,
+"f": 9.25,
+"cena": 2,
+"ouro": false
+},
+{
+"w": "o",
+"t": 9.25,
+"f": 9.51,
+"cena": 2,
+"ouro": false
+},
+{
+"w": "céu",
+"t": 9.51,
+"f": 9.71,
+"cena": 2,
+"ouro": false
+},
+{
+"w": "ficou",
+"t": 9.71,
+"f": 10.09,
+"cena": 2,
+"ouro": false
+},
+{
+"w": "em",
+"t": 10.09,
+"f": 10.41,
+"cena": 2,
+"ouro": false
+},
+{
+"w": "silêncio.",
+"t": 10.41,
+"f": 10.97,
+"cena": 2,
+"ouro": true
+},
+{
+"w": "José",
+"t": 14.66,
+"f": 14.88,
+"cena": 3,
+"ouro": true
+},
+{
+"w": "do",
+"t": 14.88,
+"f": 15.12,
+"cena": 3,
+"ouro": true
+},
+{
+"w": "Egito",
+"t": 15.12,
+"f": 15.52,
+"cena": 3,
+"ouro": true
+},
+{
+"w": "também",
+"t": 15.52,
+"f": 15.98,
+"cena": 3,
+"ouro": false
+},
+{
+"w": "achou",
+"t": 15.98,
+"f": 16.34,
+"cena": 3,
+"ouro": false
+},
+{
+"w": "isso.",
+"t": 16.34,
+"f": 16.78,
+"cena": 3,
+"ouro": false
+},
+{
+"w": "Foi",
+"t": 17.04,
+"f": 17.16,
+"cena": 3,
+"ouro": false
+},
+{
+"w": "vendido",
+"t": 17.16,
+"f": 17.74,
+"cena": 3,
+"ouro": false
+},
+{
+"w": "pelos",
+"t": 17.74,
+"f": 18.02,
+"cena": 3,
+"ouro": false
+},
+{
+"w": "próprios",
+"t": 18.02,
+"f": 18.68,
+"cena": 3,
+"ouro": false
+},
+{
+"w": "irmãos...",
+"t": 18.68,
+"f": 19.42,
+"cena": 3,
+"ouro": true
+},
+{
+"w": "acusado",
+"t": 22.56,
+"f": 23.24,
+"cena": 4,
+"ouro": false
+},
+{
+"w": "injustamente",
+"t": 23.24,
+"f": 23.92,
+"cena": 4,
+"ouro": false
+},
+{
+"w": "e",
+"t": 23.92,
+"f": 24.48,
+"cena": 4,
+"ouro": false
+},
+{
+"w": "esquecido",
+"t": 24.48,
+"f": 25.1,
+"cena": 4,
+"ouro": true
+},
+{
+"w": "numa",
+"t": 25.1,
+"f": 25.36,
+"cena": 4,
+"ouro": false
+},
+{
+"w": "prisão.",
+"t": 25.36,
+"f": 25.7,
+"cena": 4,
+"ouro": false
+},
+{
+"w": "Dois",
+"t": 25.7,
+"f": 26.82,
+"cena": 4,
+"ouro": true
+},
+{
+"w": "anos",
+"t": 26.82,
+"f": 27.3,
+"cena": 4,
+"ouro": true
+},
+{
+"w": "esperando",
+"t": 27.3,
+"f": 27.88,
+"cena": 4,
+"ouro": false
+},
+{
+"w": "alguém",
+"t": 27.88,
+"f": 28.3,
+"cena": 4,
+"ouro": false
+},
+{
+"w": "lembrar",
+"t": 28.3,
+"f": 28.84,
+"cena": 4,
+"ouro": false
+},
+{
+"w": "dele.",
+"t": 28.84,
+"f": 29.22,
+"cena": 4,
+"ouro": false
+},
+{
+"w": "Mas",
+"t": 30.51,
+"f": 30.53,
+"cena": 5,
+"ouro": false
+},
+{
+"w": "no",
+"t": 30.53,
+"f": 30.81,
+"cena": 5,
+"ouro": false
+},
+{
+"w": "dia",
+"t": 30.81,
+"f": 31.09,
+"cena": 5,
+"ouro": false
+},
+{
+"w": "que",
+"t": 31.09,
+"f": 31.33,
+"cena": 5,
+"ouro": false
+},
+{
+"w": "Deus",
+"t": 31.33,
+"f": 31.63,
+"cena": 5,
+"ouro": true
+},
+{
+"w": "decidiu,",
+"t": 31.63,
+"f": 32.45,
+"cena": 5,
+"ouro": false
+},
+{
+"w": "José",
+"t": 32.77,
+"f": 32.95,
+"cena": 5,
+"ouro": false
+},
+{
+"w": "saiu",
+"t": 32.95,
+"f": 33.39,
+"cena": 5,
+"ouro": false
+},
+{
+"w": "da",
+"t": 33.39,
+"f": 33.57,
+"cena": 5,
+"ouro": false
+},
+{
+"w": "prisão",
+"t": 33.57,
+"f": 34.19,
+"cena": 5,
+"ouro": false
+},
+{
+"w": "direto",
+"t": 34.19,
+"f": 34.95,
+"cena": 5,
+"ouro": false
+},
+{
+"w": "para",
+"t": 34.95,
+"f": 35.19,
+"cena": 5,
+"ouro": false
+},
+{
+"w": "o",
+"t": 35.19,
+"f": 35.39,
+"cena": 5,
+"ouro": false
+},
+{
+"w": "palácio.",
+"t": 35.39,
+"f": 36.05,
+"cena": 5,
+"ouro": true
+},
+{
+"w": "Num",
+"t": 36.25,
+"f": 36.47,
+"cena": 5,
+"ouro": true
+},
+{
+"w": "dia",
+"t": 36.47,
+"f": 36.87,
+"cena": 5,
+"ouro": true
+},
+{
+"w": "só.",
+"t": 36.87,
+"f": 37.41,
+"cena": 5,
+"ouro": true
+},
+{
+"w": "Vocês",
+"t": 38.56,
+"f": 39.04,
+"cena": 6,
+"ouro": false
+},
+{
+"w": "planejaram",
+"t": 39.04,
+"f": 39.88,
+"cena": 6,
+"ouro": false
+},
+{
+"w": "o",
+"t": 39.88,
+"f": 40.12,
+"cena": 6,
+"ouro": false
+},
+{
+"w": "mal",
+"t": 40.12,
+"f": 40.36,
+"cena": 6,
+"ouro": false
+},
+{
+"w": "contra",
+"t": 40.36,
+"f": 40.72,
+"cena": 6,
+"ouro": false
+},
+{
+"w": "mim,",
+"t": 40.72,
+"f": 41.02,
+"cena": 6,
+"ouro": false
+},
+{
+"w": "mas",
+"t": 41.36,
+"f": 41.7,
+"cena": 6,
+"ouro": false
+},
+{
+"w": "Deus",
+"t": 41.7,
+"f": 42.08,
+"cena": 6,
+"ouro": false
+},
+{
+"w": "o",
+"t": 42.08,
+"f": 42.42,
+"cena": 6,
+"ouro": false
+},
+{
+"w": "tornou",
+"t": 42.42,
+"f": 42.74,
+"cena": 6,
+"ouro": false
+},
+{
+"w": "em",
+"t": 42.74,
+"f": 42.96,
+"cena": 6,
+"ouro": false
+},
+{
+"w": "bem.",
+"t": 42.96,
+"f": 43.2,
+"cena": 6,
+"ouro": false
+},
+{
+"w": "Gênesis",
+"t": 43.66,
+"f": 44.4,
+"cena": 6,
+"ouro": false
+},
+{
+"w": "50:20",
+"t": 44.4,
+"f": 45.14,
+"cena": 6,
+"ouro": false
+},
+{
+"w": "O",
+"t": 47.701,
+"f": 48.483,
+"cena": 7,
+"ouro": false
+},
+{
+"w": "seu",
+"t": 48.721,
+"f": 49.35,
+"cena": 7,
+"ouro": false
+},
+{
+"w": "silêncio",
+"t": 49.35,
+"f": 49.639,
+"cena": 7,
+"ouro": false
+},
+{
+"w": "não",
+"t": 49.639,
+"f": 50.115,
+"cena": 7,
+"ouro": false
+},
+{
+"w": "é",
+"t": 50.115,
+"f": 50.353,
+"cena": 7,
+"ouro": false
+},
+{
+"w": "esquecimento.",
+"t": 50.353,
+"f": 50.574,
+"cena": 7,
+"ouro": false
+},
+{
+"w": "É",
+"t": 50.574,
+"f": 51.05,
+"cena": 7,
+"ouro": false
+},
+{
+"w": "preparação.",
+"t": 51.288,
+"f": 51.526,
+"cena": 7,
+"ouro": true
+},
+{
+"w": "Se",
+"t": 51.526,
+"f": 52.189,
+"cena": 7,
+"ouro": false
+},
+{
+"w": "você",
+"t": 52.189,
+"f": 52.699,
+"cena": 7,
+"ouro": false
+},
+{
+"w": "crê",
+"t": 52.699,
+"f": 53.005,
+"cena": 7,
+"ouro": false
+},
+{
+"w": "nisso,",
+"t": 53.005,
+"f": 53.226,
+"cena": 7,
+"ouro": false
+},
+{
+"w": "escreve:",
+"t": 53.226,
+"f": 53.634,
+"cena": 7,
+"ouro": false
+},
+{
+"w": "eu",
+"t": 53.872,
+"f": 54.331,
+"cena": 7,
+"ouro": true
+},
+{
+"w": "recebo.",
+"t": 54.501,
+"f": 54.637,
+"cena": 7,
+"ouro": true
+}
+]

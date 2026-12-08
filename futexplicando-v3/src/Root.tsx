@@ -16,6 +16,7 @@ import queda2 from "../historias/quedaspfc2.json";
 import temposQueda2 from "../videos/quedaspfc2/tempos.json";
 import palmeiras2 from "../historias/palmeiras2.json";
 import temposPal2 from "../videos/palmeiras2/tempos.json";
+import { JoseShort, DURACAO as DUR_JOSE, FPS as FPS_JOSE } from "./palavra/JoseShort";
 import { ContatoDoc, Documentario, DocHistoria, duracaoTotal as duracaoDoc, FPS as FPS_DOC } from "./doc/Documentario";
 
 /** Cada história registra: o vídeo, a folha de contato de cada cena e a capa. */
@@ -26,6 +27,7 @@ const HISTORIAS: { comp: string; h: Historia & { capa?: { cena: number; plano: n
 
 export const RemotionRoot: React.FC = () => (
   <>
+    <Composition id="PalavraJose" component={JoseShort} durationInFrames={DUR_JOSE} fps={FPS_JOSE} width={1080} height={1920} />
     {HISTORIAS.map(({ comp, h, t }) => (
       <React.Fragment key={comp}>
         <Composition id={comp} component={Video} defaultProps={{ historia: h, tempos: t, trilha: `${h.id}/mix.wav` }} durationInFrames={duracaoTotal(t)} fps={FPS} width={1080} height={1920} />
