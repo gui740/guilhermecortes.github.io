@@ -729,3 +729,48 @@ export const JoseShort: React.FC = () => {
     </AbsoluteFill>
   );
 };
+
+/* ---------- capa do Short (1080×1920) ---------- */
+export const CapaJose: React.FC = () => {
+  const t = 3.2;
+  const raios = Array.from({ length: 12 }, (_, i) => i * 30 + 8);
+  return (
+    <AbsoluteFill style={{ background: PRETO }}>
+      <svg width={W} height={H} viewBox={`0 0 ${W} ${H}`} style={{ position: "absolute", inset: 0 }}>
+        <Defs />
+        <rect width={W} height={H} fill={PRETO} />
+        <g transform="translate(0,170)">
+          <g style={{ mixBlendMode: "screen" }} opacity={0.75}>
+            {raios.map((a, i) => (
+              <polygon
+                key={i}
+                points={`540,620 ${540 + Math.cos(((a - 2) * Math.PI) / 180) * 1500},${620 + Math.sin(((a - 2) * Math.PI) / 180) * 1500} ${540 + Math.cos(((a + 2) * Math.PI) / 180) * 1500},${620 + Math.sin(((a + 2) * Math.PI) / 180) * 1500}`}
+                fill={OURO}
+                opacity={0.12}
+                filter="url(#blur6)"
+              />
+            ))}
+          </g>
+          <Fumaca t={t} i={1} />
+          <Chao y={1300} brilho={1.3} />
+          <Feixe x={540} topo={-420} base={1300} l0={50} i={1.35} t={t} l1={290} />
+          <Figura pose={POSES.orando} x={505} chao={1300} t={t} s={1.15} rim={1} />
+          <Poeira t={t} i={1} />
+        </g>
+        <rect width={W} height={H} fill="url(#vinheta)" />
+      </svg>
+      <div style={{ position: "absolute", top: 330, left: 60, right: 60, textAlign: "center", fontFamily: "Anton", lineHeight: 1.02 }}>
+        <div style={{ fontSize: 132, color: BRANCO, textShadow: "0 8px 24px rgba(0,0,0,0.95)" }}>O CÉU FICOU</div>
+        <div style={{ fontSize: 132, color: BRANCO, textShadow: "0 8px 24px rgba(0,0,0,0.95)" }}>
+          EM <span style={{ color: OURO, textShadow: "0 0 34px rgba(212,162,76,0.8), 0 8px 24px rgba(0,0,0,0.9)" }}>SILÊNCIO?</span>
+        </div>
+      </div>
+      <div style={{ position: "absolute", top: 1560, left: 60, right: 60, textAlign: "center" }}>
+        <div style={{ fontFamily: "'Cormorant Garamond', Georgia, serif", fontWeight: 600, fontSize: 70, color: OURO_CLARO, textShadow: "0 0 24px rgba(212,162,76,0.6)" }}>
+          Deus não esqueceu de você
+        </div>
+        <div style={{ fontFamily: "Anton", fontSize: 38, letterSpacing: 10, color: OURO, marginTop: 26, opacity: 0.9 }}>PALAVRA QUE LEVANTA</div>
+      </div>
+    </AbsoluteFill>
+  );
+};
