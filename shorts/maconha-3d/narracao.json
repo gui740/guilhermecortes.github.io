@@ -1,0 +1,15 @@
+[
+ {"id": "hook",    "pause": 0.10, "text": "Em segundos, o THC chega no seu cérebro... fingindo ser uma molécula que você mesmo fabrica."},
+ {"id": "marca",   "pause": 0.10, "text": "Pera, oi?"},
+ {"id": "anand",   "pause": 0.10, "text": "É a anandamida: felicidade, em sânscrito. O THC é tão parecido que encaixa nos mesmos receptores."},
+ {"id": "chave",   "pause": 0.10, "text": "Só que a anandamida sai rapidinho. O THC fica horas."},
+ {"id": "dopa",    "pause": 0.10, "text": "Ele faz soltar dopamina. Daí a sensação boa."},
+ {"id": "memoria", "pause": 0.10, "text": "No hipocampo, bagunça a memória. Você esquece o que ia falar... no meio da frase."},
+ {"id": "cereb",   "pause": 0.10, "text": "No cerebelo, mexe no equilíbrio. Dirigir chapado? Péssima ideia."},
+ {"id": "tempo",   "pause": 0.10, "text": "Cinco minutos parecem meia hora."},
+ {"id": "larica",  "pause": 0.10, "text": "E a larica? Em ratos, o THC turbinou o olfato e virou do avesso os neurônios que avisam que você tá cheio."},
+ {"id": "amig",    "pause": 0.10, "text": "Na amígdala, dose alta vira ansiedade e paranoia."},
+ {"id": "jovem",   "pause": 0.10, "text": "Agora é sério: o cérebro só fica pronto perto dos vinte e cinco anos. Quem começa antes dos dezoito tem mais risco de dependência."},
+ {"id": "vicio",   "pause": 0.10, "text": "Três em cada dez usuários desenvolvem dependência. E maconha forte todo dia foi ligada a até cinco vezes mais risco de psicose."},
+ {"id": "cta",     "pause": 0.10, "text": "E aí, sabia que seu cérebro tem a própria maconha? Comenta."}
+]
