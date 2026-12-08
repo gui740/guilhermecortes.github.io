@@ -7,9 +7,8 @@ def ler(p):
     r = subprocess.run(["ffmpeg", "-v", "quiet", "-i", p, "-ac", "1", "-ar", str(SR), "-f", "f32le", "-"], capture_output=True)
     return np.frombuffer(r.stdout, np.float32).copy()
 voz = ler(sys.argv[1])[:N]; voz = np.pad(voz, (0, N - len(voz)))
-W = json.load(open(sys.argv[2]))
-t_dec = next(w["f"] for w in W if w["w"].startswith("decidiu")) + 0.25
-t_flash = t_dec + 0.33
+D = json.load(open(sys.argv[2])); W = D["palavras"]; C = D["cenas"]; FIMF = D["fimFala"]
+t_flash = next(w["f"] for w in W if w["w"].startswith("decidiu")) + 0.12 + 0.3
 # ---------- pad ----------
 nota = lambda n: 440 * 2 ** ((n - 69) / 12)
 NOMES = {"C": 0, "C#": 1, "D": 2, "Eb": 3, "E": 4, "F": 5, "F#": 6, "G": 7, "Ab": 8, "A": 9, "Bb": 10, "B": 11}
@@ -19,14 +18,15 @@ def acorde(s):
         nome, oit = x[:-1], int(x[-1]); out.append(nota(12 * (oit + 1) + NOMES[nome]))
     return out
 F = t_flash
+c1, c2, c3, c4, c5, c6 = C[1:7]
 PLANO = [  # (início, fim, notas, volume)
-    (0.3, 4.2, "D2 A2 D3", 0.55),
-    (4.0, 9.2, "D2 D3 F3 A3", 0.7), (9.0, 14.2, "Bb1 Bb2 D3 F3", 0.7),
-    (14.0, 18.2, "G1 G2 Bb2 D3", 0.75), (18.0, 22.2, "D2 D3 F3 A3", 0.75),
-    (22.0, 26.2, "D2 A2 D3 F3", 0.65), (26.0, F - 0.1, "A1 A2 C#3 E3", 0.75),
-    (F - 0.15, F + 2.2, "F2 C3 F3 A3 C4", 1.15), (F + 2.0, F + 4.0, "C2 C3 E3 G3 C4", 1.1), (F + 3.8, 38.3, "F2 C3 F3 A3 C4", 1.1),
-    (38.0, 41.2, "Bb1 F2 D3 F3", 0.7), (41.0, 44.2, "A1 F2 C3 F3", 0.7), (44.0, 46.2, "G1 Bb2 D3 F3", 0.7), (46.0, 48.2, "C2 G2 C3 E3", 0.75),
-    (48.0, 50.2, "Bb1 F2 D3 F3", 0.85), (50.0, 52.2, "F1 F2 C3 A3", 0.95), (52.0, 53.8, "C2 G2 E3 G3", 1.05), (53.6, 55.0, "F1 F2 C3 F3 A3 C4", 1.2),
+    (0.1, c1 + 0.2, "D2 A2 D3", 0.6),
+    (c1, (c1 + c2) / 2 + 0.2, "D2 D3 F3 A3", 0.7), ((c1 + c2) / 2, c2 + 0.2, "Bb1 Bb2 D3 F3", 0.7),
+    (c2, (c2 + c3) / 2 + 0.2, "G1 G2 Bb2 D3", 0.75), ((c2 + c3) / 2, c3 + 0.2, "D2 D3 F3 A3", 0.75),
+    (c3, (c3 + F) / 2 + 0.2, "D2 A2 D3 F3", 0.65), ((c3 + F) / 2, F - 0.1, "A1 A2 C#3 E3", 0.8),
+    (F - 0.15, F + 2.2, "F2 C3 F3 A3 C4", 1.15), (F + 2.0, F + 4.0, "C2 C3 E3 G3 C4", 1.1), (F + 3.8, c5 + 0.2, "F2 C3 F3 A3 C4", 1.1),
+    (c5, c5 + 2.4, "Bb1 F2 D3 F3", 0.7), (c5 + 2.2, c5 + 4.6, "A1 F2 C3 F3", 0.7), (c5 + 4.4, c5 + 6.6, "G1 Bb2 D3 F3", 0.7), (c5 + 6.4, c6 + 0.2, "C2 G2 C3 E3", 0.75),
+    (c6, c6 + 2.4, "Bb1 F2 D3 F3", 0.85), (c6 + 2.2, c6 + 4.6, "F1 F2 C3 A3", 0.95), (c6 + 4.4, FIMF - 1.0, "C2 G2 E3 G3", 1.05), (FIMF - 1.2, 56.5, "F1 F2 C3 F3 A3 C4", 1.25),
 ]
 pad = np.zeros(N)
 tt = np.arange(N) / SR
@@ -47,7 +47,7 @@ ir = rng.standard_normal(int(SR * 3.5)) * np.exp(-np.arange(int(SR * 3.5)) / (SR
 pad = 0.6 * pad + 0.4 * fftconvolve(pad, ir)[:N] / 60
 pad /= np.max(np.abs(pad)) + 1e-9
 # subida do pad na virada e no chamado
-ganho = np.interp(tt, [0, 30, F, F + 3, 38, 47.6, 54, 55], [0.16, 0.16, 0.26, 0.24, 0.15, 0.15, 0.26, 0.22])
+ganho = np.interp(tt, [0, c4, F, F + 3, c5, c6, FIMF, FIMF + 0.8, 54.2, 55], [0.16, 0.16, 0.27, 0.24, 0.15, 0.16, 0.24, 0.34, 0.3, 0.0])
 pad *= ganho
 # ---------- efeitos ----------
 fx = np.zeros(N)
@@ -56,11 +56,11 @@ def por(arq, t, vol, rev=False):
     if rev: s = s[::-1]
     i = int(t * SR); s = s[: N - i]; fx[i:i + len(s)] += s * vol
 B = "biblioteca/sfx/"
-por(B + "boom.wav", 0.33, 0.55)
-por(B + "whoosh.wav", 13.75, 0.35); por(B + "whoosh.wav", 47.25, 0.35)
-por(B + "whoosh.wav", 3.8, 0.18); por(B + "whoosh.wav", 21.8, 0.18)
+por(B + "boom.wav", 0.08, 0.6); por(B + "impacto.wav", 0.08, 0.35)
+por(B + "whoosh.wav", c2 - 0.35, 0.35); por(B + "whoosh.wav", c6 - 0.35, 0.35)
+por(B + "whoosh.wav", c1 - 0.3, 0.18); por(B + "whoosh.wav", c3 - 0.3, 0.18); por(B + "whoosh.wav", c5 - 0.3, 0.18)
 por(B + "impacto.wav", F - 0.05, 0.6); por(B + "boom.wav", F, 0.45)
-por(B + "raw_sino.mp3", 38.2, 0.22)
+por(B + "raw_sino.mp3", c5 + 0.3, 0.22); por(B + "raw_sino.mp3", FIMF + 0.3, 0.2)
 fx = fftconvolve(fx, ir[: SR * 2])[:N] / 120 + fx * 0.8
 # ---------- ducking da trilha sob a voz ----------
 env = np.convolve(np.abs(voz), np.ones(2400) / 2400, mode="same")
@@ -68,6 +68,7 @@ duck = 1 - 0.45 * np.clip(env / (env.max() * 0.25), 0, 1)
 duck = np.convolve(duck, np.ones(4800) / 4800, mode="same")
 voz = voz / (np.max(np.abs(voz)) + 1e-9) * 0.9
 mix = voz + pad * duck + fx * 0.7
+mix *= np.interp(tt, [0, 54.3, 55], [1, 1, 0])
 mix /= max(1.0, np.max(np.abs(mix)) / 0.97)
 st = np.stack([mix, mix], 1)
 subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "f32le", "-ar", str(SR), "-ac", "2", "-i", "-",
