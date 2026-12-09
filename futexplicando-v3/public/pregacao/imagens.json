@@ -216,5 +216,798 @@
   "autor": "",
   "link": "https://www.pexels.com/photo/silhouette-image-of-person-praying-1615776/",
   "licenca": "Licença Pexels"
+ },
+ "a2_tenda": {
+  "arquivo": "img/a2_tenda.jpg",
+  "foco": [
+   0.5,
+   0.5
+  ],
+  "fonte": "Pexels",
+  "titulo": "Men in Tent on Desert",
+  "autor": "",
+  "link": "https://www.pexels.com/photo/men-in-tent-on-desert-10473956/",
+  "licenca": "Licença Pexels"
+ },
+ "a2_tenda_noite": {
+  "arquivo": "img/a2_tenda_noite.jpg",
+  "foco": [
+   0.5,
+   0.68
+  ],
+  "fonte": "Pexels",
+  "titulo": "White Tent on Brown Sand during Night Time",
+  "autor": "",
+  "link": "https://www.pexels.com/photo/white-tent-on-brown-sand-during-night-time-4405241/",
+  "licenca": "Licença Pexels"
+ },
+ "a2_tendas": {
+  "arquivo": "img/a2_tendas.jpg",
+  "foco": [
+   0.5,
+   0.72
+  ],
+  "fonte": "Pexels",
+  "titulo": "Tents and Rock",
+  "autor": "",
+  "link": "https://www.pexels.com/photo/tents-and-rock-18717294/",
+  "licenca": "Licença Pexels"
+ },
+ "a2_pai": {
+  "arquivo": "img/a2_pai.jpg",
+  "foco": [
+   0.5,
+   0.45
+  ],
+  "fonte": "Pexels",
+  "titulo": "Portrait of Embracing Father and Son",
+  "autor": "",
+  "link": "https://www.pexels.com/photo/portrait-of-embracing-father-and-son-20734840/",
+  "licenca": "Licença Pexels"
+ },
+ "a2_tecido": {
+  "arquivo": "img/a2_tecido.jpg",
+  "foco": [
+   0.5,
+   0.5
+  ],
+  "fonte": "Pexels",
+  "titulo": "Close-Up Photo of Assorted Textiles",
+  "autor": "",
+  "link": "https://www.pexels.com/photo/close-up-photo-of-assorted-textiles-2928381/",
+  "licenca": "Licença Pexels"
+ },
+ "a2_tecido2": {
+  "arquivo": "img/a2_tecido2.jpg",
+  "foco": [
+   0.5,
+   0.5
+  ],
+  "fonte": "Pexels",
+  "titulo": "Pattern of a Colorful Carpet",
+  "autor": "",
+  "link": "https://www.pexels.com/photo/pattern-of-a-colorful-carpet-28390199/",
+  "licenca": "Licença Pexels"
+ },
+ "a2_campo": {
+  "arquivo": "img/a2_campo.jpg",
+  "foco": [
+   0.5,
+   0.55
+  ],
+  "fonte": "Pexels",
+  "titulo": "Shepherd Overseeing Flock in Open Field",
+  "autor": "",
+  "link": "https://www.pexels.com/photo/shepherd-overseeing-flock-in-open-field-34503692/",
+  "licenca": "Licença Pexels",
+  "parallax": true
+ },
+ "a2_duna": {
+  "arquivo": "img/a2_duna.jpg",
+  "foco": [
+   0.5,
+   0.55
+  ],
+  "fonte": "Pexels",
+  "titulo": "Bedouin Walking in Desert",
+  "autor": "",
+  "link": "https://www.pexels.com/photo/bedouin-walking-in-desert-12739112/",
+  "licenca": "Licença Pexels"
+ },
+ "a2_poco": {
+  "arquivo": "img/a2_poco.jpg",
+  "foco": [
+   0.5,
+   0.5
+  ],
+  "fonte": "Pexels",
+  "titulo": "Bucket Lowered on Rope into Well",
+  "autor": "",
+  "link": "https://www.pexels.com/photo/bucket-lowered-on-rope-into-well-10553511/",
+  "licenca": "Licença Pexels"
+ },
+ "a2_poco2": {
+  "arquivo": "img/a2_poco2.jpg",
+  "foco": [
+   0.45,
+   0.6
+  ],
+  "fonte": "Pexels",
+  "titulo": "Well Outside House",
+  "autor": "",
+  "link": "https://www.pexels.com/photo/well-outside-house-1661306/",
+  "licenca": "Licença Pexels"
+ },
+ "a2_caravana": {
+  "arquivo": "img/a2_caravana.jpg",
+  "foco": [
+   0.35,
+   0.6
+  ],
+  "fonte": "Pexels",
+  "titulo": "Sunset Camel Caravan in Merzouga Desert",
+  "autor": "",
+  "link": "https://www.pexels.com/photo/sunset-camel-caravan-in-merzouga-desert-29107898/",
+  "licenca": "Licença Pexels"
+ },
+ "a2_camelos": {
+  "arquivo": "img/a2_camelos.jpg",
+  "foco": [
+   0.5,
+   0.5
+  ],
+  "fonte": "Pexels",
+  "titulo": "Camel Caravan Crossing Desert at Sunset",
+  "autor": "",
+  "link": "https://www.pexels.com/photo/camel-caravan-crossing-desert-at-sunset-28902520/",
+  "licenca": "Licença Pexels"
+ },
+ "a2_caravana2": {
+  "arquivo": "img/a2_caravana2.jpg",
+  "foco": [
+   0.5,
+   0.65
+  ],
+  "fonte": "Pexels",
+  "titulo": "A Man Pulling Camels in the Desert",
+  "autor": "",
+  "link": "https://www.pexels.com/photo/a-man-pulling-camels-in-the-desert-12378901/",
+  "licenca": "Licença Pexels"
+ },
+ "a2_moedas": {
+  "arquivo": "img/a2_moedas.jpg",
+  "foco": [
+   0.5,
+   0.5
+  ],
+  "fonte": "Pexels",
+  "titulo": "Ancient Denar Coins",
+  "autor": "",
+  "link": "https://www.pexels.com/photo/ancient-denar-coins-15954089/",
+  "licenca": "Licença Pexels"
+ },
+ "a2_amarrado": {
+  "arquivo": "img/a2_amarrado.jpg",
+  "foco": [
+   0.5,
+   0.5
+  ],
+  "fonte": "Pexels",
+  "titulo": "Person's Hands Tied in a Rope",
+  "autor": "",
+  "link": "https://www.pexels.com/photo/person-s-hands-tied-in-a-rope-10981111/",
+  "licenca": "Licença Pexels"
+ },
+ "a3_colunas": {
+  "arquivo": "img/a3_colunas.jpg",
+  "foco": [
+   0.5,
+   0.5
+  ],
+  "fonte": "Pexels",
+  "titulo": "Ancient Egyptian Ruins",
+  "autor": "",
+  "link": "https://www.pexels.com/photo/ancient-egyptian-ruins-631339/",
+  "licenca": "Licença Pexels"
+ },
+ "a3_colunas2": {
+  "arquivo": "img/a3_colunas2.jpg",
+  "foco": [
+   0.5,
+   0.5
+  ],
+  "fonte": "Pexels",
+  "titulo": "Ornamented Columns in Karnak Temple in Egypt",
+  "autor": "",
+  "link": "https://www.pexels.com/photo/ornamented-columns-in-karnak-temple-in-egypt-18934711/",
+  "licenca": "Licença Pexels"
+ },
+ "a3_galeria": {
+  "arquivo": "img/a3_galeria.jpg",
+  "foco": [
+   0.5,
+   0.6
+  ],
+  "fonte": "Pexels",
+  "titulo": "Columns in Ancient Temple in Egypt",
+  "autor": "",
+  "link": "https://www.pexels.com/photo/columns-in-ancient-temple-in-egypt-18934594/",
+  "licenca": "Licença Pexels"
+ },
+ "a3_palacio": {
+  "arquivo": "img/a3_palacio.jpg",
+  "foco": [
+   0.5,
+   0.6
+  ],
+  "fonte": "Pexels",
+  "titulo": "Illuminated Luxor Temple in Egypt",
+  "autor": "",
+  "link": "https://www.pexels.com/photo/illuminated-luxor-temple-in-egypt-18934607/",
+  "licenca": "Licença Pexels"
+ },
+ "a3_porta": {
+  "arquivo": "img/a3_porta.jpg",
+  "foco": [
+   0.5,
+   0.5
+  ],
+  "fonte": "Pexels",
+  "titulo": "Padlock and Chain on an Old Wooden Gate",
+  "autor": "",
+  "link": "https://www.pexels.com/photo/padlock-and-chain-on-an-old-wooden-gate-6342772/",
+  "licenca": "Licença Pexels"
+ },
+ "a3_correntes": {
+  "arquivo": "img/a3_correntes.jpg",
+  "foco": [
+   0.5,
+   0.5
+  ],
+  "fonte": "Pexels",
+  "titulo": "Brown Chains",
+  "autor": "",
+  "link": "https://www.pexels.com/photo/brown-chains-114108/",
+  "licenca": "Licença Pexels"
+ },
+ "a3_corrente": {
+  "arquivo": "img/a3_corrente.jpg",
+  "foco": [
+   0.5,
+   0.45
+  ],
+  "fonte": "Pexels",
+  "titulo": "Black Chain",
+  "autor": "",
+  "link": "https://www.pexels.com/photo/black-chain-147635/",
+  "licenca": "Licença Pexels"
+ },
+ "a3_corrente2": {
+  "arquivo": "img/a3_corrente2.jpg",
+  "foco": [
+   0.5,
+   0.5
+  ],
+  "fonte": "Pexels",
+  "titulo": "Close-up of a Thick Chain Lying on the Floor",
+  "autor": "",
+  "link": "https://www.pexels.com/photo/close-up-of-a-thick-chain-lying-on-the-floor-17615319/",
+  "licenca": "Licença Pexels"
+ },
+ "a3_cela": {
+  "arquivo": "img/a3_cela.jpg",
+  "foco": [
+   0.5,
+   0.5
+  ],
+  "fonte": "Pexels",
+  "titulo": "Sunlight Through Prison Cell Window Bars",
+  "autor": "",
+  "link": "https://www.pexels.com/photo/sunlight-through-prison-cell-window-bars-38253321/",
+  "licenca": "Licença Pexels"
+ },
+ "a3_cela2": {
+  "arquivo": "img/a3_cela2.jpg",
+  "foco": [
+   0.5,
+   0.4
+  ],
+  "fonte": "Pexels",
+  "titulo": "Barred Window of a Historic Prison Cell",
+  "autor": "",
+  "link": "https://www.pexels.com/photo/barred-window-of-a-historic-prison-cell-36223950/",
+  "licenca": "Licença Pexels"
+ },
+ "a4_farao": {
+  "arquivo": "img/a4_farao.jpg",
+  "foco": [
+   0.5,
+   0.38
+  ],
+  "fonte": "Pexels",
+  "titulo": "Golden Mask of Pharaoh Tutankhamun on Display",
+  "autor": "",
+  "link": "https://www.pexels.com/photo/golden-mask-of-pharaoh-tutankhamun-on-display-35549800/",
+  "licenca": "Licença Pexels"
+ },
+ "a4_colunas": {
+  "arquivo": "img/a4_colunas.jpg",
+  "foco": [
+   0.5,
+   0.5
+  ],
+  "fonte": "Pexels",
+  "titulo": "Low Angle View of Columns in the Great Hypostyle Hall in Egypt",
+  "autor": "",
+  "link": "https://www.pexels.com/photo/low-angle-view-of-columns-in-the-great-hypostyle-hall-in-egypt-5427504/",
+  "licenca": "Licença Pexels"
+ },
+ "a4_trigo": {
+  "arquivo": "img/a4_trigo.jpg",
+  "foco": [
+   0.5,
+   0.5
+  ],
+  "fonte": "Pexels",
+  "titulo": "Close-Up Photo of Wheat",
+  "autor": "",
+  "link": "https://www.pexels.com/photo/close-up-photo-of-wheat-1600139/",
+  "licenca": "Licença Pexels"
+ },
+ "a4_trigo2": {
+  "arquivo": "img/a4_trigo2.jpg",
+  "foco": [
+   0.5,
+   0.5
+  ],
+  "fonte": "Pexels",
+  "titulo": "Golden Wheat Field at Sunset",
+  "autor": "",
+  "link": "https://www.pexels.com/photo/golden-wheat-field-at-sunset-30580374/",
+  "licenca": "Licença Pexels"
+ },
+ "a4_seca": {
+  "arquivo": "img/a4_seca.jpg",
+  "foco": [
+   0.5,
+   0.55
+  ],
+  "fonte": "Pexels",
+  "titulo": "Cracks on Water Starved Soil",
+  "autor": "",
+  "link": "https://www.pexels.com/photo/cracks-on-water-starved-soil-14924252/",
+  "licenca": "Licença Pexels"
+ },
+ "a4_seca2": {
+  "arquivo": "img/a4_seca2.jpg",
+  "foco": [
+   0.5,
+   0.5
+  ],
+  "fonte": "Pexels",
+  "titulo": "Cracked Dry Land",
+  "autor": "",
+  "link": "https://www.pexels.com/photo/cracked-dry-land-4068167/",
+  "licenca": "Licença Pexels"
+ },
+ "a4_anel": {
+  "arquivo": "img/a4_anel.jpg",
+  "foco": [
+   0.55,
+   0.5
+  ],
+  "fonte": "Pexels",
+  "titulo": "Golden Jewelry on Black Background",
+  "autor": "",
+  "link": "https://www.pexels.com/photo/golden-jewelry-on-black-background-15967464/",
+  "licenca": "Licença Pexels"
+ },
+ "a5_estrada": {
+  "arquivo": "img/a5_estrada.jpg",
+  "foco": [
+   0.5,
+   0.5
+  ],
+  "fonte": "Pexels",
+  "titulo": "Scenic View of Rural Road at Sunrise",
+  "autor": "",
+  "link": "https://www.pexels.com/photo/scenic-view-of-rural-road-at-sunrise-33770621/",
+  "licenca": "Licença Pexels"
+ },
+ "a5_estrada2": {
+  "arquivo": "img/a5_estrada2.jpg",
+  "foco": [
+   0.5,
+   0.5
+  ],
+  "fonte": "Pexels",
+  "titulo": "A Long Empty Road with Mountains in the Distance",
+  "autor": "",
+  "link": "https://www.pexels.com/photo/a-long-empty-road-with-mountains-in-the-distance-27973055/",
+  "licenca": "Licença Pexels"
+ },
+ "a5_estrada3": {
+  "arquivo": "img/a5_estrada3.jpg",
+  "foco": [
+   0.5,
+   0.55
+  ],
+  "fonte": "Pexels",
+  "titulo": "Photo of an Empty Road during Dawn",
+  "autor": "",
+  "link": "https://www.pexels.com/photo/photo-of-an-empty-road-during-dawn-3654867/",
+  "licenca": "Licença Pexels"
+ },
+ "a5_janela": {
+  "arquivo": "img/a5_janela.jpg",
+  "foco": [
+   0.5,
+   0.5
+  ],
+  "fonte": "Pexels",
+  "titulo": "A Back View of a Woman Standing Near the Window while Opening Curtains",
+  "autor": "",
+  "link": "https://www.pexels.com/photo/a-back-view-of-a-woman-standing-near-the-window-while-opening-curtains-6598909/",
+  "licenca": "Licença Pexels"
+ },
+ "a5_mao_janela": {
+  "arquivo": "img/a5_mao_janela.jpg",
+  "foco": [
+   0.5,
+   0.5
+  ],
+  "fonte": "Pexels",
+  "titulo": "Persons Hand Near Window",
+  "autor": "",
+  "link": "https://www.pexels.com/photo/persons-hand-near-window-4062826/",
+  "licenca": "Licença Pexels"
+ },
+ "a5_familia": {
+  "arquivo": "img/a5_familia.jpg",
+  "foco": [
+   0.5,
+   0.5
+  ],
+  "fonte": "Pexels",
+  "titulo": "A Couple Having Dinner with their Kids",
+  "autor": "",
+  "link": "https://www.pexels.com/photo/a-couple-having-dinner-with-their-kids-9220876/",
+  "licenca": "Licença Pexels"
+ },
+ "a5_familia2": {
+  "arquivo": "img/a5_familia2.jpg",
+  "foco": [
+   0.5,
+   0.5
+  ],
+  "fonte": "Pexels",
+  "titulo": "Family Having a Christmas Dinner Together",
+  "autor": "",
+  "link": "https://www.pexels.com/photo/family-having-a-christmas-dinner-together-5778898/",
+  "licenca": "Licença Pexels"
+ },
+ "a5_monte": {
+  "arquivo": "img/a5_monte.jpg",
+  "foco": [
+   0.5,
+   0.6
+  ],
+  "fonte": "Pexels",
+  "titulo": "Man Standing with Arms Stretched on Mountains Peak",
+  "autor": "",
+  "link": "https://www.pexels.com/photo/man-standing-with-arms-stretched-on-mountains-peak-18015265/",
+  "licenca": "Licença Pexels"
+ },
+ "a5_vale": {
+  "arquivo": "img/a5_vale.jpg",
+  "foco": [
+   0.6,
+   0.5
+  ],
+  "fonte": "Pexels",
+  "titulo": "Silhouette of Person Standing in Front of Mountains during Golden Hour",
+  "autor": "",
+  "link": "https://www.pexels.com/photo/silhouette-photography-of-person-standing-on-green-grass-in-front-of-mountains-during-golden-hour-746386/",
+  "licenca": "Licença Pexels"
+ },
+ "a5_sol": {
+  "arquivo": "img/a5_sol.jpg",
+  "foco": [
+   0.5,
+   0.45
+  ],
+  "fonte": "Pexels",
+  "titulo": "Man Standing Near Sea of Clouds",
+  "autor": "",
+  "link": "https://www.pexels.com/photo/man-standing-near-sea-of-clouds-2410769/",
+  "licenca": "Licença Pexels"
+ },
+ "a5_cortina": {
+  "arquivo": "img/a5_cortina.jpg",
+  "foco": [
+   0.5,
+   0.45
+  ],
+  "fonte": "Pexels",
+  "titulo": "A Man Peeking Through the Curtain",
+  "autor": "",
+  "link": "https://www.pexels.com/photo/a-man-peeking-through-the-curtain-6944019/",
+  "licenca": "Licença Pexels"
+ },
+ "a6_quarto": {
+  "arquivo": "img/a6_quarto.jpg",
+  "foco": [
+   0.5,
+   0.5
+  ],
+  "fonte": "Pexels",
+  "titulo": "Sunlight Streaming into a Dark Room through a Lone Window",
+  "autor": "",
+  "link": "https://www.pexels.com/photo/sunlight-streaming-into-a-dark-room-through-a-lone-window-18820283/",
+  "licenca": "Licença Pexels"
+ },
+ "a6_mao_luz": {
+  "arquivo": "img/a6_mao_luz.jpg",
+  "foco": [
+   0.5,
+   0.42
+  ],
+  "fonte": "Pexels",
+  "titulo": "Silhouette of a Hand Reaching for Sunlight Through Window",
+  "autor": "",
+  "link": "https://www.pexels.com/photo/silhouette-of-a-hand-reaching-for-sunlight-through-window-32113366/",
+  "licenca": "Licença Pexels"
+ },
+ "a6_adorando": {
+  "arquivo": "img/a6_adorando.jpg",
+  "foco": [
+   0.45,
+   0.5
+  ],
+  "fonte": "Pexels",
+  "titulo": "Silhouette of a Man Worshiping",
+  "autor": "",
+  "link": "https://www.pexels.com/photo/silhouette-of-a-man-worshiping-13899663/",
+  "licenca": "Licença Pexels"
+ },
+ "a6_mao_janela": {
+  "arquivo": "img/a6_mao_janela.jpg",
+  "foco": [
+   0.5,
+   0.5
+  ],
+  "fonte": "Pexels",
+  "titulo": "Person Stretching Hand in Window to Sun",
+  "autor": "",
+  "link": "https://www.pexels.com/photo/person-stretching-hand-in-window-to-sun-16398476/",
+  "licenca": "Licença Pexels"
+ },
+ "a6_igreja": {
+  "arquivo": "img/a6_igreja.jpg",
+  "foco": [
+   0.5,
+   0.5
+  ],
+  "fonte": "Pexels",
+  "titulo": "Dark Cathedral Interior and Light from the Windows",
+  "autor": "",
+  "link": "https://www.pexels.com/photo/dark-cathedral-interior-and-light-from-the-windows-9614109/",
+  "licenca": "Licença Pexels"
+ },
+ "a6_rosacea": {
+  "arquivo": "img/a6_rosacea.jpg",
+  "foco": [
+   0.45,
+   0.5
+  ],
+  "fonte": "Pexels",
+  "titulo": "Sunrays Through a Window",
+  "autor": "",
+  "link": "https://www.pexels.com/photo/sunrays-through-a-window-7520345/",
+  "licenca": "Licença Pexels"
+ },
+ "a6_igreja2": {
+  "arquivo": "img/a6_igreja2.jpg",
+  "foco": [
+   0.5,
+   0.5
+  ],
+  "fonte": "Pexels",
+  "titulo": "Light through Windows in Darkness in Orthodox Church",
+  "autor": "",
+  "link": "https://www.pexels.com/photo/light-through-windows-in-darkness-in-orthodox-church-10610246/",
+  "licenca": "Licença Pexels"
+ },
+ "a6_horizonte": {
+  "arquivo": "img/a6_horizonte.jpg",
+  "foco": [
+   0.4,
+   0.5
+  ],
+  "fonte": "Pexels",
+  "titulo": "A Silhouette of a Man on a Mountain Peak during the Golden Hour",
+  "autor": "",
+  "link": "https://www.pexels.com/photo/a-silhouette-of-a-man-on-a-mountain-peak-during-the-golden-hour-4618595/",
+  "licenca": "Licença Pexels"
+ },
+ "a2_tissot_sonho": {
+  "arquivo": "img/a2_tissot_sonho.jpg",
+  "foco": [
+   0.5,
+   0.4
+  ],
+  "fonte": "Wikimedia Commons",
+  "titulo": "Joseph Reveals His Dream to His Brethren (c. 1896–1902)",
+  "autor": "James Tissot",
+  "link": "https://commons.wikimedia.org/w/index.php?curid=8862801",
+  "licenca": "domínio público"
+ },
+ "a2_jaco": {
+  "arquivo": "img/a2_jaco.jpg",
+  "foco": [
+   0.5,
+   0.42
+  ],
+  "fonte": "Wikimedia Commons",
+  "titulo": "José com o pai Jacó e os onze irmãos (Irã, c. 1830–1850)",
+  "autor": "anônimo (pintura qajar)",
+  "link": "https://commons.wikimedia.org/w/index.php?curid=114157469",
+  "licenca": "domínio público"
+ },
+ "a2_velazquez": {
+  "arquivo": "img/a2_velazquez.jpg",
+  "foco": [
+   0.45,
+   0.5
+  ],
+  "fonte": "Wikimedia Commons",
+  "titulo": "A túnica de José (1630)",
+  "autor": "Diego Velázquez",
+  "link": "https://commons.wikimedia.org/w/index.php?curid=266344",
+  "licenca": "domínio público"
+ },
+ "a2_colyn": {
+  "arquivo": "img/a2_colyn.jpg",
+  "foco": [
+   0.5,
+   0.6
+  ],
+  "fonte": "Wikimedia Commons",
+  "titulo": "Joseph Thrown into a Pit",
+  "autor": "David Colyn",
+  "link": "https://commons.wikimedia.org/w/index.php?curid=18803929",
+  "licenca": "domínio público"
+ },
+ "a3_reni": {
+  "arquivo": "img/a3_reni.jpg",
+  "foco": [
+   0.3,
+   0.4
+  ],
+  "fonte": "Wikimedia Commons",
+  "titulo": "José e a mulher de Potifar (c. 1630)",
+  "autor": "Guido Reni",
+  "link": "https://commons.wikimedia.org/w/index.php?curid=22178581",
+  "licenca": "domínio público"
+ },
+ "a3_ivanov": {
+  "arquivo": "img/a3_ivanov.jpg",
+  "foco": [
+   0.5,
+   0.5
+  ],
+  "fonte": "Wikimedia Commons",
+  "titulo": "José interpretando os sonhos na prisão (1827)",
+  "autor": "Alexandr Ivanov",
+  "link": "https://commons.wikimedia.org/w/index.php?curid=9086855",
+  "licenca": "domínio público"
+ },
+ "a3_zanchi": {
+  "arquivo": "img/a3_zanchi.jpg",
+  "foco": [
+   0.5,
+   0.45
+  ],
+  "fonte": "Wikimedia Commons",
+  "titulo": "José na prisão interpreta os sonhos",
+  "autor": "Antonio Zanchi",
+  "link": "https://commons.wikimedia.org/w/index.php?curid=77874702",
+  "licenca": "domínio público"
+ },
+ "a4_tissot_egito": {
+  "arquivo": "img/a4_tissot_egito.jpg",
+  "foco": [
+   0.5,
+   0.5
+  ],
+  "fonte": "Wikimedia Commons",
+  "titulo": "Joseph Dwelleth in Egypt",
+  "autor": "James Tissot",
+  "link": "https://commons.wikimedia.org/w/index.php?curid=22493008",
+  "licenca": "domínio público"
+ },
+ "a4_poussin": {
+  "arquivo": "img/a4_poussin.jpg",
+  "foco": [
+   0.5,
+   0.5
+  ],
+  "fonte": "Wikimedia Commons",
+  "titulo": "José interpreta o sonho do faraó",
+  "autor": "Nicolas Poussin (atribuído)",
+  "link": "https://commons.wikimedia.org/w/index.php?curid=120640704",
+  "licenca": "domínio público"
+ },
+ "a4_cornelius_farao": {
+  "arquivo": "img/a4_cornelius_farao.jpg",
+  "foco": [
+   0.5,
+   0.5
+  ],
+  "fonte": "Wikimedia Commons",
+  "titulo": "José interpreta o sonho do faraó (1816–17)",
+  "autor": "Peter von Cornelius",
+  "link": "https://commons.wikimedia.org/w/index.php?curid=15542588",
+  "licenca": "domínio público"
+ },
+ "a4_almatadema": {
+  "arquivo": "img/a4_almatadema.jpg",
+  "foco": [
+   0.35,
+   0.4
+  ],
+  "fonte": "Wikimedia Commons",
+  "titulo": "Joseph, Overseer of Pharaoh's Granaries (1874)",
+  "autor": "Lawrence Alma-Tadema",
+  "link": "https://commons.wikimedia.org/w/index.php?curid=47232029",
+  "licenca": "domínio público"
+ },
+ "a4_meynier": {
+  "arquivo": "img/a4_meynier.jpg",
+  "foco": [
+   0.5,
+   0.5
+  ],
+  "fonte": "Wikimedia Commons",
+  "titulo": "José reconhecido pelos irmãos (estudo)",
+  "autor": "Charles Meynier",
+  "link": "https://commons.wikimedia.org/w/index.php?curid=60848873",
+  "licenca": "CC0 (The Met)"
+ },
+ "a4_bouchet": {
+  "arquivo": "img/a4_bouchet.jpg",
+  "foco": [
+   0.6,
+   0.5
+  ],
+  "fonte": "Wikimedia Commons",
+  "titulo": "Joseph reconnu par ses frères (1789)",
+  "autor": "Louis-André-Gabriel Bouchet",
+  "link": "https://commons.wikimedia.org/w/index.php?curid=156646267",
+  "licenca": "domínio público"
+ },
+ "a4_cornelius_revela": {
+  "arquivo": "img/a4_cornelius_revela.jpg",
+  "foco": [
+   0.5,
+   0.45
+  ],
+  "fonte": "Wikimedia Commons",
+  "titulo": "José se revela aos irmãos (1816–17)",
+  "autor": "Peter von Cornelius",
+  "link": "https://commons.wikimedia.org/w/index.php?curid=13318729",
+  "licenca": "domínio público"
+ },
+ "a4_cornelius_abraco": {
+  "arquivo": "img/a4_cornelius_abraco.jpg",
+  "foco": [
+   0.5,
+   0.4
+  ],
+  "fonte": "Wikimedia Commons",
+  "titulo": "José se revela aos irmãos (detalhe)",
+  "autor": "Peter von Cornelius",
+  "link": "https://commons.wikimedia.org/w/index.php?curid=149453",
+  "licenca": "domínio público"
  }
 }

@@ -19,7 +19,7 @@ export const OURO_CLARO = "#F1CF85";
 export const BRANCO = "#F5F5F5";
 
 /** Duração do filme inteiro (para a barra de progresso contínua entre os atos). */
-export const FILME_TOTAL = 600;
+export const FILME_TOTAL = 444.9;
 
 /* ------------------------------------------------------------------ */
 /* utilidades                                                          */
@@ -619,6 +619,51 @@ export const AjoelhadoFeixe: React.FC<{ t: number; ini: number; fim: number }> =
           <Figura pose={viva(POSES.orando, t, 0.8)} x={930} chao={820} t={t} s={1.0} rim={Math.min(1, 0.4 + luz * 0.6)} />
         </g>
       </svg>
+    </AbsoluteFill>
+  );
+};
+
+/* ------------------------------------------------------------------ */
+/* montagem padrão de um ato (Atos 2 a 6)                               */
+/* ------------------------------------------------------------------ */
+
+export type VersiculoCfg = { ini: number; fim: number; texto: string; referencia: string };
+
+/**
+ * Junta as camadas de um ato sempre na mesma ordem: imagens/cenas → atmosfera → versículos →
+ * legenda (some durante versículos e telas de título) → título de capítulo → barra → trilha.
+ */
+export const AtoPadrao: React.FC<{
+  t: number;
+  fala: Palavra[];
+  planos: PlanoR[];
+  cenas: Record<string, CenaCodigo>;
+  numero: number;
+  titulo: string;
+  inicioNoFilme: number;
+  duracao: number;
+  capitulo?: [number, number];
+  versiculos?: VersiculoCfg[];
+  semLegenda?: [number, number][];
+  trilha: React.ReactNode;
+}> = ({ t, fala, planos, cenas, numero, titulo, inicioNoFilme, duracao, capitulo = [0.5, 3.2], versiculos = [], semLegenda = [], trilha }) => {
+  // as palavras do versículo não entram na legenda (ele já está escrito na tela)
+  const falaLeg = fala.filter((p) => !versiculos.some((v) => p.t >= v.ini - 0.1 && p.t < v.fim + 0.2));
+  const legendaOff = [...semLegenda, ...versiculos.map((v) => [v.ini - 0.4, v.fim + 0.4] as [number, number])].some(([a, b]) => t >= a && t < b);
+  const entrada = lin(t, 0, 0.6, 1, 0);
+  const saida = lin(t, duracao - 0.5, duracao, 0, 1);
+  return (
+    <AbsoluteFill style={{ background: PRETO }}>
+      <Palco planos={planos} t={t} cenas={cenas} />
+      <Atmosfera t={t} />
+      {versiculos.map((v, k) => (
+        <Versiculo key={k} t={t} ini={v.ini} fim={v.fim} texto={v.texto} referencia={v.referencia} />
+      ))}
+      {!legendaOff && <Legenda fala={falaLeg} t={t} />}
+      <Capitulo t={t} ini={capitulo[0]} dur={capitulo[1]} numero={numero} titulo={titulo} />
+      <AbsoluteFill style={{ background: "#000", opacity: Math.max(entrada, saida) }} />
+      <Barra t={t} inicio={inicioNoFilme} />
+      {trilha}
     </AbsoluteFill>
   );
 };

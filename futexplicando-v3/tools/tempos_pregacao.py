@@ -14,7 +14,7 @@ from faster_whisper import WhisperModel
 m = WhisperModel(modelo, device="cpu", compute_type="int8")
 import numpy as np
 aud = np.frombuffer(subprocess.run(["ffmpeg", "-v", "quiet", "-i", wav, "-ac", "1", "-ar", "16000", "-f", "s16le", "-"], capture_output=True).stdout, np.int16).astype(np.float32) / 32768
-segs, _ = m.transcribe(aud, language="pt", word_timestamps=True, initial_prompt=" ".join(toks[:60]))
+segs, _ = m.transcribe(aud, language="pt", word_timestamps=True)
 ws = [(w.word.strip(), w.start, w.end) for s in segs for w in s.words]
 # silêncios reais: uma palavra que o Whisper adiantou para dentro de uma pausa vai para o fim dela
 r = subprocess.run(["ffmpeg", "-i", wav, "-af", "silencedetect=noise=-38dB:d=0.12", "-f", "null", "-"], capture_output=True, text=True).stderr

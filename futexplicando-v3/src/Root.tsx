@@ -19,6 +19,12 @@ import temposPal2 from "../videos/palmeiras2/tempos.json";
 import { CapaJose, JoseShort, DURACAO as DUR_JOSE, FPS as FPS_JOSE } from "./palavra/JoseShort";
 import { CapaGigante, GiganteShort, DURACAO as DUR_GIG, FPS as FPS_GIG } from "./palavra/GiganteShort";
 import { Ato1, DURACAO as DUR_ATO1 } from "./pregacao/Ato1";
+import { TesteCenas, DUR_TESTE } from "./pregacao/TesteCenas";
+import { Ato2, DURACAO as DUR_ATO2 } from "./pregacao/Ato2";
+import { Ato3, DURACAO as DUR_ATO3 } from "./pregacao/Ato3";
+import { Ato4, DURACAO as DUR_ATO4 } from "./pregacao/Ato4";
+import { Ato5, DURACAO as DUR_ATO5 } from "./pregacao/Ato5";
+import { Ato6, DURACAO as DUR_ATO6 } from "./pregacao/Ato6";
 import { ContatoDoc, Documentario, DocHistoria, duracaoTotal as duracaoDoc, FPS as FPS_DOC } from "./doc/Documentario";
 
 /** Cada história registra: o vídeo, a folha de contato de cada cena e a capa. */
@@ -34,6 +40,12 @@ export const RemotionRoot: React.FC = () => (
       <Composition id="PalavraGigante" component={GiganteShort} durationInFrames={DUR_GIG} fps={FPS_GIG} width={1080} height={1920} />
       <Still id="PalavraGigante-Capa" component={CapaGigante} width={1080} height={1920} />
       <Composition id="Pregacao-Ato1" component={Ato1} durationInFrames={DUR_ATO1} fps={30} width={1920} height={1080} />
+      <Composition id="Pregacao-TesteCenas" component={TesteCenas} durationInFrames={DUR_TESTE} fps={30} width={1920} height={1080} />
+      <Composition id="Pregacao-Ato2" component={Ato2} durationInFrames={DUR_ATO2} fps={30} width={1920} height={1080} />
+      <Composition id="Pregacao-Ato3" component={Ato3} durationInFrames={DUR_ATO3} fps={30} width={1920} height={1080} />
+      <Composition id="Pregacao-Ato4" component={Ato4} durationInFrames={DUR_ATO4} fps={30} width={1920} height={1080} />
+      <Composition id="Pregacao-Ato5" component={Ato5} durationInFrames={DUR_ATO5} fps={30} width={1920} height={1080} />
+      <Composition id="Pregacao-Ato6" component={Ato6} durationInFrames={DUR_ATO6} fps={30} width={1920} height={1080} />
     {HISTORIAS.map(({ comp, h, t }) => (
       <React.Fragment key={comp}>
         <Composition id={comp} component={Video} defaultProps={{ historia: h, tempos: t, trilha: `${h.id}/mix.wav` }} durationInFrames={duracaoTotal(t)} fps={FPS} width={1080} height={1920} />
