@@ -1,0 +1,220 @@
+{
+ "a1_vela": {
+  "arquivo": "img/a1_vela.jpg",
+  "foco": [
+   0.5,
+   0.6
+  ],
+  "fonte": "Pexels",
+  "titulo": "Lighted Candle",
+  "autor": "",
+  "link": "https://www.pexels.com/photo/lighted-candle-695644/",
+  "licenca": "Licença Pexels"
+ },
+ "a1_quarto": {
+  "arquivo": "img/a1_quarto.jpg",
+  "foco": [
+   0.5,
+   0.55
+  ],
+  "fonte": "Pexels",
+  "titulo": "A man sitting in a room with a window",
+  "autor": "",
+  "link": "https://www.pexels.com/photo/a-man-sitting-in-a-room-with-a-window-28113351/",
+  "licenca": "Licença Pexels"
+ },
+ "a1_quarto2": {
+  "arquivo": "img/a1_quarto2.jpg",
+  "foco": [
+   0.45,
+   0.5
+  ],
+  "fonte": "Pexels",
+  "titulo": "A Man Sitting in a Dark Room",
+  "autor": "Mohammad Ubaid",
+  "link": "https://www.pexels.com/photo/a-man-sitting-in-a-dark-room-17450454/",
+  "licenca": "Licença Pexels"
+ },
+ "a1_rosto": {
+  "arquivo": "img/a1_rosto.jpg",
+  "foco": [
+   0.5,
+   0.42
+  ],
+  "fonte": "Pexels",
+  "titulo": "A Sad Man Covering his Face with his Hands",
+  "autor": "",
+  "link": "https://www.pexels.com/photo/a-sad-man-covering-his-face-with-his-hands-10090774/",
+  "licenca": "Licença Pexels"
+ },
+ "a1_orando": {
+  "arquivo": "img/a1_orando.jpg",
+  "foco": [
+   0.5,
+   0.5
+  ],
+  "fonte": "Pexels",
+  "titulo": "Man Hands Clasped in Black and White",
+  "autor": "Safiye Altınkum",
+  "link": "https://www.pexels.com/photo/man-hands-clasped-in-black-and-white-16986214/",
+  "licenca": "Licença Pexels"
+ },
+ "a1_janela": {
+  "arquivo": "img/a1_janela.jpg",
+  "foco": [
+   0.5,
+   0.58
+  ],
+  "fonte": "Pexels",
+  "titulo": "Man Sitting by the Window",
+  "autor": "YOUSIF",
+  "link": "https://www.pexels.com/photo/man-sitting-by-the-window-9549116/",
+  "licenca": "Licença Pexels"
+ },
+ "a1_choro": {
+  "arquivo": "img/a1_choro.jpg",
+  "foco": [
+   0.5,
+   0.33
+  ],
+  "fonte": "Pexels",
+  "titulo": "Emotional Portrait of a Crying Woman in Darkness",
+  "autor": "İbrahim Halil Ölmez",
+  "link": "https://www.pexels.com/photo/emotional-portrait-of-a-crying-woman-in-darkness-30039439/",
+  "licenca": "Licença Pexels"
+ },
+ "a1_quarto3": {
+  "arquivo": "img/a1_quarto3.jpg",
+  "foco": [
+   0.5,
+   0.5
+  ],
+  "fonte": "Pexels",
+  "titulo": "Silhouette of a Person Sitting Alone in a Dark Room",
+  "autor": "cottonbro studio",
+  "link": "https://www.pexels.com/photo/cold-man-silhouette-evening-6756360/",
+  "licenca": "Licença Pexels"
+ },
+ "a1_estrada": {
+  "arquivo": "img/a1_estrada.jpg",
+  "foco": [
+   0.5,
+   0.58
+  ],
+  "parallax": true,
+  "fonte": "Pexels",
+  "titulo": "Man Walking on a Street at Night",
+  "autor": "Nascimento Vieira",
+  "link": "https://www.pexels.com/photo/man-walking-on-a-street-at-night-19295553/",
+  "licenca": "Licença Pexels"
+ },
+ "a1_contas": {
+  "arquivo": "img/a1_contas.jpg",
+  "foco": [
+   0.5,
+   0.28
+  ],
+  "fonte": "Pexels",
+  "titulo": "Unpaid Bills on a Table and a Distraught Man in Background",
+  "autor": "",
+  "link": "https://www.pexels.com/photo/unpaid-bills-on-a-table-and-a-distraught-man-in-background-7927400/",
+  "licenca": "Licença Pexels"
+ },
+ "a1_contas2": {
+  "arquivo": "img/a1_contas2.jpg",
+  "foco": [
+   0.5,
+   0.5
+  ],
+  "fonte": "Pexels",
+  "titulo": "Past Due and Bankruptcy Papers on Table",
+  "autor": "",
+  "link": "https://www.pexels.com/photo/past-due-and-bankruptcy-papers-on-table-7926653/",
+  "licenca": "Licença Pexels"
+ },
+ "a1_hospital": {
+  "arquivo": "img/a1_hospital.jpg",
+  "foco": [
+   0.5,
+   0.5
+  ],
+  "fonte": "Pexels",
+  "titulo": "A Corridor of a Hospital",
+  "autor": "",
+  "link": "https://www.pexels.com/photo/a-corridor-of-a-hospital-5203594/",
+  "licenca": "Licença Pexels"
+ },
+ "a1_cadeira": {
+  "arquivo": "img/a1_cadeira.jpg",
+  "foco": [
+   0.5,
+   0.55
+  ],
+  "fonte": "Pexels",
+  "titulo": "Destroyed Table and Chair",
+  "autor": "",
+  "link": "https://www.pexels.com/photo/destroyed-table-and-chair-9824241/",
+  "licenca": "Licença Pexels"
+ },
+ "a1_vela2": {
+  "arquivo": "img/a1_vela2.jpg",
+  "foco": [
+   0.5,
+   0.5
+  ],
+  "fonte": "Pexels",
+  "titulo": "Close-Up Photo of Burning Candle in Dark Background",
+  "autor": "Tijana Drndarski",
+  "link": "https://www.pexels.com/photo/close-up-photo-of-burning-candle-in-dark-background-5475164/",
+  "licenca": "Licença Pexels"
+ },
+ "a1_nuvolone": {
+  "arquivo": "img/a1_nuvolone.jpg",
+  "foco": [
+   0.5,
+   0.45
+  ],
+  "fonte": "Wikimedia Commons",
+  "titulo": "José vendido pelos irmãos (Giuseppe Nuvolone, séc. XVII)",
+  "autor": "foto: MPim studio",
+  "link": "https://commons.wikimedia.org/w/index.php?curid=128376852",
+  "licenca": "pintura em domínio público; foto CC BY-SA 4.0"
+ },
+ "a1_maffei": {
+  "arquivo": "img/a1_maffei.jpg",
+  "foco": [
+   0.5,
+   0.5
+  ],
+  "fonte": "Wikimedia Commons / San Diego Museum of Art",
+  "titulo": "Joseph Sold by his Brothers (Francesco Maffei, séc. XVII)",
+  "autor": "Francesco Maffei",
+  "link": "https://commons.wikimedia.org/w/index.php?curid=19560341",
+  "licenca": "domínio público (CC0)"
+ },
+ "a1_prisao": {
+  "arquivo": "img/a1_prisao.jpg",
+  "foco": [
+   0.5,
+   0.3
+  ],
+  "fonte": "Wikimedia Commons",
+  "titulo": "José explica os sonhos na prisão (Gênesis 40:8), segundo James Tissot",
+  "autor": "coleção Phillip Medhurst",
+  "link": "https://commons.wikimedia.org/w/index.php?curid=185412095",
+  "licenca": "obra em domínio público; foto CC BY-SA 3.0"
+ },
+ "a1_orar": {
+  "arquivo": "img/a1_orar.jpg",
+  "foco": [
+   0.5,
+   0.42
+  ],
+  "parallax": true,
+  "fonte": "Pexels",
+  "titulo": "Silhouette Image of Person Praying",
+  "autor": "",
+  "link": "https://www.pexels.com/photo/silhouette-image-of-person-praying-1615776/",
+  "licenca": "Licença Pexels"
+ }
+}

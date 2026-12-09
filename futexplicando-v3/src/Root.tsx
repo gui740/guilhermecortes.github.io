@@ -18,6 +18,7 @@ import palmeiras2 from "../historias/palmeiras2.json";
 import temposPal2 from "../videos/palmeiras2/tempos.json";
 import { CapaJose, JoseShort, DURACAO as DUR_JOSE, FPS as FPS_JOSE } from "./palavra/JoseShort";
 import { CapaGigante, GiganteShort, DURACAO as DUR_GIG, FPS as FPS_GIG } from "./palavra/GiganteShort";
+import { Ato1, DURACAO as DUR_ATO1 } from "./pregacao/Ato1";
 import { ContatoDoc, Documentario, DocHistoria, duracaoTotal as duracaoDoc, FPS as FPS_DOC } from "./doc/Documentario";
 
 /** Cada história registra: o vídeo, a folha de contato de cada cena e a capa. */
@@ -32,6 +33,7 @@ export const RemotionRoot: React.FC = () => (
     <Still id="PalavraJose-Capa" component={CapaJose} width={1080} height={1920} />
       <Composition id="PalavraGigante" component={GiganteShort} durationInFrames={DUR_GIG} fps={FPS_GIG} width={1080} height={1920} />
       <Still id="PalavraGigante-Capa" component={CapaGigante} width={1080} height={1920} />
+      <Composition id="Pregacao-Ato1" component={Ato1} durationInFrames={DUR_ATO1} fps={30} width={1920} height={1080} />
     {HISTORIAS.map(({ comp, h, t }) => (
       <React.Fragment key={comp}>
         <Composition id={comp} component={Video} defaultProps={{ historia: h, tempos: t, trilha: `${h.id}/mix.wav` }} durationInFrames={duracaoTotal(t)} fps={FPS} width={1080} height={1920} />
