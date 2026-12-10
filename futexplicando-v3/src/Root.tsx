@@ -20,6 +20,7 @@ import { CapaJose, JoseShort, DURACAO as DUR_JOSE, FPS as FPS_JOSE } from "./pal
 import { CapaGigante, GiganteShort, DURACAO as DUR_GIG, FPS as FPS_GIG } from "./palavra/GiganteShort";
 import { Ato1, DURACAO as DUR_ATO1 } from "./pregacao/Ato1";
 import { SeAlguem, DURACAO as DUR_SEALGUEM } from "./compartilhe/SeAlguem";
+import { NaoTemas, DURACAO as DUR_NAOTEMAS } from "./compartilhe/NaoTemas";
 import { TesteCenas, DUR_TESTE } from "./pregacao/TesteCenas";
 import { Ato2, DURACAO as DUR_ATO2 } from "./pregacao/Ato2";
 import { Ato3, DURACAO as DUR_ATO3 } from "./pregacao/Ato3";
@@ -40,6 +41,7 @@ export const RemotionRoot: React.FC = () => (
     <Still id="PalavraJose-Capa" component={CapaJose} width={1080} height={1920} />
       <Composition id="PalavraGigante" component={GiganteShort} durationInFrames={DUR_GIG} fps={FPS_GIG} width={1080} height={1920} />
       <Still id="PalavraGigante-Capa" component={CapaGigante} width={1080} height={1920} />
+      <Composition id="Short-NaoTemas" component={NaoTemas} durationInFrames={DUR_NAOTEMAS} fps={30} width={1080} height={1920} defaultProps={{ narracao: true }} />
       <Composition id="Short-SeAlguem" component={SeAlguem} durationInFrames={DUR_SEALGUEM} fps={30} width={1080} height={1920} defaultProps={{ narracao: true }} />
       <Composition id="Pregacao-Ato1" component={Ato1} durationInFrames={DUR_ATO1} fps={30} width={1920} height={1080} />
       <Composition id="Pregacao-TesteCenas" component={TesteCenas} durationInFrames={DUR_TESTE} fps={30} width={1920} height={1080} />

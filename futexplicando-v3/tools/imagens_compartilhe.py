@@ -20,6 +20,17 @@ FOTOS = [
  ("c4_maos", 6343599, "Crop couple touching hands of each other", [0.52, 0.5]),
  ("c4_nuvens", 2410769, "Man Standing Near Sea of Clouds", [0.5, 0.5]),
  ("c4_adorando", 13899663, "Silhouette of a Man Worshiping", [0.45, 0.5]),
+ # --- "Não tenha medo" (m*) ---
+ ("m2_rosto", 10090774, "A Sad Man Covering his Face with his Hands", [0.62, 0.5]),
+ ("m2_hospital", 6129493, "People Holding their Hands", [0.55, 0.55]),
+ ("m2_corredor", 5203594, "A Corridor of a Hospital", [0.5, 0.5]),
+ ("m2_rua", 19295553, "Man Walking on a Street at Night", [0.5, 0.5]),
+ ("m3_biblia", 34923397, "Open Bible on Desk Illuminated by Lamp Light", [0.55, 0.55]),
+ ("m3_biblia2", 8275631, "Person Holding an Open Bible in the Dark", [0.5, 0.5]),
+ ("m4_ceu_escuro", 28746732, "Dramatic Sun Rays Behind Dark Clouds", [0.5, 0.5]),
+ ("m4_ceu_luz", 31788102, "Dramatic Sunset Through Dark Storm Clouds", [0.5, 0.5]),
+ ("m4_raios", 31788105, "Dramatic Sky with Sun Rays Breaking Through Clouds", [0.5, 0.5]),
+ ("m5_mao_luz", 32113366, "Silhouette of a Hand Reaching for Sunlight Through Window", [0.5, 0.45]),
 ]
 PREG = json.load(open("public/pregacao/imagens.json", encoding="utf-8"))
 porid = {v["link"].rstrip("/").rsplit("-", 1)[-1]: k for k, v in PREG.items() if v.get("fonte") == "Pexels"}
