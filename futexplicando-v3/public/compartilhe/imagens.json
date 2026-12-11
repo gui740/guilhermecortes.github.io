@@ -166,5 +166,68 @@
   "fonte": "Pexels",
   "link": "https://www.pexels.com/photo/32113366/",
   "licenca": "Licença Pexels (uso livre, sem atribuição obrigatória)"
+ },
+ "s1_campo": {
+  "arquivo": "proc/s1_campo.jpg",
+  "titulo": "Shepherd Overseeing Flock in Open Field",
+  "fonte": "Pexels",
+  "link": "https://www.pexels.com/photo/34503692/",
+  "licenca": "Licença Pexels (uso livre, sem atribuição obrigatória)"
+ },
+ "s1_duna": {
+  "arquivo": "proc/s1_duna.jpg",
+  "titulo": "Bedouin Walking in Desert",
+  "fonte": "Pexels",
+  "link": "https://www.pexels.com/photo/12739112/",
+  "licenca": "Licença Pexels (uso livre, sem atribuição obrigatória)"
+ },
+ "s2_porta": {
+  "arquivo": "proc/s2_porta.jpg",
+  "titulo": "Padlock and Chain on an Old Wooden Gate",
+  "fonte": "Pexels",
+  "link": "https://www.pexels.com/photo/6342772/",
+  "licenca": "Licença Pexels (uso livre, sem atribuição obrigatória)"
+ },
+ "s2_estrada": {
+  "arquivo": "proc/s2_estrada.jpg",
+  "titulo": "Scenic View of Rural Road at Sunrise",
+  "fonte": "Pexels",
+  "link": "https://www.pexels.com/photo/33770621/",
+  "licenca": "Licença Pexels (uso livre, sem atribuição obrigatória)"
+ },
+ "s3_tenda": {
+  "arquivo": "proc/s3_tenda.jpg",
+  "titulo": "White Tent on Brown Sand during Night Time",
+  "fonte": "Pexels",
+  "link": "https://www.pexels.com/photo/4405241/",
+  "licenca": "Licença Pexels (uso livre, sem atribuição obrigatória)"
+ },
+ "s4_caverna": {
+  "arquivo": "proc/s4_caverna.jpg",
+  "titulo": "Person at the Exit of a Dark Cave",
+  "fonte": "Pexels",
+  "link": "https://www.pexels.com/photo/14701967/",
+  "licenca": "Licença Pexels (uso livre, sem atribuição obrigatória)"
+ },
+ "s4_caverna2": {
+  "arquivo": "proc/s4_caverna2.jpg",
+  "titulo": "Person Standing at a Cave Opening",
+  "fonte": "Pexels",
+  "link": "https://www.pexels.com/photo/6053102/",
+  "licenca": "Licença Pexels (uso livre, sem atribuição obrigatória)"
+ },
+ "s4_monte": {
+  "arquivo": "proc/s4_monte.jpg",
+  "titulo": "Man on a Mountain at Sunrise",
+  "fonte": "Pexels",
+  "link": "https://www.pexels.com/photo/11588968/",
+  "licenca": "Licença Pexels (uso livre, sem atribuição obrigatória)"
+ },
+ "s4_bracos": {
+  "arquivo": "proc/s4_bracos.jpg",
+  "titulo": "Man Standing with Arms Stretched on Mountain Peak",
+  "fonte": "Pexels",
+  "link": "https://www.pexels.com/photo/18015265/",
+  "licenca": "Licença Pexels (uso livre, sem atribuição obrigatória)"
  }
 }

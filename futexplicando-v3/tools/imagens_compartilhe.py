@@ -31,6 +31,16 @@ FOTOS = [
  ("m4_ceu_luz", 31788102, "Dramatic Sunset Through Dark Storm Clouds", [0.5, 0.5]),
  ("m4_raios", 31788105, "Dramatic Sky with Sun Rays Breaking Through Clouds", [0.5, 0.5]),
  ("m5_mao_luz", 32113366, "Silhouette of a Hand Reaching for Sunlight Through Window", [0.5, 0.45]),
+ # --- "3 sinais de que Deus está te preparando" (s*) ---
+ ("s1_campo", 34503692, "Shepherd Overseeing Flock in Open Field", [0.42, 0.5]),
+ ("s1_duna", 12739112, "Bedouin Walking in Desert", [0.5, 0.5]),
+ ("s2_porta", 6342772, "Padlock and Chain on an Old Wooden Gate", [0.5, 0.5]),
+ ("s2_estrada", 33770621, "Scenic View of Rural Road at Sunrise", [0.5, 0.5]),
+ ("s3_tenda", 4405241, "White Tent on Brown Sand during Night Time", [0.5, 0.5]),
+ ("s4_caverna", 14701967, "Person at the Exit of a Dark Cave", [0.5, 0.5]),
+ ("s4_caverna2", 6053102, "Person Standing at a Cave Opening", [0.5, 0.5]),
+ ("s4_monte", 11588968, "Man on a Mountain at Sunrise", [0.4, 0.5]),
+ ("s4_bracos", 18015265, "Man Standing with Arms Stretched on Mountain Peak", [0.5, 0.5]),
 ]
 PREG = json.load(open("public/pregacao/imagens.json", encoding="utf-8"))
 porid = {v["link"].rstrip("/").rsplit("-", 1)[-1]: k for k, v in PREG.items() if v.get("fonte") == "Pexels"}
