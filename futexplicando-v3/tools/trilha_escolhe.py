@@ -1,7 +1,7 @@
 """Trilha e efeitos do Short "Escolhe um: 1, 2 ou 3": pulso e tique-taque na escolha, lacre
 que quebra + clarão em cada carta, um acorde/clima diferente por versículo, plim nos
 comentários e o pulso do começo de volta no fim (loop).
-Lê TEXTO, TEMPOS, FALA_INICIO e CAUDA de src/compartilhe/Escolhe.tsx.
+Lê TEXTO, TEMPOS, FALA_INICIO, CAUDA, CARTAS e AUDIO_* do .tsx (padrão: src/compartilhe/Escolhe.tsx).
 Uso (dentro de futexplicando-v3): python3 tools/trilha_escolhe.py [narracao.wav]
   (a narração precisa começar em FALA_INICIO; sem argumento usa a guia)
 Saída: public/compartilhe/escolhe_trilha.wav e escolhe_mix.wav (narração + trilha com ducking)."""
@@ -9,7 +9,11 @@ import re, sys, subprocess, numpy as np
 from scipy.signal import fftconvolve, butter, sosfilt
 
 SR = 48000
-src = open("src/compartilhe/Escolhe.tsx", encoding="utf-8").read()
+ARGS = sys.argv[1:]
+TSX = ARGS.pop(0) if ARGS and ARGS[0].endswith(".tsx") else "src/compartilhe/Escolhe.tsx"
+src = open(TSX, encoding="utf-8").read()
+SAIDA_TRILHA = "public/" + re.search(r'AUDIO_TRILHA = "([^"]+)"', src).group(1)
+SAIDA_MIX = "public/" + re.search(r'AUDIO_MIX = "([^"]+)"', src).group(1)
 num = lambda nome: float(re.search(rf"export const {nome} = ([\d.]+)", src).group(1))
 TEXTO = re.search(r"export const TEXTO = `([^`]*)`", src).group(1)
 TEMPOS = [float(x) for x in re.search(r"export const TEMPOS: number\[\] = \[([^\]]*)\]", src).group(1).split(",") if x.strip()]
@@ -153,9 +157,11 @@ def plim(f, t0, vol=0.12, fr=1568.0):
 
 PARA, NUMS = Q("Para."), [Q("um, dois"), Q("dois ou"), Q("ou três.") + 0.3]
 PENSA, AGORA, ESCOLHEU = Q("Não pensa..."), Q("escolhe agora."), Q("Escolheu?")
-REV = [Q("Um. Isaías"), Q("Dois. Êxodo"), Q("Três. Salmo")]
-QT = [Q('"Eis'), Q('"O Senhor'), Q('"O choro')]
-ALEGRIA, COMENTA, MANDA = Q("mas a alegria"), Q("Comenta"), Q("E manda")
+CARTAS = re.findall(r"em: \"([^\"]+)\", de: '([^']+)'", re.search(r"export const CARTAS = \[(.*?)\n\];", src, re.S).group(1))
+REV = [Q(a) for a, _ in CARTAS]
+QT = [Q(b) for _, b in CARTAS]
+COMENTA, MANDA = Q("Comenta"), Q("E manda")
+ALEGRIA = Q("mas a alegria") if "mas a alegria" in TEXTO else None
 BPM = 96
 mus, fx, cor = Faixa(DUR), Faixa(DUR), Faixa(DUR)
 # ESCOLHA: pulso desde o quadro 0 (o fim emenda aqui)
@@ -181,7 +187,8 @@ for k in range(3):
     arpejo(mus, QT[k] + 1.0, fins[k] - 0.4, cima, 0.3, 0.075, 2.0)
     if k == 1:  # "Ele vai lutar por você": tambores
         for j in range(8): fx.sub(QT[k] + 0.3 + j * 0.62, 0.22, 90, 40, 0.25)
-brilho(fx, ALEGRIA, 0.18, 3); cor.pad(ALEGRIA, COMENTA, "A2 E3 A3 C#4 E4", 0.1, 0.6, 1.0, 4500)
+if ALEGRIA: brilho(fx, ALEGRIA, 0.18, 3); cor.pad(ALEGRIA, COMENTA, "A2 E3 A3 C#4 E4", 0.1, 0.6, 1.0, 4500)
+else: brilho(fx, QT[2] + 1.6, 0.16, 3); cor.pad(QT[2] + 1.5, COMENTA, "A2 E3 A3 C#4 E4", 0.1, 0.6, 1.0, 4500)
 # CHAMADO: plins dos comentários + pulso de volta (loop)
 for k in range(9): plim(fx, COMENTA + 0.05 + k * 0.32, 0.07, [1318.5, 1568.0, 1760.0][k % 3])
 pulso(mus, fx, COMENTA, DUR + 0.01, BPM, "D2 A2 D3", "D5 A4 F5 A4", 0.08, 0.2)
@@ -193,11 +200,11 @@ def salvar(x, caminho, lufs):
     x = x / max(1.0, np.max(np.abs(x)) / 0.97)
     st = np.stack([x, x], 1).astype(np.float32)
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "f32le", "-ar", str(SR), "-ac", "2", "-i", "-", "-af", f"loudnorm=I={lufs}:TP=-2:LRA=11", "-ar", str(SR), caminho], input=st.tobytes())
-salvar(trilha, "public/compartilhe/escolhe_trilha.wav", -18)
-voz = ler(sys.argv[1] if len(sys.argv) > 1 else "public/compartilhe/escolhe_narracao_guia.wav"); N = len(trilha); v = np.zeros(N); v[: min(N, len(voz))] = voz[:N]
+salvar(trilha, SAIDA_TRILHA, -18)
+voz = ler(ARGS[0] if ARGS else SAIDA_MIX.replace("_mix.wav", "_narracao_guia.wav")); N = len(trilha); v = np.zeros(N); v[: min(N, len(voz))] = voz[:N]
 v = v / (np.max(np.abs(v)) + 1e-9) * 0.9
 env = np.convolve(np.abs(v), np.ones(2400) / 2400, mode="same"); duck = 1 - 0.5 * np.clip(env / (env.max() * 0.25), 0, 1)
 duck = np.convolve(duck, np.ones(4800) / 4800, mode="same")
-tr = ler("public/compartilhe/escolhe_trilha.wav")[:N]; tr = np.pad(tr, (0, N - len(tr)))
-salvar(v + tr * duck * 1.05, "public/compartilhe/escolhe_mix.wav", -14)
+tr = ler(SAIDA_TRILHA)[:N]; tr = np.pad(tr, (0, N - len(tr)))
+salvar(v + tr * duck * 1.05, SAIDA_MIX, -14)
 print("ok", DUR, "s")

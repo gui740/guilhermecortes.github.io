@@ -541,7 +541,7 @@ const Versiculo: React.FC<{ t: number }> = ({ t }) => {
 /** Final: as cartas voltam, "COMENTA 1, 2 OU 3", balões de comentário sobem. Termina igual ao 1º quadro. */
 const BALOES = (() => {
   const r = rng(77);
-  return COMENTARIOS.map((c, k) => ({ c, dt: 0.15 + k * 0.32 + r() * 0.1, x: (k % 2 ? 470 : 70) + r() * 90, w: r() }));
+  return COMENTARIOS.map((c, k) => ({ c, dt: 0.15 + k * 0.32 + r() * 0.1, x: 60 + r() * 90, dir: k % 2 === 1, w: r() }));
 })();
 const Comenta: React.FC<{ t: number }> = ({ t }) => {
   const ini = T_COMENTA - 0.1;
@@ -562,7 +562,7 @@ const Comenta: React.FC<{ t: number }> = ({ t }) => {
         const op = lin(d, 0, 0.2, 0, 1) * lin(d, 1.3, 1.8, 1, 0) * (1 - fimLoop);
         const s = mola(t, ini + b.dt, 10, 220);
         return (
-          <div key={k} style={{ position: "absolute", left: b.x, top: y, opacity: op, transform: `scale(${0.5 + 0.5 * s})`, transformOrigin: "left center", display: "flex", alignItems: "center", gap: 14, padding: "14px 24px", borderRadius: 40, background: "rgba(245,245,245,0.95)", boxShadow: "0 8px 26px rgba(0,0,0,0.6)" }}>
+          <div key={k} style={{ position: "absolute", ...(b.dir ? { right: b.x } : { left: b.x }), top: y, opacity: op, transform: `scale(${0.5 + 0.5 * s})`, transformOrigin: b.dir ? "right center" : "left center", display: "flex", alignItems: "center", gap: 14, padding: "14px 24px", borderRadius: 40, background: "rgba(245,245,245,0.95)", boxShadow: "0 8px 26px rgba(0,0,0,0.6)" }}>
             <div style={{ width: 56, height: 56, borderRadius: 28, background: `hsl(${30 + b.w * 40}, 45%, ${45 + b.w * 20}%)` }} />
             <span style={{ fontFamily: "Montserrat", fontWeight: 800, fontSize: 44, color: "#151515", whiteSpace: "nowrap" }}>{b.c}</span>
           </div>
